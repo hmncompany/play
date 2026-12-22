@@ -67,6 +67,9 @@ fullscreen?.addEventListener('click', () => {
 });
 document.addEventListener('fullscreenchange', () => {
   if (!fullscreen) return;
+  // BEHAVIOR: a full screen request that lands after Stop is undone, or the
+  // page is left full screen with no game and no Exit button.
+  if (document.fullscreenElement && !screen.classList.contains('is-playing')) return void document.exitFullscreen();
   fullscreen.lastElementChild.textContent = document.fullscreenElement ? 'Exit full screen' : 'Full screen';
   // The press on the button took focus out of the game; keys go back to it.
   screen.querySelector('iframe')?.focus();

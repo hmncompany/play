@@ -427,7 +427,7 @@ main { flex: 1 0 auto; }
   .player {
     grid-template: 'stage head' auto 'stage facts' 1fr / minmax(0, var(--stage-max)) minmax(20rem, 1fr);
     gap: var(--s5) var(--s6);
-    padding-top: 0;
+    padding-top: var(--s4);
   }
   .player-head { grid-area: head; max-width: 30rem; }
   .stage { grid-area: stage; }
@@ -436,6 +436,7 @@ main { flex: 1 0 auto; }
 
 /* A phone held sideways: the game takes the width and the height of the window. */
 @media (min-width: 40rem) and (max-height: 30rem) {
+  .player { padding-top: 0; }
   .player:has(.is-playing) { grid-template: 'stage' auto 'head' auto 'facts' auto / minmax(0, 1fr); }
   .screen.is-playing { aspect-ratio: auto; height: calc(100svh - 3rem - 2px); }
 }
