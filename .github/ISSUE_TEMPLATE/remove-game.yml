@@ -1,0 +1,18 @@
+name: Remove a game
+description: Ask for your game to be taken off PLAY
+title: "Remove: "
+labels: ["removal"]
+body:
+  - type: input
+    id: game
+    attributes:
+      label: Which game?
+      placeholder: https://play.com.ai/g/your-game/
+    validations:
+      required: true
+  - type: textarea
+    id: note
+    attributes:
+      label: Anything else we should know
+    validations:
+      required: false

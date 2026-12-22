@@ -1,0 +1,56 @@
+name: Submit a game
+description: Suggest a game made with AI for PLAY
+title: "Game: "
+labels: ["submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        What a game needs to be listed is on [Submit a game](https://play.com.ai/submit/). We open your game in a browser and check it against that list, usually within a day. You get a reply here either way: its address on the site, or what to fix.
+  - type: input
+    id: repo
+    attributes:
+      label: Source code
+      description: The public GitHub repo. It needs an open source licence that GitHub recognises.
+      placeholder: https://github.com/you/your-game
+    validations:
+      required: true
+  - type: input
+    id: play
+    attributes:
+      label: Where it can be played
+      description: The address where the game runs in a browser.
+      placeholder: https://you.github.io/your-game/
+    validations:
+      required: true
+  - type: input
+    id: tool
+    attributes:
+      label: Which AI did you build it with?
+      placeholder: Claude Code, Cursor, Gemini...
+    validations:
+      required: true
+  - type: textarea
+    id: about
+    attributes:
+      label: The game in a sentence or two
+      description: What you do in it, and the controls.
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Before you send
+      options:
+        - label: It plays in a desktop browser from static files, with no account, API key, wallet or server of mine needed.
+          required: true
+        - label: I built it with AI, and the repo says so.
+          required: true
+        - label: Its code is in a public GitHub repo with an open source licence that GitHub recognises.
+          required: true
+        - label: It is my own game. It does not copy a named commercial game or use someone else's characters, art, music or trademarks.
+          required: true
+        - label: It is fit for a general audience, with no adult content, real-money gambling, ads over the game, requests for personal details or crypto mining.
+          required: true
+        - label: It loads and I can start playing it.
+          required: true

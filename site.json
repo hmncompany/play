@@ -1,0 +1,7 @@
+{
+  "name": "PLAY",
+  "origin": "https://play.com.ai",
+  "description": "Free, open source games made with AI. Play them in your browser with nothing to install.",
+  "submitUrl": "https://github.com/hmncompany/play/issues/new?template=submit-game.yml",
+  "removeUrl": "https://github.com/hmncompany/play/issues/new?template=remove-game.yml"
+}
