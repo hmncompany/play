@@ -78,6 +78,7 @@ ${index ? `<link rel="canonical" href="${esc(url)}">` : '<meta name="robots" con
 <meta property="og:type" content="website">
 ${image ? `<meta property="og:image" content="${esc(site.origin + image)}">\n<meta name="twitter:card" content="summary_large_image">` : ''}
 <meta name="theme-color" content="#121212">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/fonts/Satoshi-Variable.woff2" as="font" type="font/woff2" crossorigin>
