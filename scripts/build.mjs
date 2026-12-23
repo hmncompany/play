@@ -110,6 +110,8 @@ ${body}
 <script type="application/json" id="game-paths">${JSON.stringify(games.map((g) => g.path))}</script>${home ? `
 <script type="application/json" id="frame-paths">${JSON.stringify(games.filter((g) => g.inFrame).map((g) => g.path))}</script>` : ''}
 <script type="module" src="/app.js"></script>
+<script async src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
+<noscript><img src="https://queue.simpleanalyticscdn.com/noscript.gif" alt="" referrerpolicy="no-referrer-when-downgrade"></noscript>
 </body>
 </html>
 `;
