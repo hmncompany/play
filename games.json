@@ -2,24 +2,27 @@
   {
     "slug": "the-last-lantern",
     "title": "The Last Lantern",
-    "description": "Place defenders along a mountain path to stop the creatures marching on the last lantern.",
+    "description": "Place defenders on a mountain path to keep creatures off the lantern.",
     "genre": "Strategy",
     "repo": "kevintngo/last-lantern",
     "license": "MIT",
     "playUrl": "https://kevintngo.github.io/last-lantern/",
     "madeWith": "Claude Fable 5.2",
-    "embed": true
+    "embed": true,
+    "how": "Tap or click an empty pad to build, and tap a tower to upgrade or sell it."
   },
   {
     "slug": "series-of-tubes",
     "title": "Series of Tubes",
-    "description": "Run an internet provider: lay fibre between cities, peer at exchanges and survive outages.",
+    "description": "Run an internet provider: lay fibre, peer and survive outages.",
     "genre": "Sims",
     "repo": "fjaeckel/seriesoftubes",
     "license": "MIT",
     "playUrl": "https://seriesoftub.es/",
     "madeWith": "",
-    "embed": true
+    "embed": true,
+    "how": "Drag from your router to a city to lay a tube; tap a city to open it.",
+    "poster": true
   },
   {
     "slug": "battle-drones",
@@ -31,30 +34,33 @@
     "playUrl": "https://simonw.github.io/battledrones/",
     "madeWith": "Claude",
     "embed": true,
-    "poster": true
+    "poster": true,
+    "how": "Tap or click to select squads and give orders."
   },
   {
     "slug": "low-sun",
     "title": "Low Sun",
-    "description": "Weave a coupé through traffic across four worlds, or set off chain-reaction crashes at junctions.",
+    "description": "Weave a coupé through traffic or set off chain-reaction crashes.",
     "genre": "Racing",
     "repo": "lovisdotio/low-sun",
     "license": "MIT",
     "playUrl": "https://low-sun-five.vercel.app/",
     "madeWith": "GPT-6.3 Astra",
-    "embed": true
+    "embed": true,
+    "how": "Arrows or WASD to drive, Space to brake; on a phone, tilt or swipe.",
+    "poster": true
   },
   {
     "slug": "branch-and-conquer",
     "title": "Branch & Conquer",
-    "description": "Build a base, gather resources and command armies to destroy the enemy headquarters.",
+    "description": "Build a base, gather resources and destroy the enemy headquarters.",
     "genre": "Strategy",
     "repo": "oran-h/branch-and-conquer",
     "license": "MIT",
     "playUrl": "https://branch-and-conquer.vercel.app/",
     "madeWith": "",
     "embed": false,
-    "needsKeyboard": true
+    "how": "Click or tap to select units, right-click or tap to send them."
   },
   {
     "slug": "cinderbelt",
@@ -66,19 +72,21 @@
     "playUrl": "https://amoreo140.github.io/cinderbelt/",
     "madeWith": "Claude Code",
     "embed": true,
-    "needsKeyboard": true
+    "how": "W and S to thrust, A and D to turn, mouse buttons to fire and mine.",
+    "needsComputer": true
   },
   {
     "slug": "keyboard-skies",
     "title": "Keyboard Skies",
-    "description": "Run and jump across giant keyboard keys, dodging hazards as the pace picks up.",
+    "description": "Run and jump across giant keyboards, dodging hazards as you speed up.",
     "genre": "Action",
     "repo": "kevintngo/keyboard-skies",
     "license": "MIT",
     "playUrl": "https://kevintngo.github.io/keyboard-skies/",
     "madeWith": "GPT-6.3 Astra",
     "embed": true,
-    "poster": true
+    "poster": true,
+    "how": "Arrows or WASD to run, Space to jump; on touch, drag the stick and tap Jump."
   },
   {
     "slug": "coinkeep",
@@ -90,19 +98,20 @@
     "playUrl": "https://pablitofernandez.github.io/coinkeep/",
     "madeWith": "Claude Opus 5.5",
     "embed": true,
-    "poster": true
+    "poster": true,
+    "how": "Move with arrows or WASD, or drag anywhere on a touch screen."
   },
   {
     "slug": "pip-and-pigment",
     "title": "Pip & Pigment",
-    "description": "Sprint through a world of flowing paint, steering, jumping and blasting what is in the way.",
+    "description": "Sprint through flowing paint, jumping and blasting what is in the way.",
     "genre": "Action",
     "repo": "LinusKon/pip-and-pigment",
     "license": "MIT",
     "playUrl": "https://linuskon.github.io/pip-and-pigment/",
     "madeWith": "GPT-6.3 Astra",
     "embed": true,
-    "needsKeyboard": true
+    "how": "Steer with A and D or drag; Space or tap to jump; E or tap the blaster."
   },
   {
     "slug": "out-of-the-box",
@@ -114,7 +123,8 @@
     "playUrl": "https://tanuu5.github.io/out-of-the-box/",
     "madeWith": "Claude Opus 5.5",
     "embed": true,
-    "needsKeyboard": true
+    "how": "WASD to move, Shift to creep, Space to boost, click to throw a decoy.",
+    "needsComputer": true
   },
   {
     "slug": "isocity",
@@ -126,25 +136,27 @@
     "playUrl": "https://iso-city.com",
     "madeWith": "Cursor",
     "embed": true,
-    "poster": true
+    "poster": true,
+    "how": "Click or tap to pick tools and place roads, zones and buildings."
   },
   {
     "slug": "tidewater",
     "title": "Tidewater",
-    "description": "Take a boat out from an island town, catch fish and sell them to buy better gear.",
+    "description": "Take a boat out, catch fish and sell them to buy better gear.",
     "genre": "Relaxing",
     "repo": "dgreenheck/tidewater",
     "license": "MIT",
     "playUrl": "https://dgreenheck.github.io/tidewater/",
     "madeWith": "Claude Opus 5.5",
     "embed": true,
-    "needsKeyboard": true,
-    "poster": true
+    "poster": true,
+    "how": "WASD to move, mouse to look, E to interact, hold left click to cast and reel.",
+    "needsComputer": true
   },
   {
     "slug": "pixel-plays",
     "title": "Pixel Plays",
-    "description": "Play small isometric pixel games that last a minute, from bocce to diving off a bridge.",
+    "description": "Play short isometric pixel games, from bocce to bridge diving.",
     "genre": "Game packs",
     "repo": "amirmushichge/pixel-plays",
     "license": "MIT",
@@ -155,27 +167,28 @@
   {
     "slug": "papertrails",
     "title": "Papertrails",
-    "description": "Walk a paper figure through an endless pop-up world that folds up around you.",
+    "description": "Walk a paper figure through a pop-up world that folds around you.",
     "genre": "Relaxing",
     "repo": "xikhar/papertrails",
     "license": "MIT",
     "playUrl": "https://xikhar.github.io/papertrails/",
     "madeWith": "Claude Fable 5.2 and Opus 5.5",
     "embed": true,
-    "poster": true
+    "poster": true,
+    "how": "Click, tap or drag to walk, or use WASD or the arrow keys."
   },
   {
     "slug": "strada",
     "title": "Strada",
-    "description": "Drive a 24 km mountain road from an alpine lake to the coast, at your own pace, timed or racing.",
+    "description": "Drive a mountain road to the coast, at your own pace or racing.",
     "genre": "Racing",
     "repo": "Leonxlnx/Strada",
     "license": "MIT",
     "playUrl": "https://strada-passo-sera.lexn8.chatgpt.site/",
     "madeWith": "GPT-6.3 Astra",
     "embed": true,
-    "needsKeyboard": true,
-    "poster": true
+    "poster": true,
+    "how": "W and S for pedals, A and D to steer; wheel and pedals on touch screens."
   },
   {
     "slug": "storm-passage",
@@ -186,7 +199,8 @@
     "license": "MIT",
     "playUrl": "https://stormpassage.xyz/",
     "madeWith": "",
-    "embed": true
+    "embed": true,
+    "how": "WASD or arrows to steer, or the left joystick on a phone; drag to look."
   },
   {
     "slug": "operation-ironhold",
@@ -198,19 +212,21 @@
     "playUrl": "https://starknightt.github.io/operation-ironhold/",
     "madeWith": "",
     "embed": true,
-    "needsKeyboard": true
+    "how": "WASD to move, mouse to look, left click to fire, R to reload.",
+    "needsComputer": true
   },
   {
     "slug": "hollowcore",
     "title": "Hollowcore",
-    "description": "Shoot your way down nine procedurally generated floors of a locked-down facility.",
+    "description": "Shoot your way down nine random floors of a locked-down facility.",
     "genre": "Shooters",
     "repo": "kevintngo/hollowcore",
     "license": "MIT",
     "playUrl": "https://kevintngo.github.io/hollowcore/",
     "madeWith": "Claude Fable 5.2",
     "embed": true,
-    "needsKeyboard": true
+    "how": "WASD to move, mouse to aim and click to fire; twin sticks on a phone.",
+    "poster": true
   },
   {
     "slug": "summer-cycle",
@@ -222,124 +238,136 @@
     "playUrl": "https://starknightt.github.io/summer-cycle/",
     "madeWith": "Cursor",
     "embed": true,
-    "poster": true
+    "poster": true,
+    "how": "Mouse to look, W to pedal harder, A and D to steer, F to get off and walk.",
+    "needsComputer": true
   },
   {
     "slug": "brushwild",
     "title": "Brushwild",
-    "description": "Explore a pen-and-pencil open world, fight monsters and collect loot as one of three classes.",
+    "description": "Explore a hand-drawn open world, fight monsters and collect loot.",
     "genre": "Action",
     "repo": "kevintngo/procedural-rpg",
     "license": "MIT",
     "playUrl": "https://kevintngo.github.io/procedural-rpg/",
     "madeWith": "Claude Fable 5.2",
-    "embed": true
+    "embed": true,
+    "how": "Click to walk, attack and talk; 1 to 4 or right click for skills."
   },
   {
     "slug": "bay-ride",
     "title": "Bay Ride",
-    "description": "Walk the pier and beach, then take a motorboat out to the lighthouse island.",
+    "description": "Walk the pier and beach, then take a motorboat to the lighthouse.",
     "genre": "Relaxing",
     "repo": "StarKnightt/bay-ride",
     "license": "MIT",
     "playUrl": "https://starknightt.github.io/bay-ride/",
     "madeWith": "Cursor",
-    "embed": true
+    "embed": true,
+    "how": "WASD or arrows to move, mouse to look, F to board; turn a phone sideways."
   },
   {
     "slug": "salmon-run",
     "title": "Salmon Run",
-    "description": "Swim a salmon fillet up a forest river, diving under fallen trees and leaping the rapids.",
+    "description": "Swim a salmon fillet upriver, diving under logs and leaping rapids.",
     "genre": "Action",
     "repo": "petergpt/salmon-run",
     "license": "MIT",
     "playUrl": "https://salmon.petergostev.chatgpt.site",
     "madeWith": "GPT-6.3 Astra",
     "embed": true,
-    "needsKeyboard": true,
-    "poster": true
+    "poster": true,
+    "how": "Drag or WASD to steer, Space to leap, E to dive, Shift to sprint."
   },
   {
     "slug": "yarn-planet",
     "title": "Yarn Planet",
-    "description": "Walk around a tiny planet, leaving a coloured thread wherever you step.",
+    "description": "Walk round a tiny planet, trailing coloured thread as you go.",
     "genre": "Relaxing",
     "repo": "makerjackie/yarn-planet",
     "license": "MIT",
     "playUrl": "https://yarn.ynot.games/",
     "madeWith": "Claude Opus 5.5",
-    "embed": false
+    "embed": false,
+    "how": "WASD, arrows or the on-screen joystick to walk; Space to jump, E to act."
   },
   {
     "slug": "snack-hole",
     "title": "Snack Hole",
-    "description": "Steer a hole around a city, swallowing bigger and bigger things, then buy upgrades.",
+    "description": "Steer a hole round a city, swallow bigger things and buy upgrades.",
     "genre": "Action",
     "repo": "SamadiPour/snack-hole-game",
     "license": "MIT",
     "playUrl": "https://samadipour.github.io/snack-hole-game/",
     "madeWith": "",
     "embed": true,
-    "poster": true
+    "poster": true,
+    "how": "Steer with the mouse, WASD or arrows, or drag anywhere on touch."
   },
   {
     "slug": "cayley",
     "title": "Cayley",
-    "description": "Fly nine real aircraft over real terrain anywhere on Earth, with live weather.",
+    "description": "Fly nine real aircraft over real terrain with live weather.",
     "genre": "Flying",
     "repo": "lauramionel/cayley-flight-simulator",
     "license": "MIT",
     "playUrl": "https://lauramionel.github.io/cayley-flight-simulator/",
     "madeWith": "Claude Fable 5.2",
     "embed": true,
-    "needsKeyboard": true,
-    "poster": true
+    "poster": true,
+    "how": "Arrows fly, A and D work the rudder, W and S the throttle, F and V flaps.",
+    "needsComputer": true
   },
   {
     "slug": "island",
     "title": "Island",
-    "description": "Walk a tropical island from the reef to the lighthouse through day, night and rain.",
+    "description": "Explore a tropical island through day, night and rain.",
     "genre": "Relaxing",
     "repo": "StarKnightt/island",
     "license": "MIT",
     "playUrl": "https://starknightt.github.io/island/",
     "madeWith": "Cursor",
     "embed": true,
-    "needsKeyboard": true
+    "how": "Click to capture the mouse, then WASD to walk, Space to jump.",
+    "needsComputer": true
   },
   {
     "slug": "night-drop",
     "title": "Night Drop",
-    "description": "Fly a tiny courier drone round a flat at night to return a lost earring without waking the cat.",
+    "description": "Fly a tiny drone to return a lost earring without waking the cat.",
     "genre": "Flying",
     "repo": "Gipppp121/buzzdrop",
     "license": "MIT",
     "playUrl": "https://gipppp121.github.io/buzzdrop/",
     "madeWith": "Claude",
-    "embed": true
+    "embed": true,
+    "how": "WASD to fly, Space and Shift to climb or dive; on touch, use both halves."
   },
   {
     "slug": "glass-break",
     "title": "Glass Break",
-    "description": "Shoot bottles off a fence at golden hour and watch them shatter in slow motion.",
+    "description": "Shoot bottles off a fence and watch them shatter in slow motion.",
     "genre": "Shooters",
     "repo": "StarKnightt/glass-break",
     "license": "MIT",
     "playUrl": "https://starknightt.github.io/glass-break/",
     "madeWith": "",
-    "embed": true
+    "embed": true,
+    "how": "Move the mouse to aim and click to shoot.",
+    "needsComputer": true
   },
   {
     "slug": "felt-world",
     "title": "Felt World",
-    "description": "Drive, walk, swim and fly round a felt world collecting buttons and pearls.",
+    "description": "Drive, walk, swim and fly round a felt world, collecting as you go.",
     "genre": "Relaxing",
     "repo": "az9713/opus-5.5-open-world-game",
     "license": "MIT",
     "playUrl": "https://az9713.github.io/opus-5.5-open-world-game/feltworld/",
     "madeWith": "Claude Code",
     "embed": true,
-    "needsKeyboard": true
+    "how": "WASD or arrows to move, E to get in or out; turn a phone sideways.",
+    "poster": true
   },
   {
     "slug": "somewhere-in-the-clouds",
@@ -351,8 +379,8 @@
     "playUrl": "https://georgevibing.github.io/somewhere-in-the-clouds/",
     "madeWith": "GPT-6.3 Astra",
     "embed": true,
-    "needsKeyboard": true,
-    "poster": true
+    "poster": true,
+    "how": "Press W to fly on desktop, or drag to steer on a phone."
   },
   {
     "slug": "coast-run",
@@ -364,42 +392,45 @@
     "playUrl": "https://starknightt.github.io/coast-run/",
     "madeWith": "Claude Code",
     "embed": true,
-    "needsKeyboard": true,
-    "poster": true
+    "poster": true,
+    "how": "WASD or arrows to drive, Space for handbrake; buttons and pedals on touch."
   },
   {
     "slug": "windsurf-simulator",
     "title": "Windsurf Simulator",
-    "description": "Steer a windsurf board across open water, working the sail to catch the wind.",
+    "description": "Windsurf across open water, working the sail to catch the wind.",
     "genre": "Sports",
     "repo": "viachm/windsurf-simulator",
     "license": "MIT",
     "playUrl": "https://windsurfsimulator.com/",
     "madeWith": "Claude",
-    "embed": true
+    "embed": true,
+    "how": "W and S to sheet the sail, arrows to steer, or use the on-screen controls."
   },
   {
     "slug": "astralinks",
     "title": "AstraLinks",
-    "description": "Play nine holes of golf on seaside courses with a three-press swing.",
+    "description": "Play golf on seaside courses with a three-press swing.",
     "genre": "Sports",
     "repo": "gnulnx/AstraLinks",
     "license": "MIT",
     "playUrl": "https://astralinks.foxygnat6.chatgpt.site/",
     "madeWith": "GPT-6.3 Astra",
     "embed": true,
-    "needsKeyboard": true
+    "how": "Press Space or the swing button three times; arrows aim and change club."
   },
   {
     "slug": "the-terminal",
     "title": "TheTerminal",
-    "description": "Run a shipping container port and keep cargo moving between ships and the yard.",
+    "description": "Run a container port, moving cargo between ships and the yard.",
     "genre": "Sims",
     "repo": "Datoway/TheTerminal",
     "license": "MIT",
     "playUrl": "https://datoway.github.io/TheTerminal/",
     "madeWith": "Claude Opus 5.5",
-    "embed": true
+    "embed": true,
+    "how": "Click or tap to select, drag to pan and right-drag to rotate.",
+    "poster": true
   },
   {
     "slug": "pocketling",
@@ -411,7 +442,8 @@
     "playUrl": "https://kevintngo.github.io/pocketling/",
     "madeWith": "Claude Fable 5.2",
     "embed": true,
-    "poster": true
+    "poster": true,
+    "how": "Press the toy keys or A, S and D; tap or rub the screen."
   },
   {
     "slug": "casa-de-gemas",
@@ -423,7 +455,8 @@
     "playUrl": "https://1xaispark.com/games/casa-de-gemas",
     "madeWith": "Claude Opus 5.5",
     "embed": true,
-    "poster": true
+    "poster": true,
+    "how": "Tap or click things around the garden to find the gems."
   },
   {
     "slug": "ink-arcade",
@@ -439,81 +472,88 @@
   {
     "slug": "midnight-grid",
     "title": "Midnight Grid",
-    "description": "Drive around an open city, hit traffic and shake off the patrol cars that come after you.",
+    "description": "Drive round a city, crash into traffic and shake off patrol cars.",
     "genre": "Racing",
     "repo": "mikenevermiss/midnight-grid",
     "license": "MIT",
     "playUrl": "https://mikenevermiss.github.io/midnight-grid/",
     "madeWith": "Claude Fable 5.2",
     "embed": true,
-    "needsKeyboard": true
+    "how": "WASD to drive, Space to handbrake, C to look back.",
+    "needsComputer": true,
+    "poster": true
   },
   {
     "slug": "lastfall",
     "title": "LASTFALL",
-    "description": "Outlast 23 bots in a battle royale, or survive waves of creatures through the night.",
+    "description": "Outlast 23 bots in a battle royale, or survive night-time creatures.",
     "genre": "Shooters",
     "repo": "harukaappscreate/LASTFALL",
     "license": "MIT",
     "playUrl": "https://harukaappscreate.github.io/LASTFALL/",
     "madeWith": "Claude Opus 5.5",
-    "embed": true
+    "embed": true,
+    "how": "WASD and mouse on a computer; stick, swipe and Fire button on touch."
   },
   {
     "slug": "kaiju-dokan",
     "title": "Kaiju Dokan!",
-    "description": "Stomp through a city as a giant monster and wreck enough of it before time runs out, in Japanese.",
+    "description": "Stomp a city as a giant monster before time runs out, in Japanese.",
     "genre": "Action",
     "repo": "tanuu5/kaiju-dokan",
     "license": "MIT",
     "playUrl": "https://tanuu5.github.io/kaiju-dokan/",
     "madeWith": "Claude Opus 5.5",
     "embed": true,
-    "needsKeyboard": true
+    "how": "WASD to move and click to punch; on-screen touch controls on phones."
   },
   {
     "slug": "hedgerow",
     "title": "Hedgerow",
-    "description": "Grow hedges across the lawn to fence the bees into smaller and smaller patches.",
+    "description": "Grow hedges to fence the bees into smaller and smaller patches.",
     "genre": "Puzzle",
     "repo": "EPinje/Hedgerow",
     "license": "MIT",
     "playUrl": "https://epinje.github.io/Hedgerow/",
     "madeWith": "Claude",
-    "embed": true
+    "embed": true,
+    "how": "Tap or click the lawn to plant; swipe, right-click or Space to turn."
   },
   {
     "slug": "eldor",
     "title": "Eldor",
-    "description": "Befriend spirits and fight turn-based battles to mend a broken world, in Traditional Chinese.",
+    "description": "Befriend spirits and fight turn-based battles, in Traditional Chinese.",
     "genre": "Strategy",
     "repo": "alan890104/Eldor",
     "license": "MIT",
     "playUrl": "https://eldor.pages.dev",
     "madeWith": "Claude Code",
-    "embed": true
+    "embed": true,
+    "how": "Click or tap to play; walk the fields with WASD or the stick."
   },
   {
     "slug": "demon-sect-pawnshop",
     "title": "Demon Sect Pawnshop",
-    "description": "Run a pawnshop in a demon sect: appraise goods, spot fakes and haggle to buy the deed.",
+    "description": "Run a demon sect pawnshop: spot fakes, haggle and buy the deed.",
     "genre": "Sims",
     "repo": "lqszhsp/dangpu",
     "license": "CC0-1.0",
     "playUrl": "https://lqszhsp.github.io/dangpu/",
     "madeWith": "Claude Opus 5.5",
-    "embed": true
+    "embed": true,
+    "how": "Click or tap to appraise goods, haggle and trade."
   },
   {
     "slug": "the-county",
     "title": "The County",
-    "description": "Run a potato farm for five years: plant fields, hire a crew and sell the harvest.",
+    "description": "Run a potato farm for five years: plant, hire and sell the harvest.",
     "genre": "Strategy",
     "repo": "TheMizeGuy/fable-5.2-potatobench",
     "license": "MIT",
     "playUrl": "https://themizeguy.github.io/fable-5.2-potatobench/",
     "madeWith": "Claude Fable 5.2",
-    "embed": true
+    "embed": true,
+    "how": "Click fields and people to give orders; drag to pan, wheel to zoom."
   },
   {
     "slug": "harvestchain",
@@ -524,24 +564,27 @@
     "license": "MIT",
     "playUrl": "https://harvestchain.vithushansylvester.com",
     "madeWith": "Claude Code",
-    "embed": true
+    "embed": true,
+    "how": "Tap or click plots, buttons and tabs.",
+    "poster": true
   },
   {
     "slug": "midnight-shuto",
     "title": "Midnight Shuto",
-    "description": "Drive Tokyo's expressways at night, taking on missions and tuning your car.",
+    "description": "Drive Tokyo expressways at night, run missions and tune your car.",
     "genre": "Racing",
     "repo": "siddqamar/midnight-shuto",
     "license": "Apache-2.0",
     "playUrl": "https://siddqamar.github.io/midnight-shuto/",
     "madeWith": "GPT-5.6 Sol",
     "embed": true,
-    "needsKeyboard": true
+    "how": "WASD or arrows to drive, Space for handbrake, E to start a mission.",
+    "needsComputer": true
   },
   {
     "slug": "browser-games",
     "title": "Browser games",
-    "description": "Pick from three small games: Stop the Scroll, Inkland and Pulsebreak.",
+    "description": "Play three small games: Stop the Scroll, Inkland and Pulsebreak.",
     "genre": "Game packs",
     "repo": "ajayramxai/browser-games",
     "license": "MIT",
@@ -552,18 +595,19 @@
   {
     "slug": "vibe-chess",
     "title": "Vibe Chess",
-    "description": "Play chess against the computer or a friend, with pirate crews for pieces.",
+    "description": "Play chess with pirate crews against the computer or a friend.",
     "genre": "Strategy",
     "repo": "vgebrev/vibe-chess",
     "license": "MIT",
     "playUrl": "https://chess.gebrev.com",
     "madeWith": "Claude",
-    "embed": false
+    "embed": false,
+    "how": "Click or drag a piece to move it."
   },
   {
     "slug": "giggaboo",
     "title": "Giggaboo",
-    "description": "Pick from dozens of small neon games, from bowling and chess to jigsaws.",
+    "description": "Pick from dozens of neon games, from bowling and chess to jigsaws.",
     "genre": "Game packs",
     "repo": "iamGNU/giggaboo",
     "license": "MIT",
@@ -581,29 +625,33 @@
     "playUrl": "https://cxkki.github.io/pusula-arena/",
     "madeWith": "Codex",
     "embed": true,
-    "poster": true
+    "poster": true,
+    "how": "WASD to move, Space to jump, Q or left click to attack, E for your skill."
   },
   {
     "slug": "tower-claudefence",
     "title": "Tower ClauDefence",
-    "description": "Match the right tower to each enemy type to protect a colony across six maps.",
+    "description": "Pick the right tower for each enemy and protect a colony.",
     "genre": "Strategy",
     "repo": "petsto/towerclaudefence",
     "license": "MIT",
     "playUrl": "https://towerclaudefence.vercel.app/",
     "madeWith": "Claude Code",
-    "embed": true
+    "embed": true,
+    "how": "Click a pad to build, click a tower to select it, Space calls the next wave.",
+    "needsComputer": true
   },
   {
     "slug": "cinderwatch",
     "title": "Cinderwatch",
-    "description": "Build towers to hold off waves of enemies, or let the built-in commander play for you.",
+    "description": "Build towers against enemy waves, or let the commander play for you.",
     "genre": "Strategy",
     "repo": "kevintngo/cinderwatch",
     "license": "MIT",
     "playUrl": "https://kevintngo.github.io/cinderwatch/",
     "madeWith": "Claude Fable 5.2",
-    "embed": true
+    "embed": true,
+    "how": "Click or tap a pad to build and a tower to upgrade or sell."
   },
   {
     "slug": "petalwake",
@@ -615,21 +663,22 @@
     "playUrl": "https://petalwake.non.io/v2",
     "madeWith": "Claude Code",
     "embed": true,
-    "needsKeyboard": true,
-    "poster": true
+    "poster": true,
+    "how": "Click the view and steer with the mouse; left button boosts, right brakes.",
+    "needsComputer": true
   },
   {
     "slug": "regolith",
     "title": "REGOLITH",
-    "description": "Drive a rover across the far side of the Moon, surveying the ground with radar.",
+    "description": "Drive a rover across the Moon, surveying the ground with radar.",
     "genre": "Sims",
     "repo": "winchxyz/moon-rover",
     "license": "MIT",
     "playUrl": "https://winchxyz.github.io/moon-rover/",
     "madeWith": "Claude Code",
     "embed": true,
-    "needsKeyboard": true,
-    "poster": true
+    "poster": true,
+    "how": "WASD to drive and Space to brake; twin on-screen controls on a phone."
   },
   {
     "slug": "cold-smoke",
@@ -640,7 +689,8 @@
     "license": "MIT",
     "playUrl": "https://huisky.xyz/cold-smoke/play",
     "madeWith": "Claude Fable 5.2",
-    "embed": true
+    "embed": true,
+    "how": "Arrows or A and D to turn, Space to jump; on a phone, drag or tilt."
   },
   {
     "slug": "starfall",
@@ -652,20 +702,21 @@
     "playUrl": "https://e01.ai/starfall/",
     "madeWith": "Claude Opus 5",
     "embed": true,
-    "needsKeyboard": true,
-    "poster": true
+    "poster": true,
+    "how": "Click or drag to select ships, right-click to give orders, wheel to zoom.",
+    "needsComputer": true
   },
   {
     "slug": "great-powers",
     "title": "大国崛起",
-    "description": "Command land, sea and air forces against computer factions, in Chinese.",
+    "description": "Command land, sea and air forces against the computer, in Chinese.",
     "genre": "Strategy",
     "repo": "chencheng666/great-powers-rts",
     "license": "MIT",
     "playUrl": "https://www.daguojueqi.site/play/",
     "madeWith": "",
     "embed": false,
-    "needsKeyboard": true
+    "how": "Drag to select units and right-click to move or attack; tap on touch."
   },
   {
     "slug": "press-it-all",
@@ -677,19 +728,21 @@
     "playUrl": "https://pressitall.pages.dev/",
     "madeWith": "GPT-6.3 Astra",
     "embed": true,
-    "poster": true
+    "poster": true,
+    "how": "Hold to press, release to pause and drag to look around."
   },
   {
     "slug": "business-tycoon",
     "title": "Business Tycoon",
-    "description": "Grow a startup from one small office by hiring staff and chasing a revenue target.",
+    "description": "Grow a startup by hiring staff and chasing a revenue target.",
     "genre": "Sims",
     "repo": "TeamDay-AI/business-tycoon",
     "license": "MIT",
     "playUrl": "https://tycoon.teamday.ai",
     "madeWith": "",
     "embed": true,
-    "needsKeyboard": true
+    "how": "Click or tap to build, hire and manage your office.",
+    "needsComputer": true
   },
   {
     "slug": "fjord-flight",
@@ -701,76 +754,84 @@
     "playUrl": "https://starknightt.github.io/fjord-flight/",
     "madeWith": "Claude Sonnet Next",
     "embed": true,
-    "poster": true
+    "poster": true,
+    "how": "It flies itself: drag to look around, W and S to change speed.",
+    "needsComputer": true
   },
   {
     "slug": "yacht-dice-game",
     "title": "Yacht Dice Game",
-    "description": "Roll five dice to fill a scorecard, alone or against seven computer opponents.",
+    "description": "Roll five dice to fill a scorecard, alone or against the computer.",
     "genre": "Puzzle",
     "repo": "nikolaygekht/yacht5dice",
     "license": "GPL-3.0",
     "playUrl": "https://robustagile.com/yacht/",
     "madeWith": "Claude Code",
-    "embed": false
+    "embed": false,
+    "how": "Click or tap dice to hold them, then roll and fill in your score."
   },
   {
     "slug": "vackrooms",
     "title": "vackrooms",
-    "description": "Wander endless yellow rooms seen through a damaged camcorder while something follows you.",
+    "description": "Wander endless yellow rooms while something follows you.",
     "genre": "Action",
     "repo": "pablostanley/vackrooms",
     "license": "MIT",
     "playUrl": "https://vackrooms.vercel.app",
     "madeWith": "",
     "embed": true,
-    "needsKeyboard": true
+    "how": "WASD to walk and mouse to look; stick and swipe on touch devices."
   },
   {
     "slug": "topology-gomoku",
     "title": "拓扑五子棋",
-    "description": "Play five-in-a-row on boards that wrap like a torus or twist like a Möbius strip, in Chinese.",
+    "description": "Play five-in-a-row on wrapping and twisted boards, in Chinese.",
     "genre": "Puzzle",
     "repo": "YinkaiYu/topology-gomoku",
     "license": "MIT",
     "playUrl": "https://www.yykspace.com/show/topology-gomoku/",
     "madeWith": "",
-    "embed": true
+    "embed": true,
+    "how": "Click or tap to place a stone; drag to turn the board view."
   },
   {
     "slug": "apex-formula",
     "title": "Apex Formula",
-    "description": "Race open-wheel cars over a full weekend of qualifying and grand prix on six circuits.",
+    "description": "Race open-wheel cars through qualifying and a grand prix.",
     "genre": "Racing",
     "repo": "bridge-mind/apex-formula",
     "license": "MIT",
     "playUrl": "https://bridge-mind.github.io/apex-formula/",
     "madeWith": "Claude Fable 5.1",
     "embed": true,
-    "needsKeyboard": true
+    "how": "W and S for throttle and brake, A and D to steer, E and Q to change gear.",
+    "needsComputer": true
   },
   {
     "slug": "nova-lancer",
     "title": "Nova Lancer",
-    "description": "Fly a starfighter along a set path and shoot down whatever comes at you.",
+    "description": "Fly a starfighter on a set path and shoot down what comes at you.",
     "genre": "Shooters",
     "repo": "tanuu5/nova-lancer",
     "license": "MIT",
     "playUrl": "https://tanuu5.github.io/nova-lancer/",
     "madeWith": "Claude Opus 5.5",
     "embed": true,
-    "needsKeyboard": true
+    "how": "WASD or arrows to move, click or J to shoot; drag and buttons on phones.",
+    "poster": true
   },
   {
     "slug": "life-rush",
     "title": "Life Rush",
-    "description": "Juggle work, needs and time over twelve weeks in a city, against three bots or friends, in Portuguese.",
+    "description": "Juggle work and needs for twelve weeks in a city, in Portuguese.",
     "genre": "Sims",
     "repo": "Gabriel-Silva-7/life-rush",
     "license": "MIT",
     "playUrl": "https://playliferush.com",
     "madeWith": "",
-    "embed": true
+    "embed": true,
+    "how": "Click or tap places on the map to walk there, then end your week.",
+    "poster": true
   },
   {
     "slug": "river-morning",
@@ -781,7 +842,9 @@
     "license": "MIT",
     "playUrl": "https://starknightt.github.io/river-morning/",
     "madeWith": "Cursor",
-    "embed": true
+    "embed": true,
+    "how": "WASD to walk, mouse to look, hold left button to cast and right to reel.",
+    "needsComputer": true
   },
   {
     "slug": "michi-neko",
@@ -792,30 +855,33 @@
     "license": "MIT",
     "playUrl": "https://c1t1zen1.github.io/Michi-Neko-The-Cat-Philosophers-Path/",
     "madeWith": "",
-    "embed": true
+    "embed": true,
+    "how": "WASD or arrows to move and Space to jump; joystick and buttons on touch."
   },
   {
     "slug": "dock-zero",
     "title": "Dock Zero",
-    "description": "Fight through a dockyard in first person with guns, smoke grenades and a blade, in Chinese.",
+    "description": "Fight through a dockyard with guns, smoke and a blade, in Chinese.",
     "genre": "Shooters",
     "repo": "cyancity/yolo-mini-fps",
     "license": "MIT",
     "playUrl": "https://cyancity.github.io/yolo-mini-fps/",
     "madeWith": "Claude Fable 5.2",
     "embed": true,
-    "needsKeyboard": true
+    "how": "WASD to move, left click to fire, right click to aim, R to reload.",
+    "needsComputer": true
   },
   {
     "slug": "magic-sort",
     "title": "Magic Sort",
-    "description": "Pour coloured liquid between tubes until each one holds a single colour.",
+    "description": "Pour coloured liquid until each bottle holds a single colour.",
     "genre": "Puzzle",
     "repo": "dmytro-varich/Magic-Sort-Web-Game",
     "license": "MIT",
     "playUrl": "https://dmytro-varich.github.io/Magic-Sort-Web-Game",
     "madeWith": "Gemini, GitHub Copilot",
-    "embed": true
+    "embed": true,
+    "how": "Click or tap one bottle, then another, to pour."
   },
   {
     "slug": "valley-ride",
@@ -826,7 +892,9 @@
     "license": "MIT",
     "playUrl": "https://starknightt.github.io/valley-ride/",
     "madeWith": "Claude Code",
-    "embed": true
+    "embed": true,
+    "how": "W to ride, A and D to steer, mouse to look, Space to jump a log.",
+    "needsComputer": true
   },
   {
     "slug": "sky-whale",
@@ -838,7 +906,8 @@
     "playUrl": "https://starknightt.github.io/sky-whale/",
     "madeWith": "Claude Code",
     "embed": true,
-    "poster": true
+    "poster": true,
+    "how": "Click to look, WASD to fly; on touch, left thumb flies and right looks."
   },
   {
     "slug": "ink-flight",
@@ -850,7 +919,9 @@
     "playUrl": "https://starknightt.github.io/ink-flight/",
     "madeWith": "Claude Fable 5.2",
     "embed": true,
-    "poster": true
+    "poster": true,
+    "how": "Click, then move the mouse to fly; Space levels out.",
+    "needsComputer": true
   },
   {
     "slug": "red-clay-chase",
@@ -862,24 +933,25 @@
     "playUrl": "https://noclipepe.com/chase/",
     "madeWith": "Claude Fable 5.2",
     "embed": true,
-    "needsKeyboard": true
+    "how": "WASD or arrows to drive, Space for handbrake; on-screen buttons on phones."
   },
   {
     "slug": "pocketling-2",
     "title": "Pocketling 2",
-    "description": "Raise a pocket pet on a wider toy console that you can dress up with charms.",
+    "description": "Raise a pocket pet on a toy console and dress it up with charms.",
     "genre": "Sims",
     "repo": "kevintngo/pocketling2",
     "license": "MIT",
     "playUrl": "https://kevintngo.github.io/pocketling2/",
     "madeWith": "Claude Fable 5.2",
     "embed": true,
-    "poster": true
+    "poster": true,
+    "how": "Tap the toy keys and the monster, or use the Q to Y and A to H keys."
   },
   {
     "slug": "garden-of-games",
     "title": "Garden of Games",
-    "description": "Walk an island of statues, each one a doorway into a different small game.",
+    "description": "Walk an island of statues, each a doorway to a different small game.",
     "genre": "Game packs",
     "repo": "triptych/web-games-andrew",
     "license": "MIT",
@@ -897,7 +969,8 @@
     "license": "MIT",
     "playUrl": "https://gameforprincess.vercel.app",
     "madeWith": "Claude Code",
-    "embed": false
+    "embed": false,
+    "how": "Arrows to move and Space to jump; on phones, use the on-screen pad."
   },
   {
     "slug": "aurelia-isle-of-light",
@@ -909,12 +982,12 @@
     "playUrl": "https://ammosu.github.io/aurelia-isle-of-light/",
     "madeWith": "GPT-6.3 Astra",
     "embed": true,
-    "needsKeyboard": true
+    "how": "WASD or arrows to walk, Space to jump or glide; a stick on touch screens."
   },
   {
     "slug": "alisas-games",
     "title": "Alisa's Games",
-    "description": "Pick from a handful of little games made for a small child.",
+    "description": "Play little phone games invented by a five-year-old.",
     "genre": "Game packs",
     "repo": "vreshch/kids-games",
     "license": "MIT",
@@ -932,18 +1005,21 @@
     "playUrl": "https://starknightt.github.io/summer-festival/",
     "madeWith": "Claude Code",
     "embed": true,
-    "poster": true
+    "poster": true,
+    "how": "WASD or arrows to walk and mouse to look.",
+    "needsComputer": true
   },
   {
     "slug": "thanes-quest",
     "title": "Thane's Quest",
-    "description": "Explore a snowy northern world, fighting in real time and typing or clicking what to do.",
+    "description": "Explore a snowy world, fight in real time and click or type to act.",
     "genre": "Puzzle",
     "repo": "rdhelms/thanes-quest",
     "license": "MIT",
     "playUrl": "https://thanes-quest.daventry.io",
     "madeWith": "Claude",
-    "embed": true
+    "embed": true,
+    "how": "Arrow keys or tap to walk, Ctrl to attack, click or tap to act."
   },
   {
     "slug": "do-not-feed-the-kea",
@@ -955,8 +1031,9 @@
     "playUrl": "https://kea.chrisbarlow.nz/",
     "madeWith": "Claude Opus 5.5",
     "embed": true,
-    "needsKeyboard": true,
-    "poster": true
+    "poster": true,
+    "how": "WASD to move, mouse to look and left click to blow.",
+    "needsComputer": true
   },
   {
     "slug": "gridx",
@@ -968,43 +1045,47 @@
     "playUrl": "https://jarvis-llm-codec.github.io/gridx/",
     "madeWith": "GLM 5.2, GPT 5.6",
     "embed": true,
-    "poster": true
+    "poster": true,
+    "how": "WASD to move, mouse to aim, click to fire; twin sticks on touch."
   },
   {
     "slug": "backroad-rally",
     "title": "backroad rally",
-    "description": "Race a rally car over dirt back roads in a career, a quick stage or a time attack.",
+    "description": "Race a rally car on dirt roads in a career, stage or time attack.",
     "genre": "Racing",
     "repo": "jason-c-dev/backroad-rally",
     "license": "MIT",
     "playUrl": "https://jason-c-dev.github.io/backroad-rally/",
     "madeWith": "Claude Code",
     "embed": true,
-    "needsKeyboard": true,
-    "poster": true
+    "poster": true,
+    "how": "W and S for throttle and brake, A and D to steer, Space for the handbrake.",
+    "needsComputer": true
   },
   {
     "slug": "orbital-refueling-challenge",
     "title": "Orbital Refueling Challenge",
-    "description": "Fly a servicer spacecraft up to a satellite, dock with it and refuel it.",
+    "description": "Fly a servicing spacecraft to a satellite, dock and refuel it.",
     "genre": "Sims",
     "repo": "agolkar/orbitalrefueling",
     "license": "MIT",
     "playUrl": "https://agolkar.github.io/orbitalrefueling/",
     "madeWith": "DeepSeek V4.1 Flash, Claude Opus 5.5",
     "embed": true,
-    "needsKeyboard": true
+    "how": "W and S to close in or brake, arrows to shift sideways, Space to dock.",
+    "needsComputer": true
   },
   {
     "slug": "orbit",
     "title": "Orbit",
-    "description": "Widen and tighten your orbit round a star to collect targets and stay clear of the edge.",
+    "description": "Widen and tighten your orbit to collect targets and dodge hazards.",
     "genre": "Action",
     "repo": "kioku/orbit",
     "license": "MIT",
     "playUrl": "https://orbit.claudiu-ivan.com",
     "madeWith": "Gemini, Claude, O1",
-    "embed": true
+    "embed": true,
+    "how": "Hold the mouse, Space or screen to widen your orbit; let go to tighten."
   },
   {
     "slug": "browser-shooter",
@@ -1016,7 +1097,7 @@
     "playUrl": "https://vkopitsa.github.io/browser-shooter/",
     "madeWith": "Claude Code",
     "embed": true,
-    "needsKeyboard": true
+    "how": "WASD to move, mouse to look, click to shoot; on-screen controls on touch."
   },
   {
     "slug": "neon-drift-86",
@@ -1028,8 +1109,9 @@
     "playUrl": "https://83079Vermont.github.io/neon-drift-86/",
     "madeWith": "DeepSeek V4.1 Flash",
     "embed": true,
-    "needsKeyboard": true,
-    "poster": true
+    "poster": true,
+    "how": "Arrows or WASD to drive, Space to drift.",
+    "needsComputer": true
   },
   {
     "slug": "paperwork-inc",
@@ -1040,12 +1122,13 @@
     "license": "MIT",
     "playUrl": "https://n0pazarany.github.io/paperwork-inc-idle-game/",
     "madeWith": "Claude Opus 5.5",
-    "embed": true
+    "embed": true,
+    "how": "Tap or click to sign documents and buy departments; Space also signs."
   },
   {
     "slug": "ai-game-collection",
     "title": "AI Game Collection",
-    "description": "Pick from small arcade and puzzle games such as four in a row, pipes and bubble pop.",
+    "description": "Pick from small arcade and puzzle games, from pipes to bubble pop.",
     "genre": "Game packs",
     "repo": "jeremehancock/AI-Game-Collection",
     "license": "MIT",
@@ -1056,12 +1139,14 @@
   {
     "slug": "bug-detective",
     "title": "Bug Detective",
-    "description": "Search a cluttered desk for clues and name the hidden bug before time runs out.",
+    "description": "Search a cluttered desk for clues and name the hidden bug in time.",
     "genre": "Puzzle",
     "repo": "casper7995/Cursor-Bug-Detective-Game",
     "license": "MIT",
     "playUrl": "https://bug-detective.pages.dev/",
     "madeWith": "Cursor",
-    "embed": true
+    "embed": true,
+    "how": "Point and click to search the desk; one mini-game uses the keyboard.",
+    "needsComputer": true
   }
 ]

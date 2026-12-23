@@ -1,0 +1,46 @@
+{
+  "openers": [
+    "keyboard-skies", "isocity", "strada", "pusula-arena", "press-it-all",
+    "pocketling-2", "casa-de-gemas", "snack-hole", "ink-flight", "papertrails",
+    "summer-cycle", "summer-festival", "gridx", "coinkeep", "glass-break",
+    "the-last-lantern", "aurelia-isle-of-light", "backroad-rally", "petalwake", "neon-drift-86"
+  ],
+  "phoneLead": "the-last-lantern",
+  "starters": ["pusula-arena", "strada", "pocketling-2", "keyboard-skies", "press-it-all", "casa-de-gemas"],
+  "kinds": {
+    "Action": "salmon-run",
+    "Flying": "somewhere-in-the-clouds",
+    "Game packs": "garden-of-games",
+    "Puzzle": "casa-de-gemas",
+    "Racing": "coast-run",
+    "Relaxing": "tidewater",
+    "Shooters": "do-not-feed-the-kea",
+    "Sims": "pocketling",
+    "Sports": "cold-smoke",
+    "Strategy": "starfall"
+  },
+  "feature": "starfall",
+  "tools": {
+    "Claude Code": "petalwake",
+    "Claude Opus 5.5": "tidewater",
+    "GPT-6.3 Astra": "aurelia-isle-of-light",
+    "Claude Fable 5.2": "ink-flight",
+    "Cursor": "island"
+  },
+  "relaxing": ["summer-cycle", "papertrails", "summer-festival"],
+  "focus": {
+    "pocketling": "100% 50%",
+    "sky-whale": "20% 50%",
+    "bay-ride": "0% 50%",
+    "do-not-feed-the-kea": "80% 60%",
+    "the-last-lantern": "50% 80%",
+    "coast-run": "25% 60%",
+    "keyboard-skies": "50% 60%",
+    "aurelia-isle-of-light": "86% 50%",
+    "island": "100% 50%",
+    "tidewater": "42% 50%",
+    "summer-cycle": "75% 50%",
+    "papertrails": "50% 0%",
+    "summer-festival": "50% 0%"
+  }
+}

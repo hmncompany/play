@@ -75,23 +75,32 @@ document.addEventListener('fullscreenchange', () => {
   screen.querySelector('iframe')?.focus();
 });
 
-const paths = JSON.parse(document.getElementById('game-paths')?.textContent ?? '[]');
-document.querySelector('[data-random]')?.addEventListener('click', (event) => {
-  const others = paths.filter((p) => p !== location.pathname && p !== screen?.dataset.path);
-  if (!others.length) return;
-  event.preventDefault();
-  location.href = others[Math.floor(Math.random() * others.length)];
-});
+// Storage can be switched off in a browser; then nothing is remembered.
+const store = {
+  get: (key) => { try { return sessionStorage.getItem(key); } catch { return null; } },
+  set: (key, value) => { try { sessionStorage.setItem(key, value); } catch {} },
+};
 
-// "Play something" on the home page picks a game that runs in the frame and
-// opens its page with #play, which starts it there.
-document.querySelector('[data-play-any]')?.addEventListener('click', (event) => {
-  if (event.metaKey || event.ctrlKey || event.shiftKey) return;
-  const inFrame = JSON.parse(document.getElementById('frame-paths')?.textContent ?? '[]');
-  if (!inFrame.length) return;
-  event.preventDefault();
-  location.href = `${inFrame[Math.floor(Math.random() * inFrame.length)]}#play`;
-});
+// A touch screen with nothing that hovers: most likely no mouse or keyboard.
+// The stylesheet asks the same for .for-touch and .for-mouse.
+const touch = matchMedia('(hover: none) and (pointer: coarse)').matches;
+
+// "Play something" and "Surprise me" pick from the same games (home.json), and
+// not the one on this page or the one picked last. The link's own #play stays.
+const LAST = 'last-pick';
+for (const link of document.querySelectorAll('[data-random]')) {
+  link.addEventListener('click', (event) => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey) return;
+    const openers = JSON.parse(document.getElementById('openers').textContent);
+    const suited = openers.filter((game) => !(touch && game.needsComputer));
+    const others = suited.filter(({ path }) => path !== location.pathname && path !== store.get(LAST));
+    if (!others.length) return;
+    event.preventDefault();
+    const { path } = others[Math.floor(Math.random() * others.length)];
+    store.set(LAST, path);
+    location.href = path + link.hash;
+  });
+}
 if (location.hash === '#play' && start) {
   // Dropped from the address, so a copied link or a reload shows the page at rest.
   history.replaceState(null, '', location.pathname + location.search);
@@ -106,7 +115,11 @@ if (grid) {
   row.addEventListener('scroll', () => row.classList.toggle('is-scrolled', row.scrollLeft > 0), { passive: true });
   const empty = document.querySelector('[data-empty]');
   const count = document.querySelector('[data-count]');
+  const byTouch = document.querySelector('[data-by-touch]');
   let genre = '';
+  let touchOnly = false;
+
+  if (touch) grid.append(...[...grid.children].sort((a, b) => a.dataset.touchOrder - b.dataset.touchOrder));
 
   const apply = () => {
     // Folded the same way as data-text in build.mjs.
@@ -114,41 +127,56 @@ if (grid) {
     let shown = 0;
     for (const tile of grid.children) {
       const match =
-        (!genre || tile.dataset.genre === genre) && words.every((w) => tile.dataset.text.includes(w));
+        (!genre || tile.dataset.genre === genre) && !(touchOnly && 'needsComputer' in tile.dataset) && words.every((w) => tile.dataset.text.includes(w));
       tile.hidden = !match;
       if (match) shown += 1;
     }
     empty.hidden = shown > 0;
-    count.textContent = !genre && !words.length ? '' : shown === 1 ? '1 game shown' : `${shown} games shown`;
+    count.textContent = !genre && !touchOnly && !words.length ? '' : shown === 1 ? '1 game shown' : `${shown} games shown`;
   };
 
-  const pick = (value, remember = true) => {
-    genre = value;
-    if (remember) {
-      const url = new URL(location.href);
-      if (genre) url.searchParams.set('kind', genre);
-      else url.searchParams.delete('kind');
-      history.replaceState(null, '', url);
+  // The address holds the kind and the search, so a link or Back brings the same list.
+  const remember = () => {
+    const url = new URL(location.href);
+    for (const [key, value] of [['kind', genre], ['q', search.value.trim()]]) {
+      if (value) url.searchParams.set(key, value);
+      else url.searchParams.delete(key);
     }
+    history.replaceState(null, '', url);
+  };
+
+  const pick = (value) => {
+    genre = value;
     for (const c of chips) c.setAttribute('aria-pressed', String(c.dataset.chip === genre));
+    apply();
+  };
+  const pickTouchOnly = (on) => {
+    touchOnly = on;
+    byTouch.setAttribute('aria-pressed', String(on));
     apply();
   };
 
   search.addEventListener('input', apply);
-  for (const chip of chips) chip.addEventListener('click', () => pick(chip.dataset.chip));
+  search.addEventListener('change', remember);
+  for (const chip of chips) chip.addEventListener('click', () => { pick(chip.dataset.chip); remember(); });
+  byTouch.addEventListener('click', () => pickTouchOnly(!touchOnly));
   document.querySelector('[data-reset]').addEventListener('click', () => {
     search.value = '';
+    pickTouchOnly(false);
     pick('');
+    remember();
     search.focus();
   });
 
-  // Game pages link here with ?kind=<genre>.
-  const asked = new URLSearchParams(location.search).get('kind')?.toLowerCase();
+  // Other pages link here with ?kind=<genre>, and the home page with ?q=<tool>.
+  const params = new URLSearchParams(location.search);
+  const asked = params.get('kind')?.toLowerCase();
   const known = chips.find((c) => c.dataset.chip && c.dataset.chip.toLowerCase() === asked);
-  if (known) {
-    pick(known.dataset.chip, false);
-    // The address named a kind, so the reader came for the list, not the top of the page.
-    document.getElementById('games').scrollIntoView();
+  search.value = params.get('q') ?? '';
+  if (known || search.value) {
+    pick(known?.dataset.chip ?? '');
+    // The address named what to list, so the reader came for the list, not the top of the page.
+    document.getElementById('games').scrollIntoView({ behavior: 'instant' });
   }
 }
 
@@ -174,7 +202,7 @@ for (const frame of document.querySelectorAll('[data-reel]')) {
 // The browser leaves a link that is partly in view where it is; the keyboard
 // brings all of it into its row, clear of the faded edges. Only the row moves:
 // scrollIntoView would also cut short the page's own scroll to the link.
-for (const row of document.querySelectorAll('.reel, .ticker')) {
+for (const row of document.querySelectorAll('.reel')) {
   row.addEventListener('focusin', (event) => {
     if (!event.target.matches(':focus-visible')) return;
     const edge = parseFloat(getComputedStyle(row).scrollPaddingLeft);
@@ -184,13 +212,10 @@ for (const row of document.querySelectorAll('.reel, .ticker')) {
   });
 }
 
-// Put the moving row of titles back when focus leaves, or it runs on out of place.
-const ticker = document.querySelector('.ticker');
-ticker?.addEventListener('focusout', () => ticker.scrollTo(0, 0));
-
 // The window cuts the wall off, and focus on a tile that is out of sight
 // shows nothing. Tab stops only on tiles at least half in view; the rest stay
 // links, for a pointer and a screen reader, and every game is in "All games".
+// A tile's name keeps to the part that shows, or stays hidden if that is a strip.
 const hero = document.querySelector('.hero');
 if (hero) {
   const links = [...hero.querySelectorAll('.wall a')];
@@ -199,27 +224,20 @@ if (hero) {
     const right = Math.min(box.right, document.documentElement.clientWidth);
     for (const link of links) {
       const tile = link.getBoundingClientRect();
-      const seen = Math.max(0, Math.min(tile.right, right) - tile.left) * Math.max(0, Math.min(tile.bottom, box.bottom) - tile.top);
-      if (seen * 2 >= tile.width * tile.height && seen > 0) link.removeAttribute('tabindex');
+      const width = Math.max(0, Math.min(tile.right, right) - tile.left);
+      const height = Math.max(0, Math.min(tile.bottom, box.bottom) - tile.top);
+      const name = link.lastElementChild;
+      link.style.setProperty('--cut-right', `${tile.width - width}px`);
+      link.style.setProperty('--cut-bottom', `${tile.height - height}px`);
+      // A name shows whole or not at all.
+      const words = name.firstElementChild;
+      const whole = words.scrollWidth <= words.clientWidth && words.scrollHeight <= words.clientHeight + 1;
+      link.classList.toggle('is-cut', !whole || height < name.offsetHeight + 8);
+      if (width * height * 2 >= tile.width * tile.height && width * height > 0) link.removeAttribute('tabindex');
       else link.tabIndex = -1;
     }
   };
   addEventListener('resize', trim);
   trim();
-}
-
-// A row of games by tool is one Tab stop, and the arrow keys walk along it,
-// so the four rows do not stand as thirty stops before the rest of the page.
-for (const row of document.querySelectorAll('.made-row .reel')) {
-  const links = [...row.querySelectorAll('a')];
-  links.slice(1).forEach((link) => (link.tabIndex = -1));
-  row.addEventListener('keydown', (event) => {
-    const at = links.indexOf(document.activeElement);
-    const to = { ArrowRight: at + 1, ArrowLeft: at - 1, Home: 0, End: links.length - 1 }[event.key];
-    if (at < 0 || to === undefined || !links[to]) return;
-    event.preventDefault();
-    links[at].tabIndex = -1;
-    links[to].removeAttribute('tabindex');
-    links[to].focus();
-  });
+  document.fonts.ready.then(trim);
 }

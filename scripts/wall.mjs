@@ -21,9 +21,6 @@ export const codes = {
 // The three tiles that may load the full 960px screenshot, and that always show their name.
 export const large = ['sr', 'sw', 'br'];
 
-// Which part of a picture to keep when its tile crops it (CSS object-position).
-export const focus = { pk: '100% 50%', sw: '20% 50%', br: '0% 50%', ke: '80% 60%', ll: '50% 80%', cr: '25% 60%', ks: '50% 60%' };
-
 // `head: true` means the first row is the short one level with the site links.
 export const maps = {
   // 62rem and wider: PLAY is seven columns by two rows, the words five by two.
@@ -59,7 +56,8 @@ export const maps = {
       ff ff if gb sf pw pw cr cr
       cl cl sp sp pp ca is cr cr`,
   },
-  // A phone: the wall sits under PLAY and the button.
+  // A phone: the wall sits under PLAY and the button. The first tile drawn is
+  // the lead, which the build gives to `phoneLead` in home.json.
   small: {
     head: false,
     rows: `
@@ -74,9 +72,8 @@ export const maps = {
   },
 };
 
-// Turns a map into { code: { area, row, edge } }, where `area` is a CSS
-// grid-area, `row` the first row (from 0) and `edge` whether the tile reaches
-// the column that runs off the window.
+// Turns a map into { code: { area, row, span } }, where `area` is a CSS
+// grid-area, `row` the first row (from 0) and `span` how many columns wide.
 export function read(map) {
   const cells = map.rows.trim().split('\n').map((line) => line.trim().split(/\s+/));
   const width = cells[0].length;
@@ -96,7 +93,6 @@ export function read(map) {
       area: `${b.r1 + 1} / ${b.c1 + 1} / ${b.r2 + 2} / ${b.c2 + 2}`,
       row: b.r1,
       span: b.c2 - b.c1 + 1,
-      edge: b.c2 === width - 1,
     };
   }
   return tiles;

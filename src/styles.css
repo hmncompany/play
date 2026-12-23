@@ -4,12 +4,6 @@
   font-weight: 300 900;
   font-display: swap;
 }
-@font-face {
-  font-family: 'JetBrains Mono';
-  src: url('/fonts/JetBrainsMono-Variable.woff2') format('woff2-variations');
-  font-weight: 400 700;
-  font-display: swap;
-}
 /* The overrides are Satoshi's metrics, so a serif phrase set beside the sans
    sits on the same line box (taken from Human's design system). */
 @font-face {
@@ -34,11 +28,10 @@
   --signature: #e4f222;
   /* Satoshi has no Chinese or Japanese glyphs; the named faces after it have real heavy weights. */
   --sans: 'Satoshi', ui-sans-serif, system-ui, 'PingFang SC', 'Hiragino Sans', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Noto Sans SC', sans-serif;
-  --mono: 'JetBrains Mono', ui-monospace, 'Menlo', monospace;
   --serif: 'Instrument Serif', Georgia, serif;
 
   /* Six sizes of type and one scale of space; nothing is sized off them. */
-  --t-fact: 0.75rem;
+  --t-fact: 0.8125rem;
   --t-small: 0.875rem;
   --t-body: 1.0625rem;
   --t-title: 1.25rem;
@@ -93,6 +86,15 @@ h1, h2 { font-size: var(--t-head); font-weight: 800; line-height: 1.05; letter-s
 
 [hidden] { display: none !important; }
 
+/* Touch: words and links that only make sense with a mouse and keyboard, or
+   only without. app.js asks the same question of the screen. */
+@media (hover: none) and (pointer: coarse) {
+  .for-mouse { display: none !important; }
+}
+@media (hover: hover), (pointer: fine), (pointer: none) {
+  .for-touch { display: none !important; }
+}
+
 .skip {
   position: absolute; left: var(--gutter); top: -4rem; z-index: 3;
   padding: var(--s3) var(--s4); border-radius: var(--radius);
@@ -122,17 +124,18 @@ h1, h2 { font-size: var(--t-head); font-weight: 800; line-height: 1.05; letter-s
 main { flex: 1 0 auto; }
 
 .top {
-  display: flex; flex-wrap: wrap; align-items: center;
-  gap: var(--s2) var(--s5); padding-block: var(--s3);
+  display: flex; align-items: center;
+  gap: var(--s4); padding-block: var(--s3);
 }
-/* The three site links are one row on every page, in one order with one gap.
-   On a phone the row fills the width under PLAY and the button goes to its
-   right end; the narrowest phone has no room for all four on one line. */
-.top-links { display: flex; align-items: center; width: 100%; gap: clamp(var(--s3), 4vw, var(--s5)); }
+/* One row on every page. A phone has no room for About, which is in the footer. */
+.top-links { display: flex; align-items: center; margin-left: auto; gap: clamp(var(--s3), 4vw, var(--s5)); }
 .top nav { display: flex; gap: inherit; font-weight: 600; font-size: 0.9375rem; }
-.top .btn { margin-left: auto; padding-inline: var(--s4); }
+.top .btn { padding-inline: var(--s4); }
 .top nav a { display: inline-flex; align-items: center; min-height: 2.75rem; line-height: 1; white-space: nowrap; text-decoration: none; }
 .top nav a:hover { text-decoration: underline; text-decoration-color: var(--signature); }
+@media (max-width: 35.99rem) {
+  .top .nav-about, .top .btn-more { display: none; }
+}
 
 .lockup {
   /* A pixel lower than centred: the capitals then share a middle with the links' text. */
@@ -149,7 +152,6 @@ main { flex: 1 0 auto; }
 
 @media (min-width: 36rem) {
   .top { padding-block: var(--s4); }
-  .top-links { width: auto; margin-left: auto; }
 }
 
 /* Home: PLAY and a wall of screenshots share one grid. The wall runs off the
@@ -167,6 +169,10 @@ main { flex: 1 0 auto; }
      lowers the least it can be, which keeps the button on the first screen. */
   --band: clamp(min(5.5rem, 18svh), var(--row), 9rem);
   --head: var(--band);
+  /* The line and the button under PLAY, and the air between them. */
+  --lede: clamp(1.625rem, 2.5vw, 4rem);
+  --go: clamp(1.25rem, 1.8vw, 2.5rem);
+  --under-play: 1.5rem; --under-line: 1.25rem; --under-go: 1.5rem;
   /* The window is 100vw wide with or without a scrollbar, so the wall may be
      a scrollbar wider than the page; it is cut off, never scrolled to. */
   overflow-x: clip;
@@ -206,83 +212,78 @@ main { flex: 1 0 auto; }
 .masthead .lockup span span:nth-child(4) { animation-delay: 210ms; }
 @keyframes land { from { translate: 0 -0.18em; } }
 
-.hero-say { padding: var(--s4) var(--gutter) var(--s5) 0; }
-.lede { font-size: clamp(1.625rem, 2.3vw, 2.5rem); line-height: 1.08; }
+.hero-say { padding: var(--under-play) var(--gutter) var(--under-go) 0; }
+/* The capitals start 0.2em into their line, which is not air anyone sees. */
+.lede { margin-top: -0.2em; font-size: var(--lede); line-height: 1.08; }
 .lede span { display: block; text-wrap: balance; }
-.hero-go { display: flex; align-items: center; gap: var(--s2) var(--s4); margin-top: var(--s4); }
-.hero-go .start-pill { flex: none; text-decoration: none; }
+.hero-go { display: flex; align-items: center; gap: var(--s2) var(--s4); margin-top: var(--under-line); }
+.hero-go .start-pill { flex: none; font-size: var(--go); text-decoration: none; }
 .hero-go .start-pill:hover { scale: 1.04; }
 .hero-go .start-pill:active { scale: 0.97; }
 .hero-go .start-pill:focus-visible { outline-offset: 4px; border-radius: 999px; }
-.hero-note { max-width: 10rem; text-wrap: balance; font: 500 var(--t-fact)/1.4 var(--mono); color: var(--dim); }
+.hero-note { max-width: 10rem; text-wrap: balance; font: 500 var(--t-fact)/1.4 var(--sans); color: var(--dim); }
+@media (max-width: 21.99rem) { .hero-note { display: none; } }
 
 .wall {
   flex: 1; min-height: 0;
   display: grid; gap: var(--gap);
   grid-template-columns: repeat(var(--cols), var(--col)); grid-auto-rows: var(--row);
 }
-.wall li { display: none; position: relative; }
+.wall li { display: none; position: relative; container-type: inline-size; }
 .wall .in-small { display: block; grid-area: var(--small); }
 .wall a { display: block; height: 100%; border-radius: 3px; background: var(--raise); }
 .wall img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 3px; }
 .wall a:focus-visible { outline-offset: -2px; }
-/* A game's name: on ink, so it reads over any picture. It may run past a small
-   tile, over its neighbours. */
+/* A game's name, on ink so it reads over any picture. It stays inside its own
+   tile, and app.js moves it clear of what the window cuts off that tile. */
 .wall-name {
-  position: absolute; left: var(--s1); bottom: var(--s1); z-index: 1;
+  display: flex; gap: 0.5em; position: absolute; left: var(--s1); bottom: calc(var(--cut-bottom, 0px) + var(--s1));
+  max-width: calc(100% - var(--cut-right, 0px) - 2 * var(--s1));
   padding: 0.4rem 0.6rem; border-radius: 2px;
-  font: 700 var(--t-small)/1.15 var(--sans); white-space: nowrap;
+  font: 700 var(--t-small)/1.15 var(--sans);
   color: var(--chalk); background: var(--ink);
   opacity: 0; transition: opacity 140ms var(--ease);
 }
+/* Two lines at most; padding on the clamped box itself would show a third. */
+.wall-name > span { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
 .wall-name::before {
-  content: ''; display: inline-block; width: 0.5em; height: 0.6em; margin-right: 0.5em;
+  content: ''; flex: none; width: 0.5em; height: 0.6em; margin-top: 0.28em;
   background: var(--signature); clip-path: polygon(0 0, 100% 50%, 0 100%);
 }
-.wall li:hover, .wall li:focus-within { z-index: 2; }
 .wall a:hover .wall-name, .wall a:focus-visible .wall-name, .wall-big .wall-name { opacity: 1; }
-/* A small tile the window cuts: its name ends inside the part that shows.
-   One rule for each of the three maps, in windows that do not overlap. */
-@media (max-width: 35.99rem) {
-  .wall .edge-small .wall-name { left: auto; right: calc(var(--col) * 0.6 + var(--s1)); }
+/* A tile one column wide has little room: the mark goes and the letters shrink. */
+@container (max-width: 9rem) {
+  .wall-name { padding: 0.35rem 0.4rem; font-size: 0.8125rem; }
+  .wall-name::before { display: none; }
 }
-@media (min-width: 36rem) and (max-width: 39.99rem), (min-width: 36rem) and (max-width: 61.99rem) and (min-height: 30.01rem) {
-  .wall .edge-mid .wall-name { left: auto; right: calc(var(--col) * 0.5 + var(--s1)); }
-}
-@media (min-width: 62rem), (min-width: 40rem) and (max-height: 30rem) {
-  .wall .edge-wide .wall-name { left: auto; right: calc(var(--col) * 0.5 + var(--s1)); }
-}
-/* Nothing hovers on a touch screen, so there a tile two columns wide or more
-   always carries its name, cut short to fit the tile. */
+/* Nothing hovers on a touch screen, so there every tile with the room shows its name. */
 @media (hover: none) {
-  .wall-name { max-width: calc(100% - 2 * var(--s1)); overflow: hidden; text-overflow: ellipsis; }
+  @container (min-width: 9rem) { .wall-name { opacity: 1; } }
 }
-@media (hover: none) and (max-width: 35.99rem) {
-  .wall .named-small .wall-name { opacity: 1; }
-}
-@media (hover: none) and (min-width: 36rem) and (max-width: 39.99rem), (hover: none) and (min-width: 36rem) and (max-width: 61.99rem) and (min-height: 30.01rem) {
-  .wall .named-mid .wall-name { opacity: 1; }
-}
-@media (hover: none) and (min-width: 62rem), (hover: none) and (min-width: 40rem) and (max-height: 30rem) {
-  .wall .named-wide .wall-name { opacity: 1; }
-}
+/* Only unseen: it is still the link's name for a screen reader. */
+.wall .is-cut .wall-name { opacity: 0 !important; }
 
 @media (min-width: 36rem) {
   .home {
-    --cols: 9; --seen: 8.5; --play: 6; --rows: 12; --fold: 5;
+    --cols: 9; --seen: 8.5; --play: 6; --rows: 12; --say: 3;
+    --under-play: 2rem; --under-line: 1.75rem; --under-go: 2rem;
     /* PLAY spans whole columns, and two rows are as tall as its capitals. */
     --type: calc((var(--play) * var(--col) + (var(--play) - 1) * var(--gap)) / 2.55);
     --row: calc((var(--type) * 0.75 - var(--gap)) / 2);
     --step: calc(var(--row) + var(--gap));
+    /* What the line and the button need, less the rows kept for them: a narrow
+       window makes the second of those rows taller by the difference. */
+    --slack: max(0px, var(--under-play) + 1.96 * var(--lede) + var(--under-line) + max(3.25rem, 2.5 * var(--go)) + var(--under-go) - var(--say) * var(--step) - var(--gap));
+    --tracks: var(--head) repeat(3, var(--row)) calc(var(--row) + var(--slack)) repeat(calc(var(--rows) - 4), var(--row));
     /* The whole wall, less most of its last row: that row is always cut. */
-    --wall: calc(var(--rows) * var(--step) - var(--row) * 0.45);
+    --wall: calc(var(--rows) * var(--step) + var(--slack) - var(--row) * 0.45);
   }
   /* Where the window's bottom edge would show under a third of a row, a
      sliver, the wall starts lower by that much and the edge falls between two
      rows instead. A window taller than the wall cuts nothing. */
   @supports (height: mod(10px, 3px)) {
     .home {
-      --sliver: mod(100svh - var(--band) - var(--gap), var(--step));
+      --sliver: mod(100svh - var(--band) - var(--slack) - var(--gap), var(--step));
       --head: calc(var(--band) + min(var(--sliver) + 1px, max(0px, (var(--row) / 3 - var(--sliver)) * 999), max(0px, var(--band) + var(--wall) - 100svh)));
     }
   }
@@ -291,28 +292,26 @@ main { flex: 1 0 auto; }
   .hero {
     display: grid; gap: var(--gap);
     grid-template-columns: repeat(var(--cols), var(--col));
-    grid-template-rows: var(--head) repeat(var(--rows), var(--row));
+    grid-template-rows: var(--tracks);
     margin-top: calc(-1 * var(--head));
     height: min(100svh, var(--head) + var(--wall));
     /* Never shorter than the rows that hold the button. */
-    min-height: calc(var(--head) + var(--fold) * var(--step) + var(--s4));
+    min-height: calc(var(--head) + (var(--say) + 2) * var(--step) + var(--slack));
   }
   .masthead { grid-area: 2 / 1 / 4 / span var(--play); align-self: end; position: relative; z-index: 1; }
   .masthead .lockup { font-size: var(--type); }
   .hero-say {
-    grid-area: 4 / 1 / 7 / 6; position: relative; z-index: 1;
-    display: flex; flex-direction: column; justify-content: flex-end;
-    padding: 0 var(--s4) 0 0;
+    grid-area: 4 / 1 / span var(--say) / 6; position: relative; z-index: 1;
+    padding: calc(var(--under-play) - var(--gap)) var(--s4) 0 0;
   }
-  .wall { grid-area: 1 / 1 / -1 / -1; grid-template-rows: var(--head) repeat(var(--rows), var(--row)); }
+  .wall { grid-area: 1 / 1 / -1 / -1; grid-template-rows: var(--tracks); }
   .wall .in-small { display: none; }
   .wall .in-mid { display: block; grid-area: var(--mid); }
 }
 
 /* Wide, and a phone held sideways, where a shorter stack keeps the button on the first screen. */
 @media (min-width: 62rem), (min-width: 40rem) and (max-height: 30rem) {
-  .home { --cols: 13; --seen: 12.5; --play: 7; --rows: 9; --fold: 4; }
-  .hero-say { grid-area: 4 / 1 / 6 / 6; }
+  .home { --cols: 13; --seen: 12.5; --play: 7; --rows: 9; --say: 2; }
   .wall .in-mid { display: none; }
   .wall .in-wide { display: block; grid-area: var(--wide); }
 }
@@ -324,9 +323,12 @@ main { flex: 1 0 auto; }
 .player { display: grid; gap: var(--s5); padding-top: var(--page-top); }
 .stage { min-width: 0; }
 
-.player-line { margin-top: var(--s3); max-width: 34rem; color: var(--dim); }
-.player-notes { display: flex; flex-wrap: wrap; gap: var(--s1) var(--s5); margin-top: var(--s4); font: 500 var(--t-fact)/1.5 var(--mono); }
-.player-notes li::before { content: ''; display: inline-block; width: 0.4rem; height: 0.4rem; margin-right: 0.6em; background: var(--signature); vertical-align: 0.1em; }
+.player-line { margin-top: var(--s4); max-width: 34rem; font-size: var(--t-title); line-height: 1.4; color: var(--dim); }
+.player-how { margin-top: var(--s5); }
+.player-how h2 { font-size: var(--t-small); font-weight: 500; line-height: 1.5; letter-spacing: 0; color: var(--dim); }
+.player-how p { margin-top: var(--s1); max-width: 34rem; font-size: var(--t-title); font-weight: 700; line-height: 1.35; letter-spacing: -0.01em; }
+.player-note { margin-top: var(--s5); font-size: var(--t-small); }
+.player-note::before { content: ''; display: inline-block; width: 0.4rem; height: 0.4rem; margin-right: 0.6em; background: var(--signature); vertical-align: 0.1em; }
 
 .screen {
   position: relative; aspect-ratio: 16 / 10; overflow: hidden;
@@ -338,6 +340,11 @@ main { flex: 1 0 auto; }
   border: 0; object-fit: cover; display: block;
 }
 .screen-poster { background: var(--raise); }
+/* Said over the poster, before anyone presses Play on a screen without keys. */
+.stage-note { margin-bottom: var(--s4); padding: var(--s3) var(--s4); font-size: var(--t-body); line-height: 1.4; border: 1px solid var(--signature); border-radius: var(--s3); }
+.stage-note strong { display: block; font-weight: 800; }
+.stage-note a { display: inline-block; padding-block: 0.6rem; }
+.stage:fullscreen .stage-note { display: none !important; }
 /* Full screen takes the bar along, so Stop and Exit stay on screen. */
 .stage:fullscreen { display: flex; flex-direction: column; background: var(--ink); }
 .stage:fullscreen .screen { flex: 1; height: auto; aspect-ratio: auto; border: 0; border-radius: 0; }
@@ -350,7 +357,7 @@ main { flex: 1 0 auto; }
 .screen.is-loaded iframe { opacity: 1; }
 .screen-loading {
   position: absolute; inset: 0; display: grid; place-items: center; padding: var(--s5);
-  font: italic 400 var(--t-voice)/1.1 var(--serif); text-align: center;
+  font: 800 var(--t-head)/1.1 var(--sans); letter-spacing: -0.03em; text-align: center;
 }
 
 /* The whole poster starts the game. Many posters are title screens with a
@@ -396,31 +403,35 @@ main { flex: 1 0 auto; }
 .bar > :active { background: var(--line-strong); }
 .bar > :focus-visible { outline-offset: -3px; }
 .bar > .bar-out { color: var(--dim); font-weight: 500; }
-/* While a game plays the bar is only about that game, and on a phone its three
-   controls size to their words so "Exit full screen" is never cut. */
-.screen.is-playing + .bar > a:not(.bar-out) { display: none; }
-.screen.is-playing + .bar > * { flex: 1 1 auto; padding-inline: var(--s2); }
-.screen.is-playing + .bar svg { display: none; }
-.bar-next { display: none; color: var(--dim); font-weight: 500; overflow: hidden; text-overflow: ellipsis; }
+/* While a game plays, the bar is about that game and the one after it. On a
+   phone the next game has the second row to itself. */
+.screen.is-playing + .bar > [data-random] { display: none; }
+.screen.is-playing + .bar > :not(.bar-next) { flex: 1 1 auto; padding-inline: var(--s2); }
+.screen.is-playing + .bar > :not(.bar-next) svg { display: none; }
+.bar > .bar-next { flex: 1 1 100%; }
+.bar-next span { min-width: 0; color: var(--dim); font-weight: 500; overflow: hidden; text-overflow: ellipsis; }
 
-.facts { font-size: var(--t-small); align-self: start; border-bottom: 1px solid var(--line); }
-.facts div { display: grid; grid-template-columns: 6rem minmax(0, 1fr); gap: var(--s4); padding-block: 0.6rem; border-top: 1px solid var(--line); }
+.facts { font-size: var(--t-small); }
+.facts dl { border-bottom: 1px solid var(--line); }
+.facts dl div { display: grid; grid-template-columns: 6rem minmax(0, 1fr); gap: var(--s4); padding-block: 0.6rem; border-top: 1px solid var(--line); }
 .facts dt { color: var(--dim); }
-.facts dd { font: 400 0.8125rem/1.6 var(--mono); overflow-wrap: anywhere; }
+.facts dd { overflow-wrap: anywhere; }
+/* Where it comes from, for the few who look. */
+.facts p { display: flex; flex-wrap: wrap; gap: 0 var(--s5); padding-top: var(--s2); }
+.facts p a { display: inline-flex; align-items: center; min-height: 2.75rem; color: var(--dim); overflow-wrap: anywhere; }
+.facts p a:hover { color: var(--chalk); }
 
 @media (min-width: 36rem) {
   /* One row: the next game's name gives way before anything wraps. */
   .bar { background: var(--raise); gap: 0; flex-wrap: nowrap; }
   .bar > * { flex: none; min-height: 3rem; padding: 0 1.1rem; border-right: 1px solid var(--line-strong); }
-  .bar > [data-random] + a { flex: 0 1 auto; border-right: 0; }
-  .screen.is-playing + .bar > * { flex: none; padding-inline: 1.1rem; }
-  .screen.is-playing + .bar svg { display: block; }
-  .bar > .bar-out { margin-left: auto; border-right: 0; }
-  .bar-next { display: block; }
+  .screen.is-playing + .bar > :not(.bar-next) { flex: none; padding-inline: 1.1rem; }
+  .screen.is-playing + .bar > :not(.bar-next) svg { display: block; }
+  .bar > .bar-next { flex: 0 1 auto; margin-left: auto; border-right: 0; border-left: 1px solid var(--line-strong); }
 }
 
 @media (min-width: 36rem) and (max-width: 61.99rem) and (min-height: 30.01rem) {
-  .facts { display: grid; grid-template-columns: 1fr 1fr; column-gap: var(--s6); }
+  .facts dl { display: grid; grid-template-columns: 1fr 1fr; column-gap: var(--s6); }
 }
 
 @media (min-width: 62rem), (min-width: 40rem) and (max-height: 30rem) {
@@ -430,8 +441,10 @@ main { flex: 1 0 auto; }
     padding-top: var(--s4);
   }
   .player-head { grid-area: head; max-width: 30rem; }
+  .player-title { font-size: clamp(2rem, 3.6vw, 3.25rem); line-height: 1; letter-spacing: -0.04em; overflow-wrap: break-word; }
   .stage { grid-area: stage; }
-  .facts { grid-area: facts; max-width: 30rem; }
+  /* The column starts and ends with the screen. */
+  .facts { grid-area: facts; align-self: end; max-width: 30rem; }
 }
 
 /* A phone held sideways: the game takes the width and the height of the window. */
@@ -476,12 +489,12 @@ main { flex: 1 0 auto; }
 .tile-blank { display: grid; place-items: center; height: 100%; padding: var(--s4); font-weight: 800; font-size: var(--t-title); line-height: 1.1; text-align: center; }
 .tile-title { margin-top: var(--s3); font-weight: 700; font-size: var(--t-body); line-height: 1.2; letter-spacing: -0.01em; }
 .tile-line {
+  text-wrap: pretty;
   margin-top: var(--s1); font-size: var(--t-small); line-height: 1.4; color: var(--dim);
-  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden;
 }
-.tile-facts { display: flex; gap: 0 0.9em; margin-top: var(--s2); font: 500 var(--t-fact)/1.5 var(--mono); color: var(--dim); }
-.tile-facts span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.tile-facts span:first-child { flex: none; color: var(--chalk); }
+.tile-facts { display: flex; flex-wrap: wrap; gap: 0 0.9em; margin-top: var(--s2); font: 500 var(--t-fact)/1.5 var(--sans); color: var(--dim); }
+.tile-facts span { white-space: nowrap; }
+.tile-facts span:first-child { color: var(--chalk); }
 
 /* Home, under the wall: sections that each set games a different way, so
    the page is not one list. All of them are plain links without the script. */
@@ -503,26 +516,42 @@ main { flex: 1 0 auto; }
 /* BEHAVIOR: no snapping under the keyboard. A tile half out of the row is
    scrolled into view on focus, and the snap pulled the row straight back. */
 .reel:has(:focus-visible) { scroll-snap-type: none; }
-.reel > .tile { flex: none; width: var(--tile); scroll-snap-align: start; }
+.reel > li { flex: none; width: var(--tile); scroll-snap-align: start; }
 
-.reel-large { --tile: clamp(15rem, 78vw, 30rem); --shot: 0.625; }
+.reel-large { --tile: clamp(15rem, 80vw, 38rem); --shot: 0.625; }
 .reel-large .tile-title { margin-top: var(--s4); font-size: clamp(1.375rem, 2.2vw, 1.75rem); font-weight: 800; line-height: 1.1; letter-spacing: -0.025em; }
 .reel-large .tile-line { font-size: var(--t-body); }
 .reel-large .tile-shot::after { width: 3.5rem; height: 3.5rem; left: var(--s4); bottom: var(--s4); }
 
-/* A few pictures, each cropped square and large. */
-.reel-square { --tile: clamp(15rem, 70vw, 28rem); --shot: 1; }
-.reel-square .tile-shot { aspect-ratio: 1; }
-.reel-square .tile-facts { display: none; }
-@media (min-width: 40rem) {
-  .reel-square .reel > .tile { flex: 1 0 0; }
+/* The tools: tall pictures that fill the row, and scroll only where they cannot. */
+.shelf-line { margin-top: var(--s3); color: var(--dim); }
+.reel-tall { --tile: clamp(13rem, 62vw, 17rem); --shot: 1.3333; }
+.tool { position: relative; }
+.tool-shot { display: block; overflow: hidden; aspect-ratio: 3 / 4; border-radius: var(--radius); background: var(--raise); }
+.tool-shot img { display: block; width: 100%; height: 100%; object-fit: cover; transition: scale 400ms var(--ease); }
+.tool:has(a:hover) .tool-shot img { scale: 1.04; }
+.tool h3 { margin: var(--s4) 0 0; font-size: clamp(1.25rem, 1.7vw, 1.75rem); font-weight: 800; line-height: 1.1; letter-spacing: -0.03em; }
+.tool h3 a { text-decoration: none; }
+.tool h3 a:hover { text-decoration: underline; text-decoration-color: var(--signature); text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+.tool-game { display: inline-flex; align-items: center; min-height: 2.25rem; font-size: var(--t-small); color: var(--dim); text-decoration: none; }
+.tool-game:hover { color: var(--chalk); text-decoration: underline; text-decoration-color: var(--signature); }
+@media (min-width: 62rem) {
+  .reel-tall .reel { mask-image: none; }
+  .reel-tall .reel > li { flex: 1 0 0; width: auto; min-width: 0; }
 }
 
-.reel-small { --tile: clamp(8.5rem, 36vw, 11rem); --shot: 0.625; }
-.reel-small .reel { gap: var(--s3); }
-.reel-small .tile-title { margin-top: var(--s2); font-size: var(--t-small); font-weight: 600; }
-.reel-small .tile-line, .reel-small .tile-facts { display: none; }
-.reel-small .tile-shot::after { width: 2rem; height: 2rem; left: 0.4rem; bottom: 0.4rem; }
+/* One large picture and two beside it. */
+.spread { display: grid; gap: var(--s5) var(--s4); grid-template-columns: 1fr 1fr; margin-top: var(--s5); }
+.spread .tile:first-child { grid-column: 1 / -1; }
+/* Wide enough to leave out the line of controls along the foot of Papertrails. */
+.spread .tile:not(:first-child) .tile-shot { aspect-ratio: 16 / 8.8; }
+.spread .tile-facts { display: none; }
+.spread .tile:first-child .tile-title { margin-top: var(--s4); font-size: clamp(1.375rem, 2.2vw, 1.75rem); font-weight: 800; line-height: 1.1; letter-spacing: -0.025em; }
+@media (min-width: 48rem) {
+  .spread { grid-template-columns: 2fr 1fr; column-gap: var(--s5); }
+  .spread .tile:first-child { grid-area: 1 / 1 / 3 / 2; }
+  .spread .tile:first-child .tile-shot { flex: 1; aspect-ratio: auto; }
+}
 
 .reel-step {
   position: absolute; top: calc(var(--tile) * var(--shot) / 2); translate: 0 -50%; z-index: 1;
@@ -548,7 +577,7 @@ main { flex: 1 0 auto; }
   border-top: 1px solid var(--line); text-decoration: none;
 }
 .kinds-name { white-space: nowrap; font-size: clamp(2rem, 3.9vw, 3.75rem); font-weight: 800; line-height: 1; letter-spacing: -0.04em; }
-.kinds-count { align-self: flex-start; margin-top: 0.9rem; font: 500 var(--t-fact)/1 var(--mono); color: var(--dim); }
+.kinds-count { align-self: flex-start; margin-top: 0.9rem; font: 500 var(--t-fact)/1 var(--sans); color: var(--dim); }
 .kinds-shot { flex: none; width: 5.5rem; margin-left: auto; }
 .kinds-shot img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; border-radius: var(--radius); background: var(--raise); }
 .kinds-shot span { display: none; }
@@ -556,7 +585,7 @@ main { flex: 1 0 auto; }
   text-decoration: underline; text-decoration-color: var(--signature); text-decoration-thickness: 0.07em; text-underline-offset: 0.12em;
 }
 
-@media (min-width: 36rem) and (max-width: 61.99rem) {
+@media (min-width: 42rem) and (max-width: 61.99rem) {
   .kinds-list { display: grid; grid-template-columns: 1fr 1fr; column-gap: var(--s6); }
 }
 
@@ -577,7 +606,7 @@ main { flex: 1 0 auto; }
     position: absolute; top: 0.3rem; right: 0; width: var(--frame); margin: 0;
     opacity: 0; transition: opacity 140ms var(--ease);
   }
-  .kinds-shot span { display: block; margin-top: var(--s3); font: 500 var(--t-fact)/1.5 var(--mono); color: var(--dim); }
+  .kinds-shot span { display: block; margin-top: var(--s3); font: 500 var(--t-fact)/1.5 var(--sans); color: var(--dim); }
   .kinds-list a:hover .kinds-shot, .kinds-list a:focus-visible .kinds-shot,
   .kinds-list:not(:hover):not(:focus-within) li:first-child .kinds-shot { opacity: 1; }
   .kinds-list:has(a:hover) a:focus-visible:not(:hover) .kinds-shot { opacity: 0; }
@@ -599,7 +628,7 @@ main { flex: 1 0 auto; }
 .feature-shot { display: block; overflow: hidden; margin-inline: calc(-1 * var(--gutter)); background: var(--raise); }
 .feature-shot img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; transition: scale 400ms var(--ease); }
 .feature:has(a:hover) .feature-shot img { scale: 1.03; }
-.feature-facts { display: flex; flex-wrap: wrap; gap: 0 1.2em; font: 500 var(--t-fact)/1.5 var(--mono); color: var(--dim); }
+.feature-facts { display: flex; flex-wrap: wrap; gap: 0 1.2em; font: 500 var(--t-fact)/1.5 var(--sans); color: var(--dim); }
 .feature-facts span:first-child { color: var(--chalk); }
 .feature h2 { margin-top: var(--s3); font-size: clamp(2.75rem, 6.4vw, 5.75rem); font-weight: 900; line-height: 0.92; letter-spacing: -0.045em; }
 .feature h2 a { text-decoration: none; }
@@ -609,44 +638,6 @@ main { flex: 1 0 auto; }
 @media (min-width: 62rem) {
   .feature { grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); gap: var(--s6); align-items: end; }
   .feature-shot { order: 1; margin-inline: 0 calc(-1 * var(--gutter)); border-radius: var(--s3) 0 0 var(--s3); }
-}
-
-/* Made with: one row for each tool, small pictures, close together. */
-.made-line { margin-top: var(--s3); font-size: clamp(1.375rem, 2.2vw, 2rem); line-height: 1.15; color: var(--dim); }
-.made-row { margin-top: var(--s5); padding-top: var(--s4); border-top: 1px solid var(--line); }
-.made-row h3 { margin: 0; font-size: var(--t-title); font-weight: 800; line-height: 1.2; letter-spacing: -0.02em; }
-.made-row .reel-frame { margin-top: var(--s4); }
-@media (min-width: 62rem) {
-  .made-row { display: grid; grid-template-columns: 13rem minmax(0, 1fr); align-items: start; padding-top: var(--s5); }
-  .made-row .reel-frame { margin-top: 0; }
-  .made-row .reel-back { left: -1.375rem; }
-}
-
-/* A band of titles that drifts past. It stops under the pointer, and stands
-   still for the keyboard so the title in focus can be brought into view. */
-.ticker {
-  overflow: hidden; margin: var(--section) calc(-1 * var(--gutter)) 0; padding-block: var(--s4);
-  scroll-padding-inline: var(--gutter);
-  border-block: 1px solid var(--line);
-  mask-image: linear-gradient(to right, transparent, #000 var(--gutter), #000 calc(100% - var(--gutter)), transparent);
-}
-.ticker-track { display: flex; width: max-content; animation: ticker calc(var(--games) * 7s) linear infinite; }
-.ticker:hover .ticker-track { animation-play-state: paused; }
-.ticker:has(:focus-visible) .ticker-track { animation: none; }
-@keyframes ticker { to { translate: -50% 0; } }
-.ticker ul { display: flex; align-items: center; }
-.ticker li { padding-inline: clamp(1rem, 2.5vw, 2.25rem); }
-.ticker a {
-  display: inline-flex; align-items: center; min-height: 2.75rem; white-space: nowrap;
-  font-size: clamp(2.25rem, 5.2vw, 4.5rem); line-height: 1.15; color: var(--dim); text-decoration: none;
-  transition: color 140ms var(--ease);
-}
-.ticker a:hover, .ticker a:focus-visible { color: var(--chalk); text-decoration: underline; text-decoration-color: var(--signature); text-decoration-thickness: 2px; text-underline-offset: 0.14em; }
-.ticker a:focus-visible { outline-offset: -2px; }
-@media (prefers-reduced-motion: reduce) {
-  .ticker-track { width: auto; }
-  .ticker ul { flex-wrap: wrap; padding-left: var(--gutter); }
-  .ticker ul[aria-hidden] { display: none; }
 }
 
 /* The catalogue */
@@ -681,7 +672,7 @@ main { flex: 1 0 auto; }
   border: 1px solid var(--line-strong); border-radius: 999px; cursor: pointer;
   transition: scale 140ms var(--ease);
 }
-.chip span { margin-left: 0.3em; font: 500 var(--t-fact)/1 var(--mono); color: var(--dim); }
+.chip span { margin-left: 0.3em; font: 500 var(--t-fact)/1 var(--sans); color: var(--dim); }
 .chip:hover { border-color: var(--chalk); }
 .chip:active { scale: 0.96; }
 .chip[aria-pressed='true'] { color: var(--ink); background: var(--signature); border-color: var(--signature); }
@@ -697,21 +688,23 @@ main { flex: 1 0 auto; }
 .search input:hover { border-color: var(--dim); }
 .search input:focus-visible { outline-offset: 0; border-radius: 999px; }
 
-.count { font: 500 var(--t-fact)/1.5 var(--mono); color: var(--dim); }
+.count { font: 500 var(--t-fact)/1.5 var(--sans); color: var(--dim); }
 .count:not(:empty) { padding-top: var(--s4); }
 .count:not(:empty) + .grid { padding-top: var(--s4); }
 
 .grid { --columns: 2; display: grid; grid-template-columns: repeat(var(--columns), minmax(0, 1fr)); gap: var(--s5) var(--s4); padding-top: var(--s5); }
 .grid .tile-line { display: none; }
+/* On a touch screen the games that play by touch come first. */
+@media (hover: none) and (pointer: coarse) { .grid .tile:has(.for-touch) { order: 1; } }
 
 .empty { padding-block: var(--s6) var(--s5); }
-.empty h3 { margin: 0; font-size: var(--t-voice); line-height: 1.1; }
+.empty h3 { margin: 0; font-size: var(--t-head); font-weight: 800; line-height: 1.1; letter-spacing: -0.03em; }
 .empty p { margin-block: var(--s3) var(--s5); color: var(--dim); }
 
 @media (min-width: 36rem) {
   .grid { row-gap: var(--s6); }
   .grid:not(.grid-wide) { --columns: 3; }
-  .grid .tile-line { display: -webkit-box; }
+  .grid .tile-line { display: block; }
 }
 
 @media (min-width: 62rem) {

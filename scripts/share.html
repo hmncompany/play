@@ -1,14 +1,27 @@
 <!doctype html>
-<!-- The picture shown when a link to the site is shared: public/share.png.
-     To redraw it, open this file in a 1200 by 630 window and save a screenshot. -->
+<!-- The picture shown when a link to the site is shared: public/share.jpg.
+     To redraw it, open this file in a 1200 by 630 window and save a screenshot as a JPEG. -->
 <meta charset="utf-8">
 <style>
 @font-face { font-family: 'Satoshi'; src: url('../public/fonts/Satoshi-Variable.woff2'); font-weight: 300 900; }
 @font-face { font-family: 'Instrument Serif'; src: url('../public/fonts/InstrumentSerif-Italic.woff2'); font-style: italic; }
-html, body { margin: 0; height: 100%; background: #121212; }
-body { box-sizing: border-box; padding: 72px 80px; display: flex; flex-direction: column; justify-content: space-between; }
-h1 { margin: 0 0 0 -0.08em; font: 900 400px/0.76 'Satoshi'; letter-spacing: -0.05em; color: #e4f222; }
-p { margin: 0; font: italic 400 64px/1.08 'Instrument Serif'; color: #fafaf9; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: #121212; }
+.say { position: absolute; left: 48px; top: 0; bottom: 0; display: flex; flex-direction: column; justify-content: center; gap: 40px; }
+h1 { margin: 0 0 0 -0.06em; font: 900 236px/0.74 'Satoshi'; color: #e4f222; white-space: nowrap; }
+h1 span { display: inline-block; }
+p { margin: 0; font: italic 400 52px/1.1 'Instrument Serif'; color: #fafaf9; }
+ul { position: absolute; left: 676px; top: -12px; width: 580px; height: 654px; margin: 0; padding: 0; display: grid; grid-template: repeat(6, 1fr) / repeat(4, 1fr); gap: 10px; list-style: none; }
+li { overflow: hidden; border-radius: 6px; }
+img { display: block; width: 100%; height: 100%; object-fit: cover; }
 </style>
-<h1>PLAY</h1>
-<p>Games people made with AI.<br>Free to play, right here.</p>
+<div class="say">
+  <h1><span>P</span><span style="margin-left:-0.035em">L</span><span style="margin-left:0.03em">A</span><span style="margin-left:0.04em">Y</span></h1>
+  <p>Games people made with AI.<br>Free to play, right here.</p>
+</div>
+<ul>
+  <li style="grid-area:1/1/4/5"><img src="../public/shots/salmon-run.webp" alt=""></li>
+  <li style="grid-area:4/1/6/3"><img src="../public/shots/sky-whale.webp" alt="" style="object-position:20% 50%"></li>
+  <li style="grid-area:4/3/6/5"><img src="../public/shots/casa-de-gemas.webp" alt=""></li>
+  <li style="grid-area:6/1/7/3"><img src="../public/shots/tidewater.webp" alt=""></li>
+  <li style="grid-area:6/3/7/5"><img src="../public/shots/coast-run.webp" alt="" style="object-position:25% 60%"></li>
+</ul>

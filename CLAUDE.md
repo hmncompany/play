@@ -6,14 +6,17 @@ A static catalogue of open source games made with AI. Each game runs from its ma
 
 ## Layout
 
-- `games.json` is the catalogue, and its order is the order on the site.
+- `games.json` is the catalogue. The build orders "All games" itself: games with a strong picture (`poster`) first, led by those chosen in `home.json`, and no two of one kind side by side where that can be avoided. Within a kind, the order of `games.json` holds. A touch screen gets the same order with the games that play by touch first.
+- `home.json` holds the choices made by hand, as slugs: see "The home page's choices" below.
 - `site.json` holds the site name, address, and the two GitHub forms the site links to: `submitUrl` (the button on `/submit/`) and `removeUrl` (asking for a game to be taken down).
-- `scripts/build.mjs` writes the whole site into `dist/`: the home page, a page per game, `/about/`, `/submit/`, `404.html`, the sitemap and robots.txt. `src/` has the stylesheet and the page script; `public/` is copied as is (`public/shots/<slug>.webp` are the screenshots, `public/shots/480/` the small copies the tiles use). `public/share.png` is the picture links to the site show; `scripts/share.html` says how to redraw it.
-- The home page opens on the wall: the wordmark set into a mosaic of screenshots, each a link to its game. `scripts/wall.mjs` draws it as three maps (wide, mid, small) of two-letter codes; the build refuses a map whose code is not one rectangle. A game on the wall that leaves `games.json` is replaced by the first game not on it. "Play something" links to the first game that plays in the frame, and with the script running picks one at random; a game page opened with `#play` starts at once. It is the home page's only random button.
-- Under the wall, the sections in `build.mjs` ("The home page under the wall") are chosen from `games.json` alone: a row of large pictures with each game's sentence, the kinds, one game as a band, a row for each of the four tools makers name most, a moving row of titles, and a row of relaxing games. The places that show a picture large (the first row, the picture beside the kinds, the band, the relaxing row) take only games marked `"poster": true`, in catalogue order; a kind with no such game shows its first. `show()` keeps any game to two places above "All games", counting the wall as one; the wall's three large tiles appear nowhere else there. "All games" below them lists every game in tiles of one size. A tile's facts line holds the kind and at most one short mark; everything else about a game goes on its own page.
+- `scripts/build.mjs` writes the whole site into `dist/`: the home page, a page per game, `/about/`, `/submit/`, `404.html`, the sitemap and robots.txt. `src/` has the stylesheet and the page script; `public/` is copied as is (`public/shots/<slug>.webp` are the screenshots, `public/shots/480/` the small copies the tiles use). `public/share.jpg` is the picture links to the site show; `scripts/share.html` says how to redraw it.
+- The home page opens on the wall: the wordmark set into a mosaic of screenshots, each a link to its game. `scripts/wall.mjs` draws it as three maps (wide, mid, small) of two-letter codes; the build refuses a map whose code is not one rectangle. A game on the wall that leaves `games.json` is replaced by the first game not on it. "Play something" (the home page's only random button) and "Surprise me" (on a game page) draw from the same openers: never the same game twice in a row, and on a touch screen only games that play by touch. Without the script each is a link to one opener. A game page opened with `#play` starts at once.
+- Under the wall come the sections in `build.mjs` ("The home page under the wall"): a row of large pictures to start with, the kinds with a picture that changes, one game as a band, a tall tile for each of five tools, and three relaxing games. "All games" below them lists every game in tiles of one size, with chips and a search. The address can carry either (`/?kind=Puzzle#games`, `/?q=Cursor#games`), and the search reads `madeWith`, which is how a tool's tile links to its games. A tile's facts line holds the kind, then "Needs a computer" (on a touch screen only) and "New tab" where they apply; everything else about a game goes on its own page.
+- On a touch screen, a game marked `needsComputer` says so above its picture and links to a similar game that plays by touch, and "All games" gains a "Plays by touch" chip.
+- "Next game" goes round the strong pictures of one kind and then on to the next kind, so every game leads somewhere and no two games lead only to each other.
 - `/submit/` tells a maker what a game needs, in the same six points as "What gets listed" below, and `.github/ISSUE_TEMPLATE/submit-game.yml` asks them to confirm those points. Change all three together.
 - The site shows no count of games in a sentence or heading, so nothing reads wrong as the catalogue grows.
-- The look is Human's brand: an ink ground (#121212), chalk text, warm grey hairlines and one colour, chartreuse #E4F222 (text and marks on ink, or a fill carrying ink text). Satoshi for everything, Instrument Serif italic for a phrase in another register, JetBrains Mono for small facts. The screenshots supply all other colour.
+- The look is Human's brand: an ink ground (#121212), chalk text, warm grey hairlines and one colour, chartreuse #E4F222 (text and marks on ink, or a fill carrying ink text). Satoshi for everything; Instrument Serif italic only for the line beside PLAY, the band's line and the opening of `/about/` and `/submit/`. The screenshots supply all other colour.
 - `scripts/check.mjs` confirms each game's repo is public with a licence and its address answers. `--write` saves the licence and whether the address allows framing (`embed`).
 - `scripts/shots.mjs` loads games in headless Chrome, saves screenshots and reports any page that drew nothing.
 - `scripts/thumbs.mjs` makes the small tile pictures from the screenshots. It needs ffmpeg. Run it after `shots` and commit what it writes.
@@ -39,13 +42,30 @@ A game in `games.json`:
   "license": "MIT",
   "playUrl": "https://owner.github.io/name/",
   "madeWith": "Claude Code",
-  "embed": true
+  "embed": true,
+  "how": "Arrow keys to steer, space to jump."
 }
 ```
 
 Use the genres already in the file unless a game fits none of them.
 
+`how` is optional: one short line saying how to control the game, shown on its page under "How to play".
+
+`"needsComputer": true` is optional and says the game cannot really be played by touch: moving or the main action needs a keyboard or a mouse. A tap must do what the game asks for, not only open its menu. When neither trying it nor its source settles it, set it.
+
 `"poster": true` is optional and says the game's screenshot shows the game being played and holds up at a large size. Set it only after looking at the picture: a menu, a dialog, a title card or a picture that is mostly interface does not get it.
+
+## The home page's choices
+
+`home.json` is edited by hand and holds slugs from `games.json`:
+
+- `openers`: what the random buttons draw from. Strong games that play in the page and start quickly; no game packs, no screens of text to read first, nothing that needs WebGPU, which many browsers lack.
+- `phoneLead`: the first picture on the wall on a phone. Pick one that plays by touch and does not need WebGPU. It has to be on the small map in `scripts/wall.mjs`.
+- `starters`, `feature`, `relaxing`: the first row, the band, and the relaxing games.
+- `kinds`: one picture for each kind. `tools`: one game for each tool, whose name must be written as it is in `madeWith`.
+- `focus`: the part of a picture to keep in view where a tile crops it, as a CSS `object-position`.
+
+A slug that is no longer in `games.json` is skipped and another suitable game stands in, so removing a game never breaks the build or leaves a gap. The build prints the slugs it skipped. The routine need not touch this file.
 
 ## What gets listed
 
