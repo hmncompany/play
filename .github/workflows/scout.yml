@@ -1,0 +1,61 @@
+name: Scout
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: scout
+
+jobs:
+  # Loads strangers' pages, so its token can only read.
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions:
+      contents: read
+      issues: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Last run's results, to count games failing twice in a row
+        run: curl -sf https://raw.githubusercontent.com/hmncompany/play/scouted/scout.json -o previous.json || echo '{}' > previous.json
+      - run: node scripts/scout.mjs previous.json
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CHROME: google-chrome
+      - uses: actions/upload-artifact@v4
+        with:
+          name: scouted
+          path: scouted
+          retention-days: 7
+
+  # Puts the results on a branch of their own, replaced each time.
+  save:
+    needs: look
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: scouted
+          path: scouted
+      - working-directory: scouted
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git init -q -b scouted
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -qm "What the scout found on $(date -u +%F)"
+          gh auth setup-git
+          git push -qf "https://github.com/$GITHUB_REPOSITORY" scouted

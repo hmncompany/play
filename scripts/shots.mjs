@@ -1,7 +1,9 @@
 // Loads each game in headless Chrome, saves a screenshot to public/shots/ and
 // reports whether the page actually drew something.
-// Usage: node scripts/shots.mjs [file] [--all] [slug ...]
+// Usage: node scripts/shots.mjs [file] [--all] [--play] [slug ...]
 //   By default only games without a screenshot are loaded.
+//   --play also clicks and presses keys to start the game, and saves what that
+//   led to as <slug>-play.webp.
 //   CHROME=/path/to/chrome overrides the browser. Games load one at a time:
 //   tabs sharing a headless window come out at the wrong size. AT_ONCE raises it.
 import { readFile, writeFile, mkdir, access, rm } from 'node:fs/promises';
@@ -11,6 +13,7 @@ import path from 'node:path';
 
 const args = process.argv.slice(2);
 const all = args.includes('--all');
+const play = args.includes('--play');
 const file = args.find((a) => a.endsWith('.json')) ?? 'games.json';
 const only = args.filter((a) => !a.startsWith('--') && !a.endsWith('.json'));
 const chrome = process.env.CHROME ?? 'google-chrome';
@@ -74,6 +77,28 @@ function session(wsUrl) {
   return new Promise((resolve) => (ws.onopen = () => resolve({ send, errors, close: () => ws.close() })));
 }
 
+async function start(page) {
+  const mouse = (type, y) => page.send('Input.dispatchMouseEvent', { type, x: 480, y, button: 'left', clickCount: 1 });
+  const key = (type, name, code, text) =>
+    page.send('Input.dispatchKeyEvent', { type, key: name, code: name === ' ' ? 'Space' : name, windowsVirtualKeyCode: code, text });
+  await page.send('Runtime.evaluate', {
+    expression: `[...document.querySelectorAll('button, [role=button], a[href^="#"]')]
+      .find((b) => b.offsetParent && /^\\W*(play|start|begin|new game|single|continue|enter)/i.test(b.innerText.trim()))?.click()`,
+  });
+  await sleep(1500);
+  await mouse('mousePressed', 300);
+  await mouse('mouseReleased', 300);
+  for (const [name, code, text] of [['Enter', 13, '\r'], [' ', 32, ' ']]) {
+    await key('keyDown', name, code, text);
+    await key('keyUp', name, code);
+    await sleep(700);
+  }
+  await key('keyDown', 'ArrowRight', 39);
+  await sleep(1500);
+  await key('keyUp', 'ArrowRight', 39);
+  await sleep(1500);
+}
+
 async function shoot(game) {
   const tab = await devtools(`/json/new?${encodeURIComponent('about:blank')}`, 'PUT');
   const page = await session(tab.webSocketDebuggerUrl);
@@ -93,6 +118,11 @@ async function shoot(game) {
     // A webp of a flat colour at this size is a few hundred bytes.
     const drew = bytes.length > 4000 && (facts.canvases > 0 || facts.elements > 5);
     if (drew) await writeFile(`${out}/${game.slug}.webp`, bytes);
+    if (drew && play) {
+      await start(page);
+      const played = await page.send('Page.captureScreenshot', { format: 'webp', quality: 80 });
+      await writeFile(`${out}/${game.slug}-play.webp`, Buffer.from(played.data ?? '', 'base64'));
+    }
     return { slug: game.slug, drew, bytes: bytes.length, ...facts, errors: page.errors.length };
   } finally {
     page.close();
