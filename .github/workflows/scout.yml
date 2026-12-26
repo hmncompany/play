@@ -13,7 +13,7 @@ jobs:
   # Loads strangers' pages, so its token can only read.
   look:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 75
     permissions:
       contents: read
       issues: read

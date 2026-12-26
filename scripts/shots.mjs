@@ -119,9 +119,10 @@ async function shoot(game) {
     const drew = bytes.length > 4000 && (facts.canvases > 0 || facts.elements > 5);
     if (drew) await writeFile(`${out}/${game.slug}.webp`, bytes);
     if (drew && play) {
-      await start(page);
-      const played = await page.send('Page.captureScreenshot', { format: 'webp', quality: 80 });
-      await writeFile(`${out}/${game.slug}-play.webp`, Buffer.from(played.data ?? '', 'base64'));
+      // A heavy game can stall here; that says nothing about whether it loaded.
+      const started = start(page).then(() => page.send('Page.captureScreenshot', { format: 'webp', quality: 80 }));
+      const played = await Promise.race([started, sleep(40000)]);
+      if (played?.data) await writeFile(`${out}/${game.slug}-play.webp`, Buffer.from(played.data, 'base64'));
     }
     return { slug: game.slug, drew, bytes: bytes.length, ...facts, errors: page.errors.length };
   } finally {
@@ -135,7 +136,7 @@ try {
   for (let i = 0; i < games.length; i += atOnce) {
     const batch = await Promise.all(
       games.slice(i, i + atOnce).map((g) =>
-        Promise.race([shoot(g), sleep(settle + 30000).then(() => Promise.reject(new Error('timed out')))]).catch(
+        Promise.race([shoot(g), sleep(settle + (play ? 85000 : 30000)).then(() => Promise.reject(new Error('timed out')))]).catch(
           (e) => ({ slug: g.slug, drew: false, failure: e.message }),
         ),
       ),

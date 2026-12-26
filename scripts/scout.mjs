@@ -3,13 +3,13 @@
 // Runs on GitHub's machines (.github/workflows/scout.yml), because it loads
 // strangers' pages. It decides nothing and changes nothing in the catalogue.
 // Usage: CHROME=... node scripts/scout.mjs [previous scout.json]
-//   MOST=24 caps how many new games are loaded.
+//   MOST=30 caps how many new games are loaded.
 import { readFile, writeFile, mkdir, rm, copyFile, access } from 'node:fs/promises';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
 
 const run = promisify(execFile);
-const most = Number(process.env.MOST ?? 24);
+const most = Number(process.env.MOST ?? 30);
 const home = 'hmncompany/play';
 const out = 'scouted';
 const day = 86_400_000;
@@ -41,8 +41,12 @@ const searches = [
   'vibe coded game', 'game built with claude', 'game made with claude code', 'game built with cursor',
   'game made with codex', 'game made with gemini', 'threejs game claude',
 ];
+// Lists of games made with AI that link to the source code.
+const lists = ['VibeFin/awesome-opus-5.5-games', 'lappemic/awesome-ai-built-games'];
 const notAPlayPage = /^https?:\/\/(www\.)?(github\.com|npmjs\.com|pypi\.org|play\.google\.com|apps\.apple\.com|store\.steampowered\.com|youtube\.com|youtu\.be|x\.com|twitter\.com|linkedin\.com|discord\.)/i;
 const gameWords = /\bgames?\b|arcade|puzzle|platformer|shooter|racing|roguelike|\brpg\b|tower.defen[cs]e|simulator/i;
+
+const notAGame = /\bengine\b|\bskills\b|agent skill|\bplugin\b|\btemplates?\b|framework|toolkit|\bkit\b|boilerplate|generator|awesome|curated|directory|\bmcp\b|\bstudio\b/i;
 
 function playAddress(repo) {
   const own = repo.homepage?.trim();
@@ -55,6 +59,21 @@ async function find() {
   for (const [repo, note] of Object.entries(reviewed)) {
     if (Date.now() - Date.parse(note.slice(0, 10)) < lookAgainAfter) known.add(repo.toLowerCase());
   }
+  const wanted = (repo) => {
+    const about = [repo.name, repo.description].join(' ');
+    const licence = repo.license?.spdx_id;
+    return !repo.fork && !repo.archived && licence && licence !== 'NOASSERTION'
+      && !known.has(repo.full_name.toLowerCase()) && !notAGame.test(about) && playAddress(repo);
+  };
+  const fromLists = new Map();
+  for (const list of lists) {
+    const { content } = await quietly(api(`repos/${list}/readme`), { content: '' });
+    const links = Buffer.from(content, 'base64').toString('utf8').matchAll(/github\.com\/([\w.-]+\/[\w.-]+)/g);
+    for (const name of new Set([...links].map((m) => m[1].replace(/\.git$/, '')))) {
+      const repo = await quietly(api(`repos/${name}`), null);
+      if (repo && wanted(repo)) fromLists.set(repo.full_name, repo);
+    }
+  }
   const byStars = new Map();
   const byNewest = new Map();
   for (const words of searches) {
@@ -65,10 +84,7 @@ async function find() {
       const { items } = await quietly(api('search/repositories', { q: query, sort, per_page: 100 }), { items: [] });
       for (const repo of items) {
         const about = [repo.name, repo.description, ...(repo.topics ?? [])].join(' ');
-        const licence = repo.license?.spdx_id;
-        if (repo.fork || repo.archived || !licence || licence === 'NOASSERTION') continue;
-        if (known.has(repo.full_name.toLowerCase()) || !gameWords.test(about) || !playAddress(repo)) continue;
-        into.set(repo.full_name, repo);
+        if (wanted(repo) && gameWords.test(about)) into.set(repo.full_name, repo);
       }
       // GitHub allows 30 searches a minute.
       await sleep(2200);
@@ -76,11 +92,12 @@ async function find() {
   }
   const stars = [...byStars.values()].sort((a, b) => b.stargazers_count - a.stargazers_count);
   const newest = [...byNewest.values()].sort((a, b) => b.created_at.localeCompare(a.created_at));
+  const listedElsewhere = [...fromLists.values()];
   const mixed = new Map();
-  for (let i = 0; i < Math.max(stars.length, newest.length); i += 1) {
-    for (const repo of [stars[i], newest[i]]) if (repo) mixed.set(repo.full_name, repo);
+  for (let i = 0; i < Math.max(listedElsewhere.length, stars.length, newest.length); i += 1) {
+    for (const repo of [listedElsewhere[i], stars[i], newest[i]]) if (repo) mixed.set(repo.full_name, repo);
   }
-  console.log(`Found ${mixed.size} repos worth a look`);
+  console.log(`Found ${mixed.size} repos worth a look, ${fromLists.size} of them from lists`);
   return [...mixed.values()];
 }
 
