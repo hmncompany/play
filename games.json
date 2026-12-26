@@ -1170,7 +1170,7 @@
     "repo": "interesting-labs/pinball",
     "license": "MIT",
     "playUrl": "https://shipit-pinball.pages.dev",
-    "madeWith": "",
+    "madeWith": "Claude Fable 5.2, GPT-6.3 Astra",
     "embed": true,
     "how": "Left and right arrows for the flippers, hold Space to launch.",
     "poster": true
@@ -1184,7 +1184,8 @@
     "license": "CC0-1.0",
     "playUrl": "https://lumenrift.wbg.gg/",
     "madeWith": "Claude Opus",
-    "embed": true
+    "embed": true,
+    "how": "Pick a tower, then click a tile to build; drag to paint walls."
   },
   {
     "slug": "bee-garden",
@@ -1209,8 +1210,7 @@
     "playUrl": "https://abc-wvc.github.io/hop-bot/",
     "madeWith": "Claude",
     "embed": true,
-    "how": "Left and right arrows or A and D to steer; bouncing is automatic.",
-    "needsComputer": true
+    "how": "Arrows or A and D to steer, or hold a side of a touch screen."
   },
   {
     "slug": "tempora",
@@ -1232,9 +1232,9 @@
     "repo": "Carte1972/forja-abisal",
     "license": "MIT",
     "playUrl": "https://carte1972.github.io/forja-abisal/",
-    "madeWith": "",
+    "madeWith": "Claude Code",
     "embed": true,
-    "how": "WASD to move, mouse to look, Space to jump, E to use, Tab for the map.",
+    "how": "WASD to move, mouse to look, left click to shoot, Space to jump, E to use, Tab for the map.",
     "needsComputer": true
   },
   {
