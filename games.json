@@ -1249,5 +1249,42 @@
     "embed": true,
     "how": "Play with the mouse; click or press Space to move the story on.",
     "needsComputer": true
+  },
+  {
+    "slug": "repodig",
+    "title": "repodig",
+    "description": "Dig down through a code project's history for gold and fossils.",
+    "genre": "Action",
+    "repo": "just-kanak/repodig",
+    "license": "MIT",
+    "playUrl": "https://just-kanak.github.io/repodig/",
+    "madeWith": "",
+    "embed": true,
+    "how": "Arrows to dig and fly, H to return to camp; on a phone, hold where to dig."
+  },
+  {
+    "slug": "tire-money",
+    "title": "TIRE MONEY",
+    "description": "Drift round roundabouts and a container yard until the tyres are gone.",
+    "genre": "Racing",
+    "repo": "DanteboIz420/tire-money",
+    "license": "MIT",
+    "playUrl": "https://tire-money.vercel.app",
+    "madeWith": "Claude Opus 5.6",
+    "embed": true,
+    "how": "WASD or arrows to drive, Space for the handbrake; on a phone, both thumbs.",
+    "poster": true
+  },
+  {
+    "slug": "ikar",
+    "title": "Ikar",
+    "description": "Fly real aircraft over the whole Earth, from free flight to dogfights.",
+    "genre": "Flying",
+    "repo": "nikb12e/ikar",
+    "license": "GPL-2.0",
+    "playUrl": "https://ikar.xtrslab.com",
+    "madeWith": "Claude Opus 5.6",
+    "embed": true,
+    "how": "Arrows or WASD to steer, E and Q for throttle; stick and throttle on touch."
   }
 ]
