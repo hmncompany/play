@@ -1286,5 +1286,54 @@
     "madeWith": "Claude Opus 5.6",
     "embed": true,
     "how": "Arrows or WASD to steer, E and Q for throttle; stick and throttle on touch."
+  },
+  {
+    "slug": "hoverslam",
+    "title": "Hoverslam",
+    "description": "Land a falling rocket booster upright on a barge at sea.",
+    "genre": "Flying",
+    "repo": "rushilbh27/hover-slam",
+    "license": "MIT",
+    "playUrl": "https://hoverslam.vercel.app/",
+    "madeWith": "Claude Code",
+    "embed": true,
+    "how": "Space for the engine, arrows to lean and change speed; buttons on touch."
+  },
+  {
+    "slug": "drone-lisbon",
+    "title": "Drone Lisbon",
+    "description": "Fly a camera drone over Lisbon, racing rings and finding sights.",
+    "genre": "Flying",
+    "repo": "drcollect/drone-lisbon",
+    "license": "MIT",
+    "playUrl": "https://drcollect.github.io/drone-lisbon/",
+    "madeWith": "Claude",
+    "embed": true,
+    "how": "WASD to fly, left and right arrows to turn, up and down to climb or sink."
+  },
+  {
+    "slug": "headcount",
+    "title": "Headcount",
+    "description": "Steer a growing team through maths gates to outnumber each boss.",
+    "genre": "Action",
+    "repo": "burakcerit/vibe-startup",
+    "license": "Apache-2.0",
+    "playUrl": "https://burakcerit.github.io/vibe-startup/",
+    "madeWith": "OpenGame",
+    "embed": true,
+    "how": "Drag, or use the arrows or A and D, to steer; tap or Space in the clash."
+  },
+  {
+    "slug": "code-review-gauntlet",
+    "title": "Code Review Gauntlet",
+    "description": "Find the bugs planted in short pieces of code before time runs out.",
+    "genre": "Puzzle",
+    "repo": "pisan-labs/code-review-gauntlet",
+    "license": "MIT",
+    "playUrl": "https://code-review-gauntlet.hintwise.org",
+    "madeWith": "Claude Code",
+    "embed": true,
+    "how": "Click each line you think is wrong, then submit.",
+    "needsComputer": true
   }
 ]
