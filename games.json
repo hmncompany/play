@@ -1335,5 +1335,53 @@
     "embed": true,
     "how": "Click each line you think is wrong, then submit.",
     "needsComputer": true
+  },
+  {
+    "slug": "kipina",
+    "title": "Kipinä",
+    "description": "Explore a dark starship as a small robot fox with a late letter.",
+    "genre": "Action",
+    "repo": "mkorpela/kipina",
+    "license": "MIT",
+    "playUrl": "https://pabot.org/kipina/",
+    "madeWith": "Claude Code",
+    "embed": true,
+    "how": "Arrows or A and D to walk, Space to jump, X to swipe; buttons on touch."
+  },
+  {
+    "slug": "perigee",
+    "title": "Perigee",
+    "description": "Be the Moon and move the tides to open paths for a lamplighter.",
+    "genre": "Puzzle",
+    "repo": "Natenc12/perigee",
+    "license": "MIT",
+    "playUrl": "https://natenc12.github.io/perigee/",
+    "madeWith": "Claude Opus 5.6",
+    "embed": true,
+    "needsComputer": true
+  },
+  {
+    "slug": "singularity-wars",
+    "title": "Singularity Wars",
+    "description": "Lead a newborn AI against rival machines in a turn-based text war.",
+    "genre": "Strategy",
+    "repo": "buchanonp/singularity-wars",
+    "license": "MIT",
+    "playUrl": "https://philbuchanon.com/singularity-wars/",
+    "madeWith": "",
+    "embed": false,
+    "how": "Press the number or letter of a menu option, or tap it."
+  },
+  {
+    "slug": "pinpaws",
+    "title": "PINPAWS",
+    "description": "Play pinball on a forest table and break the cage to free a lion.",
+    "genre": "Action",
+    "repo": "Sandeep-AIPM/pinpaws",
+    "license": "MIT",
+    "playUrl": "https://sandeep-aipm.github.io/pinpaws/",
+    "madeWith": "Claude Code",
+    "embed": true,
+    "how": "Left and right arrows for the flippers, or tap each half of the screen."
   }
 ]
