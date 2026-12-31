@@ -1383,5 +1383,69 @@
     "madeWith": "Claude Code",
     "embed": true,
     "how": "Left and right arrows for the flippers, or tap each half of the screen."
+  },
+  {
+    "slug": "the-final-swarm",
+    "title": "The Final Swarm",
+    "description": "Repair wrecked drones, build a swarm and take on the mothership.",
+    "genre": "Action",
+    "repo": "rexmhall09/the-final-swarm",
+    "license": "MIT",
+    "playUrl": "https://thefinalswarm.rexmhall.com/",
+    "madeWith": "",
+    "embed": true,
+    "how": "W A S D to walk; also plays with a controller or on a phone.",
+    "poster": true
+  },
+  {
+    "slug": "verdant-vale",
+    "title": "Verdant Vale",
+    "description": "Explore an open valley, take on quests and fight bosses.",
+    "genre": "Action",
+    "repo": "PadmanavaMukhopadhyay/Verdant-vale-Open-world-First-Game-created-by-Me-",
+    "license": "MIT",
+    "playUrl": "https://padmanavamukhopadhyay.github.io/Verdant-vale-Open-world-First-Game-created-by-Me-/",
+    "madeWith": "Claude",
+    "embed": true,
+    "how": "W A S D to move, Space to jump, left click to attack, right click for the shield.",
+    "needsComputer": true
+  },
+  {
+    "slug": "paper-prix",
+    "title": "Paper Prix",
+    "description": "Draw a track in pencil, then race it in 3D against seven rivals.",
+    "genre": "Racing",
+    "repo": "harshpreet931/paper-prix",
+    "license": "MIT",
+    "playUrl": "https://paperprix.harshpreet.com",
+    "madeWith": "Claude Code",
+    "embed": true,
+    "how": "Draw one closed loop, then drive with W A S D or the arrow keys."
+  },
+  {
+    "slug": "looptown",
+    "title": "Looptown",
+    "description": "Swing, drive and portal around a city that curls over your head.",
+    "genre": "Relaxing",
+    "repo": "cxkki/looptown",
+    "license": "MIT",
+    "playUrl": "https://cxkki.github.io/looptown/",
+    "madeWith": "Claude Code",
+    "embed": true,
+    "how": "W A S D to walk, Space to jump, hold left click to swing, V for the portal gun.",
+    "needsComputer": true,
+    "poster": true
+  },
+  {
+    "slug": "sydney-harbour-drive",
+    "title": "Sydney Harbour Drive",
+    "description": "Dodge traffic and bin-raiding ibises on a harbour drive, in Chinese.",
+    "genre": "Racing",
+    "repo": "WakeUpJeff-AI/sydney-harbour-drive",
+    "license": "MIT",
+    "playUrl": "https://wakeupjeff-ai.github.io/sydney-harbour-drive/",
+    "madeWith": "",
+    "embed": true,
+    "how": "Left and right arrows or A and D to change lane, Space to dash; tap a side on touch."
   }
 ]
