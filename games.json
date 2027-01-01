@@ -582,17 +582,6 @@
     "needsComputer": true
   },
   {
-    "slug": "browser-games",
-    "title": "Browser games",
-    "description": "Play three small games: Stop the Scroll, Inkland and Pulsebreak.",
-    "genre": "Game packs",
-    "repo": "ajayramxai/browser-games",
-    "license": "MIT",
-    "playUrl": "https://ajayramxai.github.io/browser-games/",
-    "madeWith": "Claude Code",
-    "embed": true
-  },
-  {
     "slug": "vibe-chess",
     "title": "Vibe Chess",
     "description": "Play chess with pirate crews against the computer or a friend.",
@@ -1447,5 +1436,76 @@
     "madeWith": "",
     "embed": true,
     "how": "Left and right arrows or A and D to change lane, Space to dash; tap a side on touch."
+  },
+  {
+    "slug": "clout-clash",
+    "title": "CLOUT CLASH",
+    "description": "Fight as parody influencers with powers drawn from what they post.",
+    "genre": "Action",
+    "repo": "atharvkmore/clout-clash",
+    "license": "MIT",
+    "playUrl": "https://atharvkmore.github.io/clout-clash/",
+    "madeWith": "",
+    "embed": true,
+    "how": "A and D to move, W to jump, S to guard, F to punch, G to kick, H for a special."
+  },
+  {
+    "slug": "aurora-courier",
+    "title": "Aurora Courier",
+    "description": "Fly lanterns through gold rings that change the art style of the sky.",
+    "genre": "Flying",
+    "repo": "Punitpritam788/Aurora-Courier",
+    "license": "MIT",
+    "playUrl": "https://punitpritam788.github.io/Aurora-Courier/",
+    "madeWith": "Claude Sonnet 5.5",
+    "embed": true
+  },
+  {
+    "slug": "jelly-siege",
+    "title": "Jelly Siege",
+    "description": "Send blob armies from your jelly hives to take every island.",
+    "genre": "Strategy",
+    "repo": "saturadev/jelly-siege",
+    "license": "MIT",
+    "playUrl": "https://saturaspace.com/play/jelly-siege/",
+    "madeWith": "Claude Code",
+    "embed": false,
+    "how": "Drag from a blue jelly to another island, or click one and then the other."
+  },
+  {
+    "slug": "popgun-peak",
+    "title": "Popgun Peak",
+    "description": "Fire a popgun downwards so its kick throws you up a candy tower.",
+    "genre": "Action",
+    "repo": "saturadev/popgun-peak",
+    "license": "MIT",
+    "playUrl": "https://saturaspace.com/play/popgun-peak/",
+    "madeWith": "Claude Code",
+    "embed": false,
+    "how": "Click or tap to shoot; the kick throws you the other way."
+  },
+  {
+    "slug": "rolling-fort",
+    "title": "Rolling Fort",
+    "description": "Merge cannons on a rolling fortress and hold off goblins and ogres.",
+    "genre": "Strategy",
+    "repo": "saturadev/rolling-fort",
+    "license": "MIT",
+    "playUrl": "https://saturaspace.com/play/rolling-fort/",
+    "madeWith": "Claude Code",
+    "embed": false,
+    "how": "Drag a weapon onto a matching one to merge them; tap a card to build one."
+  },
+  {
+    "slug": "gemdala",
+    "title": "Gemdala",
+    "description": "Place sparkling gems by number to fill in mandalas and pictures.",
+    "genre": "Relaxing",
+    "repo": "SteVeE03/gemdala",
+    "license": "MIT",
+    "playUrl": "https://stevee03.github.io/gemdala/",
+    "madeWith": "Claude",
+    "embed": true,
+    "how": "Pick a number, then hold and drag, or swipe, to place gems."
   }
 ]
