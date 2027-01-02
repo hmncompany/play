@@ -1507,5 +1507,66 @@
     "madeWith": "Claude",
     "embed": true,
     "how": "Pick a number, then hold and drag, or swipe, to place gems."
+  },
+  {
+    "slug": "apex-line",
+    "title": "Apex Line",
+    "description": "Race cars, bikes or trucks on circuits across Earth and in space.",
+    "genre": "Racing",
+    "repo": "ankitmishra01/apex-line",
+    "license": "MIT",
+    "playUrl": "https://ankitmishra01.github.io/apex-line/",
+    "madeWith": "Claude Code",
+    "embed": true,
+    "how": "Arrows or WASD to drive, Space to brake, F to fire, X to use an item."
+  },
+  {
+    "slug": "hakobi-algorithm",
+    "title": "Hakobi Algorithm",
+    "description": "Lay belts and place robots to sort parcels and ship them by drone.",
+    "genre": "Sims",
+    "repo": "tanuu5/hakobi-algorithm",
+    "license": "MIT",
+    "playUrl": "https://tanuu5.github.io/hakobi-algorithm/",
+    "madeWith": "Claude Code",
+    "embed": true,
+    "how": "Pick a tool and click to place it, drag to lay belts, R to turn, Space to start the day."
+  },
+  {
+    "slug": "sim-shire",
+    "title": "Sim Shire",
+    "description": "Build a village where halflings, trolls and a dragon get along.",
+    "genre": "Sims",
+    "repo": "zeveck/simshire",
+    "license": "MIT",
+    "playUrl": "https://simshire.synapticnoise.com",
+    "madeWith": "Claude Code",
+    "embed": true,
+    "how": "Pick a building, then click a tile to build it; drag the map to look around."
+  },
+  {
+    "slug": "captain-nova",
+    "title": "Captain Nova",
+    "description": "Run, jump and jetpack across an alien world to recover three relics.",
+    "genre": "Action",
+    "repo": "mikemorcerf/platformer",
+    "license": "MIT",
+    "playUrl": "https://mikemorcerf.github.io/platformer/",
+    "madeWith": "Codex",
+    "embed": true,
+    "how": "Arrows or A and D to move, Up or W to jump, hold it for the jetpack, Space to shoot, Shift to dash.",
+    "poster": true
+  },
+  {
+    "slug": "skybow",
+    "title": "Skybow",
+    "description": "Shoot arrows at rising balloons before they escape, over ten levels.",
+    "genre": "Action",
+    "repo": "mikemorcerf/arrow-game-ai",
+    "license": "MIT",
+    "playUrl": "https://mikemorcerf.github.io/arrow-game-ai/",
+    "madeWith": "Codex",
+    "embed": true,
+    "how": "Up and down arrows or the pointer to move, Space or click to shoot."
   }
 ]
