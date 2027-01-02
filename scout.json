@@ -1,0 +1,1497 @@
+{
+  "at": "2027-01-02T10:30:28.968Z",
+  "listedChecked": 125,
+  "failing": {
+    "singularity-wars": {
+      "problems": "repo is missing or private",
+      "runs": 2
+    }
+  },
+  "embedNow": {},
+  "candidates": [
+    {
+      "slug": "reihakiri-p-cube-website",
+      "repo": "ReiHakiri/p-cube-website",
+      "playUrl": "https://reihakiri.github.io/p-cube-website/",
+      "about": "A vibe coded game website.",
+      "topics": [],
+      "stars": 0,
+      "created": "2027-01-02",
+      "readme": "",
+      "files": [
+        "LICENSE",
+        "index.html"
+      ],
+      "aiFiles": [],
+      "aiCommitAuthors": [],
+      "check": "pass",
+      "license": "MIT",
+      "embed": true,
+      "page": {
+        "slug": "reihakiri-p-cube-website",
+        "drew": true,
+        "bytes": 47078,
+        "canvases": 0,
+        "text": 900,
+        "elements": 160,
+        "errors": 0
+      },
+      "pictures": [
+        "reihakiri-p-cube-website.webp",
+        "reihakiri-p-cube-website-play.webp"
+      ]
+    },
+    {
+      "slug": "hoangvucr7bio-aaa-game-realism",
+      "repo": "hoangvucr7bio/aaa-game-realism",
+      "playUrl": "https://aifullstack.site",
+      "about": "1,372 AAA game realism, lighting, PBR texture & shader techniques across 132 categories — ready for AI coding agents and game engines.",
+      "topics": [
+        "aaa-graphics",
+        "ai-prompts",
+        "fullstack-ai",
+        "game-dev",
+        "pbr",
+        "ray-tracing",
+        "shaders",
+        "vibe-coding"
+      ],
+      "stars": 2,
+      "created": "2027-01-01",
+      "readme": "<div align=\"center\">\n\n<img src=\"assets/banner.jpg\" alt=\"AAA Game Realism — 1,372 Techniques & Settings\" width=\"100%\" />\n\n# AAA Game Realism — 1,372 Techniques & Settings\n\n**A comprehensive real-time graphics, lighting, PBR texture, and shader reference pack — ready to drop into AI coding agents and game engines.**\n\n[![Techniques](https://img.shields.io/badge/Techniques-1%2C372-0EA5E9?style=flat-square)](AAAGAMEPROMPT.txt)\n[![Categories](https://img.shields.io/badge/Categories-132-0284C7?style=flat-square)](AAAGAMEPROMPT.txt)\n[![Telegram](https://img.shields.io/badge/Telegram-FullStack%20Ai%20Tut%20Trick-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/fullstack_ai_tut_trick)\n[![FullStack AI](https://img.shields.io/badge/FullStack%20AI-aifullstack.site-111827?style=flat-square)](https://aifullstack.site)\n[![License: MIT](https://img.shields.io/badge/License-MIT-22C55E?style=flat-square)](LICENSE)\n\n**English** · [Tiếng Việt](README.vi.md)\n\n</div>\n\n---\n\n## Why This Pack Exists\n\nWhen you ask an AI coding agent or LLM to *\"make the 3D scene look realistic\"*, you usually get generic lighting and plastic-looking materials.\n\nReal AAA visual fidelity comes from specific, named rendering techniques: **GGX microfacet distribution**, **Kulla-Conty multiscatter compensation**, **ReSTIR GI**, **Hillaire sky atmosphere**, **AgX tone mapping**, **roughness-aware SVGF denoising**, and **calibrated texel density**.\n\n[`AAAGAMEPROMPT.txt`](AAAGAMEPROMPT.txt) packs **1,372 real-world graphics, lighting, animation, physics, audio, and photorealistic texture techniques across 132 categories** into a single clean, token-efficient plain-text knowledge base. Attach it to your AI workflow so the model selects exact, physically grounded techniques instead of guessing.\n\n---\n\n## What's Inside\n\n| Part | Range | Categories | Techniques | Focus Areas |\n| :--- | :---: | :---: | :---: | :--- |\n| **1. Core Realism Foundations** | `1 – 274` | 20 | 274 | PBR surfaces, direct & global illumination, shadows, reflections, skin, hair, fabric, sky, weather, water, terrain, camera, character & facial animation, physics, destruction, vehicles, acoustics, AI perception |\n| **2. Graphics & Lighting Expansion** | `275 – 1254` | 98 | 980 | Microfacet BRDFs, layered coatings, relief mapping, BC/ASTC packing, procedural noise, photometry, LTC area lights, ReSTIR, BVH ray tracing, SVGF denoising, VSM/PCF/PCSS shadows, subsurface transport, ocean spectra, ACES/AgX color grading, temporal upscaling, Nanite/meshlets, diagnostics |\n| **3. Photorealistic AAA Texture Workflow** | `1255 – 1358` | 13 | 104 | Reference scale & texel budgets, cross-polarized daylight capture, de-lighting, linear base color & roughness calibration, 16-bit height/normal baking, wear layering, masonry/wood/fabric authoring, runtime validation |\n| **4. Pixelation-Based Shader *(Optional)*** | `1359 – 1372` | 1 | 14 | Disabled by default — activates crisp screen-space pixel grids, virtual resolution scaling, HUD exclusion, and selective pixelation only when explicitly requested |\n| **Total** | **`1 – 1372`** | **132** | **1,372** | **Engine-agnostic reference (Unreal, Unity, Godot, Three.js / WebGL / WebGPU, Blender)** |\n\n<details>\n<summary><strong>Preview the 20 Core Foundation Categories (Items 1–274)</strong></summary>\n\n1. `PBR and surface response` — Metallic/specular workflows, GGX, Fresnel, multiscatter compensation, clear coat, thin-film interference, cloth sheen\n2. `Texture and geometry detail` — Normal/height maps, parallax occlusion mapping, displacement, triplanar projection, stochastic tiling, decals\n3. `Direct lighting` — Photometric units, inverse-square falloff, IES profiles, area/line lights, LTC glossy highlights, blackbody Kelvin temperature\n4. `Global illumination` — Diffuse interreflection, lightmaps, irradiance volumes, DDGI, SSGI, voxel cone tracing, path tracing, radiance caching\n5. `Shadows and occlusion` — CSM, virtual shadow maps, PCF/PCSS, ray-traced area shadows, contact shadows, GTAO, microshadowing\n6. `Reflections and transmission` — SSR, planar reflections, box-projected cubemaps, ray-traced reflections, Snell refraction, Beer-Lambert absorption, caustics\n7. `Skin and faces` — Subsurface scattering, diffusion profiles, dual-lobe specular, pore normals, dynamic wrinkles, corneal refraction, tear meniscus\n8. `Hair and fabric` — Strand rendering, Marschner optics, velvet fuzz, cloth constraints, self-collision\n9. `Sky and atmosphere` — Rayleigh/Mie scattering, ozone absorption, froxel volumetric fog, cloud density & self-shadowing\n10. `Weather and water` — Rain streaks, wetness masks, ripples, snow compaction, FFT/Gerstner ocean waves, shallow-water simulation, wakes\n11. `Terrain and vegetation` — Erosion, slope masks, virtual heightfields, Poisson disk scattering, backlit leaf transmission, wind bending\n12. `Camera and image processing` — Physical EV exposure, filmic/ACES/AgX tone mapping, HDR output, aperture bokeh, motion blur, bloom, grain\n13. `Image stability and detail` — TAA, motion vectors, disocclusion detection, temporal upscaling, alpha-to-coverage, HLOD\n14. `Character animation` — Motion matching, inertial blending, stride/orientation warping, foot locking & IK, ragdoll blending\n15. `Facial animation and anatomy` — FACS action units, corrective blend shapes, viseme coarticulation, eye saccades, soft tissue\n16. `Physics and contact` — Rigid-body dynamics, CCD, friction, restitution, breakable constraints, buoyancy, soft-body deformation\n17. `Destruction and particles` — Voronoi fracture, support graphs, progressive collapse, turbulent flow fields, thermal buoyancy\n18. `Vehicles` — Suspension travel, damper curves, tire slip angles, weight transfer, torque curves, aerodynamic downforce\n19. `Audio and acoustics` — HRTF, Doppler shift, acoustic occlusion & diffraction, convolution reverb, acoustic portals, velocity-layered impacts\n20. `Perception and behavior` — Line-of-sight checks, peripheral vision, exposure-ba",
+      "files": [
+        ".gitignore",
+        "AAAGAMEPROMPT.txt",
+        "LICENSE",
+        "README.md",
+        "README.vi.md",
+        "assets",
+        "prompts"
+      ],
+      "aiFiles": [
+        "AAAGAMEPROMPT.txt",
+        "prompts"
+      ],
+      "aiCommitAuthors": [],
+      "check": "pass",
+      "license": "MIT",
+      "embed": false,
+      "page": {
+        "slug": "hoangvucr7bio-aaa-game-realism",
+        "drew": true,
+        "bytes": 47582,
+        "canvases": 1,
+        "text": 17472,
+        "elements": 1183,
+        "errors": 0
+      },
+      "pictures": [
+        "hoangvucr7bio-aaa-game-realism.webp",
+        "hoangvucr7bio-aaa-game-realism-play.webp"
+      ]
+    },
+    {
+      "slug": "duozokker-moonarchy",
+      "repo": "duozokker/moonarchy",
+      "playUrl": "https://moonarchy.up.railway.app",
+      "about": "Farm-vs-farm RTS in the browser for up to 4: breed chickens, cows, sheep and pigs, arm them, fire a rocket at the neighbours. Two prompts, 76 agents, a balance lab with 95,366 matches.",
+      "topics": [
+        "browser-game",
+        "bun",
+        "claude-code",
+        "game",
+        "game-balance",
+        "multiplayer",
+        "preact",
+        "rts",
+        "threejs",
+        "typescript",
+        "voxel"
+      ],
+      "stars": 0,
+      "created": "2027-01-02",
+      "readme": "# Moonarchy\n\nThis is your farm. Next door is somebody else's.\n\nBreed chickens, cows, sheep and pigs, arm them, and fight over sixteen hexes on an island in the sky until only one side still has a town hall. It starts with a pitchfork and ends with an atomic cow.\nPlay free in your browser on a phone, tablet or laptop. Face bots solo or play with up to four farmers in total. **https://moonarchy.up.railway.app**\n\n[![Watch the trailer, 74 seconds](trailer/poster.jpg)](https://github.com/duozokker/moonarchy/releases/download/v1.0.0/moonarchy-trailer.mp4)\n\n[Watch the trailer](https://github.com/duozokker/moonarchy/releases/download/v1.0.0/moonarchy-trailer.mp4) (74 seconds, with sound)\n\n- A match takes ten minutes, plus up to five minutes of overtime.\n- Every minute there is something to fight over: a crate on a parachute, or the rocket in the crater.\n- Chickens beat sheep, sheep beat cows, cows beat chickens, pigs smash buildings. Each animal evolves from wood to iron, laser and atom, and every step asks you to choose one of two talents.\n- Eight farm bosses, each with a unique power. Twelve islands to beat on the Farm Tour and a new one every day.\n\n## How it was built\n\nTwo prompts and 24 hours. The first was the summary of a voice chat between two friends, pasted into Claude Code. 46 minutes later, the game was online. The second came the next day and began: \"Okay, the game is absolute dogshit. It isn't balanced at all.\" Both are in [PROMPT.md](PROMPT.md).\n\nClaude Opus 5.6 led, split the work and checked it. 75 helpers from four model families built, calculated, reviewed and played. In the final hours, Gemini 4 Neon took over when Claude hit its weekly limit.\n\n| Model | Job | Tokens | Output tokens |\n|---|---|---:|---:|\n| Claude Opus 5.6 | lead, rules, engine, 3D, interface, sound | 939 M | 3.8 M |\n| DeepSeek V4.1 Flash | played as the farm bosses, looked for holes in the code and rules | 501 M | 3.6 M |\n| Gemini 4 Neon | first-time players on phones and PCs, performance, final evening | 486 M | 2.7 M |\n| GPT-6.3 Astra | balance lab, hunting for exploits, code review | 443 M | 1.0 M |\n| **All** | | **2.37 billion** | **11.1 M** |\n\nAbout 97% of the tokens are cache reads: agents reading their own context again. The counts come from all four tools’ session logs and cover only the game itself. The name, the English version and the trailer came a week later.\n\n## Is it balanced?\n\nThe prompt asked for a mathematical proof. What came out is a [lab](lab/README.md): 95,366 simulated matches, 15,121 hours of play, and an exact equilibrium for the seven plans.\n\n- All seven plans win between 46 and 56% of their matches, and no pairing is worse than 64 to 36.\n- The first seat wins 52%, the median match takes 9:58, and 29% of matches are turned around after minute five.\n- It is not solved. An unrestricted search still found two plans that beat the field: [who, and by how much](lab/REPORT.md).\n\nNo human tournament has tested any of this. If you break it, open an issue.\n\n## Run it\n\n```sh\nbun install\nbun run build && bun start     # http://localhost:8787\nbun run check                  # types, all tests, build\n```\n\n`bun run dev` and `bun run dev:server` together reload on every change. Bot matches run in a browser worker and need no server.\n\n## Map of the code\n\n| Folder | What is in it |\n|---|---|\n| `src/shared` | The whole game without pictures: 20 steps per second. The same seed and orders produce the same match. Runs on the server, in the browser and in the lab. Almost all numbers are in `defs.ts`. |\n| `src/server` | Rooms, connections, files. Rooms live in memory, so run a single instance. |\n| `src/client` | The three.js view, input, sound, replay. `store.ts` is the seam between game and interface. |\n| `src/client/ui` | The interface in Preact. Preview any screen without starting a match: `/ui-dev.html?view=game` |\n| `src/client/models` | Every animal and building as code. Look at them: `/gallery.html?m=dragon`, `/creatures.html` |\n| `src/client/render` | Drawing and effects. Every effect at the push of a button: `/fx-dev.html` |\n| `lab` | Balance: plans against plans, equilibria, the search for counter-plans |\n| `agentplay` | The game as text, so that language models can play it |\n| `design` | The rules and why they are the way they are ([DESIGN.md](design/DESIGN.md)), 106 criteria, how to measure them and what’s still open ([ASPECTS.md](design/ASPECTS.md)), playtest reports (`plays`) |\n| `trailer` | The trailer: filmed inside the real game with the clock stopped, cut and drawn with [Bloodshot](https://github.com/anomalyco/bloodshot) |\n\n## Try the tools\n\n```sh\nbun lab/trace.ts blitz tycoon 1 v                          # one match, plan against plan, minute by minute\nbun agentplay/play.ts new --chef bill --foe hard:moo       # play as text, or let a model do it\nbun scripts/newbie.ts                                      # a simulated beginner against the bots\nURL=http://localhost:8787 bun scripts/human.ts phone easy  # a whole match through the real interface\nURL=http://localhost:8787 bun scripts/online.ts            # two friends: invite, pause, dropout, rematch\nPORT=5173 bun scripts/brand.ts                             # app icons and sharing image, drawn from the models\n```\n\nTo change the balance, change numbers in `src/shared/defs.ts`, then run `bun test test` and the lab.\n\n## Put it online\n\nIt is one Docker container that listens on `PORT`, default 8787. `sh scripts/deploy.sh` deploys the latest commit to the linked Railway project; `/api/health` then reports the deployed commit. A restart ends running matches.\n\n## Where things come from\n\nAnimals, buildings and effects are code. The four songs were made with Google Lyria 4, the sounds with [earshot](https://github.com/Leonxlnx/earshot). The fonts are Changa One and Signika, both under the [Open Font License](public/fonts).\n\n## Licence\n\n[MIT](LICENSE)\n",
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".railway",
+        "Dockerfile",
+        "LICENSE",
+        "PROMPT.md",
+        "README.md",
+        "agentplay",
+        "audio-src",
+        "bun.lock",
+        "creatures.html",
+        "design",
+        "fx-dev.html",
+        "gallery.html",
+        "index.html",
+        "lab",
+        "package.json",
+        "public",
+        "scripts",
+        "src",
+        "test",
+        "trailer",
+        "tsconfig.json",
+        "ui-dev.html",
+        "vite.config.ts"
+      ],
+      "aiFiles": [
+        "PROMPT.md"
+      ],
+      "aiCommitAuthors": [
+        "Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>",
+        "Co-Authored-By: Claude Code <noreply@anthropic.com>"
+      ],
+      "check": "pass",
+      "license": "MIT",
+      "embed": false,
+      "page": {
+        "slug": "duozokker-moonarchy",
+        "drew": true,
+        "bytes": 78150,
+        "canvases": 1,
+        "text": 51,
+        "elements": 430,
+        "errors": 0
+      },
+      "pictures": [
+        "duozokker-moonarchy.webp",
+        "duozokker-moonarchy-play.webp"
+      ]
+    },
+    {
+      "slug": "lmscloud-io-moodle-mod-miniapp",
+      "repo": "lmscloud-io/moodle-mod_miniapp",
+      "playUrl": "https://lmscloud.io",
+      "about": "Vibe-code your own Moodle activity UI. Use any AI assistant to write a quiz, game, poll or simulation, and Moodle runs it in a sandbox, with grades, completion and groups.",
+      "topics": [
+        "ai",
+        "moodle",
+        "moodle-mod",
+        "moodle-plugin",
+        "vibe-coding"
+      ],
+      "stars": 1,
+      "created": "2026-12-06",
+      "readme": "# Mini app\n\n✨ Vibe-code your own activity, exactly the way you like it!\n\nSupports:\n\n- ✅ completion on submission\n- 🏆 automatic and manual grading\n- 👥 group mode\n\n🔒 Flexible and [safe](#-why-is-it-safe). The app runs in a sandboxed frame, so it cannot reach the Moodle page: no XSS\nor HTML injection on the site, and it works even with \"Content cleaning everywhere\" (`$CFG->forceclean`). The answers\nof other users reach the app as data, and the app must show them as text.\n\n## 🎯 What can you do with it?\n\n- quizzes\n- games\n- polls\n- graphs and charts\n- interactive content\n- audio and video recordings\n- file uploads\n- and much more\n\n## 🖼️ Examples\n\n| Prompt | Result |\n| --- | --- |\n| 🚩 *Make a flag quiz with 10 countries. Draw the flags yourself, and give four options for each, with look-alike flags to make it tricky. Grade it and show the right answers at the end.* | ![Flag quiz](https://lmscloud.io/images/mod_miniapp/flags.png) |\n| 🐾 *Make a drag-and-drop game for young learners: sort 12 animals into mammals, birds, reptiles and fish. Include a few tricky ones like the dolphin and the bat. Grade it and show which ones were right.* | ![Sort the animals](https://lmscloud.io/images/mod_miniapp/animals-result.png) |\n| 🌈 *Ask students to describe today's lesson in one word. After they answer, show everyone's words as a colourful word cloud, and give me a teacher view with the counts.* | ![Word cloud](https://lmscloud.io/images/mod_miniapp/words.png) |\n| 🗳️ *Make a vote on where our class trip should go: the science museum, the zoo, the aquarium or a castle. Students see the results after they vote and can change their vote. In my view, show who voted for what and who hasn't voted yet.* | ![Class trip vote](https://lmscloud.io/images/mod_miniapp/vote.png) |\n| 🦇 *Make an \"Animal detective\" miniapp activity: three quick multiple-choice questions about tricky animals (graded automatically), then one open question: \"Explain why a bat is a mammal and not a bird.\" I will mark the explanation myself with a rubric: Science facts (0-2) and Explaining clearly (0-2). Until I mark it, students should see that their answer is waiting for my feedback, then their marks and my comments. Give me a teacher view where I see the answers that need marking, pick the rubric levels, write a comment and save.* | ![Animal detective](https://lmscloud.io/images/mod_miniapp/detective-teacher.png) |\n| 🎯 *Make a physics simulation: students set the angle and the speed of a cannon and try to hit a target. Draw the trajectory and show the maximum height and the distance.* | ![Cannon challenge](https://lmscloud.io/images/mod_miniapp/cannon.png) |\n| 🧠 *Make a 4x4 memory game with these pictures (25 attached). Use 8 random ones in each game, and remove the matched pairs from the board.* | ![Memory game](https://lmscloud.io/images/mod_miniapp/memory.png) |\n| 🌊 *Make a brainstorm wall about plastic in the ocean with three columns: causes, effects and solutions. Students post short sticky notes that everyone sees as they appear, and can edit or delete their own. I want to hide notes, lock the wall, and give each student a participation grade with a comment.* | ![Brainstorm wall](https://lmscloud.io/images/mod_miniapp/wall.png) |\n| 👋 *Make a morning check-in: students check in, their picture appears in a random place on a map with four moods, and they drag it to how they feel today. Everyone sees the pictures move. In my view, show who checked in and who hasn't yet.* | ![Morning check-in](https://lmscloud.io/images/mod_miniapp/checkin.png) |\n| 🎮 *Make a tic-tac-toe arena: students press \"I want to play\" and get a random opponent. Whoever thinks longer than 30 seconds on a move loses. When they don't play, they can watch the other games, and a log shows who played and who won.* | ![Tic-tac-toe arena](https://lmscloud.io/images/mod_miniapp/tictactoe.png) |\n| 🎙️ *Make a voice discussion: ask \"If you could take only one thing to a desert island, what would it be and why?\" Students answer with a voice message of up to 30 seconds. Show the answers as a chat with everyone's picture and a waveform, and let everyone play them.* | ![Voice discussion](https://lmscloud.io/images/mod_miniapp/voices.png) |\n\n## 🚀 How to use it\n\n<table>\n<tr>\n<td width=\"400\"><img src=\"https://lmscloud.io/images/mod_miniapp/how-it-works.png\" alt=\"Download the Mini app skill from the activity form\" width=\"400\"></td>\n<td>\n\n#### Option 1: Copy and paste\n\nOpen the activity form, **download the skill** and give it to your AI assistant. Paste the content and the settings\nthat the assistant writes into the form.\n\n#### Option 2: Web services\n\nCreate a **web service** token for a service with the `mod_miniapp_*` functions, and give it to your AI assistant with\nthe skill. The assistant calls the web services of Moodle and creates or updates the activities for you.\n\n#### Option 3: AI agent\n\nUse it with the [AI agent](https://lmscloud.io/products/ai-agent). It already has the skill and all the functions.\nThe [AI agent demo sites](https://demo.lmscloud.io/) have Mini app installed, with a course that has all the\nexamples above.\n\n</td>\n</tr>\n</table>\n\n## 🔌 Backend subplugins\n\n- 📋 **Questionnaire** stores the answers to quizzes, polls and feedback forms, and grades them automatically or by\n  hand. Students work and submit independently. Only aggregated statistics from all students can be shared, such as\n  the results of a vote.\n- 🤝 **Collaboration** keeps a shared board for each group, where students write together and see each other's\n  changes live: a chat, a brainstorm wall, a pixel board or a wiki. Teachers can hide items, lock the board and grade\n  each student by hand. Live updates need [tool_realtime](https://marketplace.moodle.com/plugins/tool_realtime);\n  without it, students refresh the board to see the changes.\n\nIf this is not enough, you can extend the plugin functionality with additional backend plugins.\n\n## 🔒 Why is it safe?\n\n- 🧱 **Sandbox**: the app ",
+      "files": [
+        ".camp",
+        ".gitattributes",
+        ".github",
+        "CHANGELOG.md",
+        "LICENSE",
+        "README.md",
+        "amd",
+        "backend",
+        "backup",
+        "classes",
+        "db",
+        "file.php",
+        "index.php",
+        "js",
+        "lang",
+        "lib.php",
+        "mod_form.php",
+        "pix",
+        "settings.php",
+        "skill.php",
+        "skills",
+        "styles.css",
+        "templates",
+        "tests",
+        "upload.php",
+        "version.php",
+        "view.php"
+      ],
+      "aiFiles": [],
+      "aiCommitAuthors": [],
+      "check": "pass",
+      "license": "GPL-3.0",
+      "embed": true,
+      "page": {
+        "slug": "lmscloud-io-moodle-mod-miniapp",
+        "drew": true,
+        "bytes": 22918,
+        "canvases": 0,
+        "text": 1469,
+        "elements": 151,
+        "errors": 0
+      },
+      "pictures": [
+        "lmscloud-io-moodle-mod-miniapp.webp",
+        "lmscloud-io-moodle-mod-miniapp-play.webp"
+      ]
+    },
+    {
+      "slug": "duozokker-rum-and-ruin",
+      "repo": "duozokker/rum-and-ruin",
+      "playUrl": "https://rumandruin.up.railway.app",
+      "about": "Pirate battles for up to 8 in the browser: build a raft plank by plank, blast your friends, steal the wreckage. One prompt, 30 agents, no asset packs.",
+      "topics": [
+        "browser-game",
+        "bun",
+        "claude-code",
+        "game",
+        "multiplayer",
+        "pixel-art",
+        "preact",
+        "procedural-generation",
+        "typescript",
+        "webgl2"
+      ],
+      "stars": 0,
+      "created": "2027-01-01",
+      "readme": "# Rum & Ruin\n\nYou have a raft. The others have atomic cannons.\n\nBuild your ship plank by plank, sail it into battle, haul in the wreckage and build bigger. The richest captain wins.\nFree in the browser on phone, iPad and laptop, alone against bots or with up to eight captains: **https://rumandruin.up.railway.app**\n\n[![Watch the trailer, 67 seconds](trailer/poster.jpg)](https://github.com/duozokker/rum-and-ruin/releases/download/v1.0.0/rum-and-ruin-trailer.mp4)\n\n[Watch the trailer](https://github.com/duozokker/rum-and-ruin/releases/download/v1.0.0/rum-and-ruin-trailer.mp4) (67 seconds, with sound)\n\n## How it was built\n\nOne voice chat between two friends, pasted into Claude Code late at night. Then we went to sleep. Claude Opus 5.6 led, split the work and checked it; 29 helpers from three model families built, reviewed and played. 4 hours and 45 minutes from the prompt to the last commit of that night. The prompt, translated and shortened, is in [PROMPT.md](PROMPT.md).\n\n| Model | Job | Tokens | of them written |\n|---|---|---:|---:|\n| Claude Opus 5.6 | lead, water, renderer, engine, interface, pixel art, music, sound | 197 M | 1.96 M |\n| GPT-6.3 Astra | simulation, bots, balance lab, code review | 208 M | 0.40 M |\n| Gemini 4 Neon | speed, visual jury, a stranger who plays | 63 M | 0.39 M |\n| **All** | | **468 M** | **2.75 M** |\n\nAbout 97% of the tokens are cache reads: agents reading their own context again. Counted from the session logs of the three tools, for the game itself; the trailer and the English version came the day after.\n\nThere are no image, music or sound files from elsewhere. Every sprite, letter, song and effect is written as code in `art/` and `audio-src/` and built from there.\n\n## Run it\n\n```sh\nbun install\nbun run build && bun start     # http://localhost:8787\nbun run check                  # types, all tests, build\n```\n\n`bun run dev` and `bun run dev:server` together reload on every change.\n\n## Map of the code\n\n| Folder | What is in it |\n|---|---|\n| `src/shared` | The whole simulation: 30 steps a second, same seed and same input give the same match. Runs on the server, in the browser and in the balance lab. Almost all numbers are in `defs.ts`. |\n| `src/server` | Rooms, connections, files. Rooms live in memory, hence exactly one instance. |\n| `src/client` | Input, prediction, drawing (WebGL2), interface (Preact), sound |\n| `art`, `audio-src` | The source of all pictures, fonts, songs and sounds |\n| `lab` | Measuring balance: bots play thousands of matches. Results in `REPORT-*.md`. |\n| `design` | Rules of the game (`DESIGN.md`), who built what (`BUILD.md`), acceptance (`DONE.md`) |\n| `trailer` | The trailer: filmed inside the real game with the clock stopped, cut and drawn with [Bloodshot](https://github.com/anomalyco/bloodshot) |\n\n## Check it in a real browser\n\n```sh\nbun scripts/play.ts phone solo 4      # a whole match through the interface, four times the speed\nbun scripts/online.ts                 # two browsers against each other, with dropouts\nbun scripts/resume.ts phone           # reload in the middle of a match, \"Continue\", a broken save\nbun scripts/offline.ts                # start and play without a network\nbun scripts/fit.ts 5173 title yard    # does everything fit on 15 screen sizes?\nbun scripts/load.ts                   # many rooms at once\n```\n\n## Put it online\n\nIt is one Docker container that listens on `PORT`, default 8787. `sh scripts/deploy.sh` sends the last commit to the linked Railway project; `/api/health` then names the same commit.\n\n## Licence\n\n[MIT](LICENSE). The song `rum` quotes \"Drunken Sailor\", which is traditional.\n",
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".railway",
+        "Dockerfile",
+        "LICENSE",
+        "PROMPT.md",
+        "README.md",
+        "art",
+        "audio-src",
+        "bun.lock",
+        "design",
+        "index.html",
+        "lab",
+        "package.json",
+        "public",
+        "render-dev.html",
+        "scripts",
+        "src",
+        "test",
+        "trailer",
+        "tsconfig.json",
+        "ui-dev.html",
+        "vite.config.ts"
+      ],
+      "aiFiles": [
+        "PROMPT.md"
+      ],
+      "aiCommitAuthors": [
+        "Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>"
+      ],
+      "check": "pass",
+      "license": "MIT",
+      "embed": false,
+      "page": {
+        "slug": "duozokker-rum-and-ruin",
+        "drew": true,
+        "bytes": 62968,
+        "canvases": 3,
+        "text": 47,
+        "elements": 34,
+        "errors": 0
+      },
+      "pictures": [
+        "duozokker-rum-and-ruin.webp",
+        "duozokker-rum-and-ruin-play.webp"
+      ]
+    },
+    {
+      "slug": "rphki-roulette",
+      "repo": "rphki/roulette",
+      "playUrl": "https://roulette.rphki.com",
+      "about": "Learn C# and .NET microservices with a small sample app: a play-money roulette game with separate services for game, identity, wallet and leaderboard. Playable browser demo.",
+      "topics": [
+        "aspnetcore",
+        "claude-code",
+        "csharp",
+        "dotnet",
+        "game",
+        "learning",
+        "microservices",
+        "rest-api",
+        "roulette",
+        "sample-app",
+        "spec-driven-development",
+        "sqlite",
+        "tutorial",
+        "webassembly"
+      ],
+      "stars": 1,
+      "created": "2026-12-21",
+      "readme": "# Roulette\n\n**A playground for learning C# and .NET with a small microservices app. Part 1 of 2.**\n\nTutorials often stop at a single project. Real systems have several services that call each other, fail one at a time and must still get the numbers right. This repo is a sample app in between: small enough to read in an afternoon, complex enough to have real problems. You can run it, read it, break it and change it.\n\nThe app is a roulette game with play money. You log in, place bets at a shared table and see the wheel, your balance and a leaderboard. Computer players can join.\n\n**[Watch or play the demo in your browser](https://roulette.rphki.com/)**, without installing anything. The demo shows the game, not the microservices: the same rules run as WebAssembly in one browser tab.\n\n[![The game in the browser demo: lobby and leaderboard on the left, wheel and betting table in the middle, bets and results on the right](docs/game.png)](https://roulette.rphki.com/)\n\nIt is one half of a pair:\n\n| Repo | What it is | What you can explore |\n| --- | --- | --- |\n| **roulette** (this repo) | the sample app | how a C# app with a backend and microservices is built |\n| [roulette-workbench](https://github.com/rphki/roulette-workbench) | a local web app that runs the game and changes it | operating services, and agentic CI/CD with Claude Code |\n\nThis repo works on its own. The Workbench is the next step, when you want to run the services with one click or let Claude Code change the game.\n\n## How it is built\n\n```mermaid\nflowchart LR\n    browser[Browser] --> game\n    npc[Npc.Worker<br/>computer players] --> game\n    game[Game.Api<br/>page, tables, bets, rounds] -->|who is this?| identity[Identity.Api<br/>accounts, sessions]\n    game -->|reserve and book money| wallet[Wallet.Api<br/>balances, ledger]\n    game -->|report results| leaderboard[Leaderboard.Api<br/>scores]\n```\n\nEach box except the browser is its own process. The services talk only over HTTP and share no database.\n\n## What you can learn here\n\n| Question | Where to look |\n| --- | --- |\n| How do services call each other over HTTP, and what happens on an error? | [`ServiceClients.cs`](src/Game.Api/ServiceClients.cs) |\n| How does a service run work in the background, on a clock? | [`CroupierService.cs`](src/Game.Api/CroupierService.cs) moves each table from phase to phase |\n| How do we make sure money is never booked twice? | [`Wallet.Api/Program.cs`](src/Wallet.Api/Program.cs): a ledger where every entry has a fixed ID |\n| What if another service is down when a round ends? | [`SettlementOutboxWorker.cs`](src/Game.Api/SettlementOutboxWorker.cs): an outbox tries again until it works |\n| How does a login work across services? | [`Identity.Api/Program.cs`](src/Identity.Api/Program.cs) issues a token, `Game.Api` asks whether it is valid |\n| Where do business rules live, and how do we test them? | [`BettingRules.cs`](src/Roulette.Rules/BettingRules.cs) and its [tests](tests/Roulette.Tests/UnitTest1.cs) |\n| How do we test a whole service without starting it by hand? | [`ServiceIntegrationTests.cs`](tests/Roulette.Tests/ServiceIntegrationTests.cs) |\n| How do we write logs that a program can search? | [`GameLog.cs`](src/Game.Api/GameLog.cs) |\n\n[`ARCHITECTURE.md`](ARCHITECTURE.md) explains the structure in more detail.\n\n## Run it\n\nYou need Git and the .NET 10 SDK. SQLite comes with the NuGet packages.\n\n**.NET 10, not 11.** `global.json` accepts any 10.0 SDK. A newer major version such as .NET 11 does not work, but it can be installed next to .NET 10.\n\n- **Any system:** the installer from [dotnet.microsoft.com](https://dotnet.microsoft.com/en-us/download/dotnet/10.0)\n- **Windows:** `winget install Microsoft.DotNet.SDK.10`\n- **macOS with Homebrew:** `brew install dotnet@10`. Plain `brew install dotnet` installs .NET 11. Homebrew does not put `dotnet@10` on the `PATH`, so add this line to `~/.zshrc`:\n\n  ```text\n  export PATH=\"$(brew --prefix dotnet@10)/bin:$PATH\"\n  ```\n\nCheck it in this folder: `dotnet --version` must print a 10.0 version.\n\nStart the four services with `./start.sh` and stop them with `Ctrl+C`. On Windows, run it in Git Bash. You can also use “Start all” in the Workbench, or start each service in its own terminal:\n\n```text\ndotnet run --project src/Leaderboard.Api --no-launch-profile -- --urls http://localhost:5102\ndotnet run --project src/Identity.Api --no-launch-profile -- --urls http://localhost:5103\ndotnet run --project src/Wallet.Api --no-launch-profile -- --urls http://localhost:5104\ndotnet run --project src/Game.Api --no-launch-profile -- --urls http://localhost:5101\n```\n\nOpen `http://localhost:5101` and log in with `alice` / `password` or `bob` / `password`. These are local test accounts. The app is made for `localhost`, not for the internet.\n\nTo add computer players:\n\n```text\ndotnet run --project src/Npc.Worker -- --Npc:GameUrl=http://localhost:5101 --Npc:Name=cautious --Npc:Count=2 --Npc:Strategy=cautious --Npc:Table=classic\n```\n\nStop each process with `Ctrl+C`.\n\n## The browser demo\n\nThe [demo](https://roulette.rphki.com/) needs no server. Every visitor has their own table with computer players, enters a name instead of a login, and starts again after a reload. [`src/Roulette.Demo`](src/Roulette.Demo) holds the game in memory, [`src/Roulette.Web`](src/Roulette.Web) brings it to the browser.\n\nBuild it with the .NET 10 SDK:\n\n```text\ndotnet publish src/Roulette.Web -c Release -o publish\n```\n\nUpload the content of `publish/wwwroot` to any web space. It works in a subfolder too. To look at it locally, serve that folder with any static file server. Opening `index.html` as a file does not work.\n\nOn GitHub, the `pages` workflow deploys the demo to GitHub Pages. It starts only on demand:\n\n```text\ngh workflow run pages.yml\n```\n\nIn a fork, first choose “GitHub Actions” as the source under Settings → Pages.\n\n## Things to try\n\n- **Follow one bet.** Start in `app.js`, go through `Game.Api` to the wallet and find the booking in the ledger. Which service",
+      "files": [
+        ".claude",
+        ".editorconfig",
+        ".gitattributes",
+        ".githooks",
+        ".github",
+        ".gitignore",
+        ".idea",
+        "AGENTS.md",
+        "ARCHITECTURE.md",
+        "CLAUDE.md",
+        "Directory.Build.props",
+        "LICENSE",
+        "README.md",
+        "Roulette.slnx",
+        "SECURITY.md",
+        "SPEC.md",
+        "change-specs",
+        "changes",
+        "ci",
+        "docs",
+        "global.json",
+        "src",
+        "start.sh",
+        "tests",
+        "workbench.yaml"
+      ],
+      "aiFiles": [
+        ".claude",
+        "AGENTS.md",
+        "CLAUDE.md"
+      ],
+      "aiCommitAuthors": [
+        "Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>"
+      ],
+      "check": "pass",
+      "license": "MIT",
+      "embed": true,
+      "page": {
+        "slug": "rphki-roulette",
+        "drew": true,
+        "bytes": 25636,
+        "canvases": 0,
+        "text": 636,
+        "elements": 457,
+        "errors": 0
+      },
+      "pictures": [
+        "rphki-roulette.webp",
+        "rphki-roulette-play.webp"
+      ]
+    },
+    {
+      "slug": "thawancavalcante-word-for-that",
+      "repo": "thawancavalcante/word-for-that",
+      "playUrl": "https://wordforthat.dev",
+      "about": "A visual dictionary for vibe coding. Learn the words of game dev, game design, UI, animation, visual effects, video editing, programming and sound before you build with AI.",
+      "topics": [
+        "ai-coding",
+        "animation",
+        "dictionary",
+        "education",
+        "game-design",
+        "game-development",
+        "gamedev",
+        "glossary",
+        "learn-to-code",
+        "programming",
+        "prompt-engineering",
+        "sound-design",
+        "terminology",
+        "ui-design",
+        "vibe-coding",
+        "video-editing",
+        "visual-dictionary",
+        "visual-effects",
+        "vocabulary"
+      ],
+      "stars": 0,
+      "created": "2027-01-01",
+      "readme": "# Word for That\n\n**A visual dictionary for vibe coding. Learn what things are called before you ask an AI to build them.**\n\n**[Open the dictionary: wordforthat.dev](https://wordforthat.dev)** · [Em português](https://wordforthat.dev/pt-br)\n\n[![You say \"I press jump at the edge and he just falls.\" The word is coyote time: a short window after walking off a ledge when the jump still counts. In the animation a small coyote runs off a ledge: with coyote time the late jump works, and without it the coyote falls.](docs/images/coyote-time.gif)](https://wordforthat.dev/game-dev/coyote-time)\n\nYou know what you want, but not what it is called. So you describe it, the AI guesses, and you try again. When you know the word, you can ask for exactly that, and it is easier to see when the answer is wrong.\n\nThe streamer xQc asked Lauren Tan ([poteto](https://x.com/poteto)), who works on Grok Bot, what had made building with AI easier. Part of the answer: \"go and learn the words that game developers use\" ([watch the clip](https://www.youtube.com/shorts/3kG8SR3fH3M)). This dictionary is a place to do that, and not only for games.\n\n## What is inside\n\n[![The eight topics, each with a small drawing: game dev, game design, UI, animation, visual effects, video editing, programming and sound.](docs/images/topics.png)](https://wordforthat.dev)\n\nMore than 180 words in eight topics:\n\n| Topic | Some of its words |\n| --- | --- |\n| [Game dev](https://wordforthat.dev/game-dev) | [Coyote time](https://wordforthat.dev/game-dev/coyote-time), [Delta time](https://wordforthat.dev/game-dev/delta-time), [Invincibility frames](https://wordforthat.dev/game-dev/invincibility-frames), [Raycast](https://wordforthat.dev/game-dev/raycast) |\n| [Game design](https://wordforthat.dev/game-design) | [Core loop](https://wordforthat.dev/game-design/core-loop), [Dominant strategy](https://wordforthat.dev/game-design/dominant-strategy), [Permadeath](https://wordforthat.dev/game-design/permadeath), [Turn-based combat](https://wordforthat.dev/game-design/turn-based-combat) |\n| [UI](https://wordforthat.dev/ui) | [Modal](https://wordforthat.dev/ui/modal), [Toast](https://wordforthat.dev/ui/toast), [Empty state](https://wordforthat.dev/ui/empty-state), [Focus ring](https://wordforthat.dev/ui/focus-ring) |\n| [Animation](https://wordforthat.dev/animation) | [Ease out](https://wordforthat.dev/animation/ease-out), [Keyframe](https://wordforthat.dev/animation/keyframe), [Stagger](https://wordforthat.dev/animation/stagger), [Squash and stretch](https://wordforthat.dev/animation/squash-and-stretch) |\n| [Visual effects](https://wordforthat.dev/visual-effects) | [Bloom](https://wordforthat.dev/visual-effects/bloom), [Rim light](https://wordforthat.dev/visual-effects/rim-light), [Motion blur](https://wordforthat.dev/visual-effects/motion-blur), [Dithering](https://wordforthat.dev/visual-effects/dithering) |\n| [Video editing](https://wordforthat.dev/video-editing) | [J-cut](https://wordforthat.dev/video-editing/j-cut), [Match cut](https://wordforthat.dev/video-editing/match-cut), [Speed ramp](https://wordforthat.dev/video-editing/speed-ramp), [Rack focus](https://wordforthat.dev/video-editing/rack-focus) |\n| [Programming](https://wordforthat.dev/programming) | [Idempotent](https://wordforthat.dev/programming/idempotent), [Debounce](https://wordforthat.dev/programming/debounce), [Race condition](https://wordforthat.dev/programming/race-condition), [Webhook](https://wordforthat.dev/programming/webhook) |\n| [Sound](https://wordforthat.dev/sound) | [Ducking](https://wordforthat.dev/sound/ducking), [Reverb](https://wordforthat.dev/sound/reverb), [Low-pass filter](https://wordforthat.dev/sound/low-pass-filter), [Clipping](https://wordforthat.dev/sound/clipping) |\n\nOn a page you find:\n\n- a definition in plain words, and what people say when they do not know the word yet\n- for most words, a figure you can play with: turn the effect off and on, and often change its strength\n- a prompt to copy, and what to watch out for\n- the sources\n\nIt is free, and there is nothing to sign up for.\n\n## Add a word\n\nIs there a word missing, or a mistake in a text? You do not need to know how to code. [CONTRIBUTING.md](CONTRIBUTING.md) goes step by step, from telling us about a mistake to writing a page. For the translation, there is [a guide in Portuguese](CONTRIBUTING.pt-BR.md).\n\n## Run it on your computer\n\nYou need [Node.js](https://nodejs.org) 22.23.4 or later.\n\n- `npm install`, then `npm run dev`, and open http://localhost:4321\n- `npm test`: checks the rules, the prompts, the search and the maths of the figures (about 45 seconds)\n- `npm run check`: types\n- `npm run build`: writes the site to `dist`\n- `npm run test:browser`: builds, then checks every page at 1280 and 390 px (needs `npx playwright install chromium` once, and takes many minutes)\n\n## Where things are\n\n- `src/content`: the words and the topics\n- `src/demos`: the figures, with [their guide](src/demos/lib/README.md)\n- `src/pages`: the pages of the site, made with [Astro](https://astro.build)\n- [`docs/specs/2026-12-30-pilot.md`](docs/specs/2026-12-30-pilot.md): what the site is and why\n- [`docs/going-back.md`](docs/going-back.md): what to do when a change breaks the live site\n\n## Licenses\n\nThe code is under the [MIT license](LICENSE). The texts and drawings are under [CC BY 4.0](LICENSE-content.md): use them and give credit to \"Word for That, https://wordforthat.dev\". The fonts have [their own license](src/fonts/LICENSE.md).\n",
+      "files": [
+        ".gitattributes",
+        ".github",
+        ".gitignore",
+        "CONTRIBUTING.md",
+        "CONTRIBUTING.pt-BR.md",
+        "LICENSE",
+        "LICENSE-content.md",
+        "README.md",
+        "astro.config.mjs",
+        "docs",
+        "package-lock.json",
+        "package.json",
+        "playwright.config.ts",
+        "public",
+        "src",
+        "tests",
+        "tools",
+        "tsconfig.json",
+        "vitest.config.ts",
+        "wrangler.jsonc"
+      ],
+      "aiFiles": [],
+      "aiCommitAuthors": [
+        "Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>"
+      ],
+      "check": "pass",
+      "license": "MIT",
+      "embed": false,
+      "page": {
+        "slug": "thawancavalcante-word-for-that",
+        "drew": true,
+        "bytes": 47968,
+        "canvases": 0,
+        "text": 941,
+        "elements": 265,
+        "errors": 0
+      },
+      "pictures": [
+        "thawancavalcante-word-for-that.webp",
+        "thawancavalcante-word-for-that-play.webp"
+      ]
+    },
+    {
+      "slug": "gozhiyuan-playful-echoes-of-tang",
+      "repo": "gozhiyuan/playful-echoes-of-tang",
+      "playUrl": "https://tang.pango.page/",
+      "about": "穿越回大唐，和写诗的人做朋友。A browser time-travel RPG set in Tang China, built with Claude Code.",
+      "topics": [
+        "game",
+        "game-ai",
+        "rpg",
+        "threejs"
+      ],
+      "stars": 1,
+      "created": "2026-12-28",
+      "readme": "# 梦回大唐 · Echoes of Tang\n\n**掉进一卷空白的唐代手卷，在诗还没写出来之前，先认识写诗的人。**\n\n`公测版 · Public beta`　玩到不对劲的地方，请[告诉我们](https://github.com/gozhiyuan/playful-echoes-of-tang/issues/new/choose)。\n\n**[现在就玩 · Play now](https://tang.pango.page)** · [游戏主页](https://play.pango.page/zh/games/echoes-of-tang/) · [English](#in-english) · [这游戏是怎么做出来的](#怎么做出来的)\n\n![上元夜的长安，满街灯笼](docs/img/changan.webp)\n\n你是今天西安的一个古籍修复师。桌上那卷唐画空无一字，直到你揭开背后的命纸，底下有一行现代的简体字：\n\n> 别信诗里写的。去见他们。\n\n于是你去了。你陪二十五岁的李白在庐山看瀑布，和贺知章拿金龟换酒，在辋川听王维不说话，跟杜甫走过一座空了的长安。你只过了几天，他们过完了一辈子。\n\n## 你会遇到什么\n\n- **十九位诗人。** 主线里有李白、杜甫、王维、贺知章、裴迪。另有十一篇外传，去见白居易、柳宗元、李商隐、李贺、薛涛、王昌龄、高适、王之涣、岑参、崔颢、张继、贾岛、韩愈、崔护。\n- **四个结局。** 你一路上说过的话、留下的东西、记住的事，决定最后是哪一个。\n- **一本只属于你的穿越书。** 走过的路、做过的选择、写下的诗，通关后编成一本插图小说，可以存成 PDF。换一种走法，就是另一本书。\n- **动手，不只是看。** 和李白斗诗，在三峡喊号子拉纤，顺水过险滩，提着影子跳舞，端一碗月亮走过雪地，夜里剪春韭。\n- **同一个地方，两个年代。** 按住一个键，把眼前这张纸揭起来，看见几十年前或几十年后的同一条街。\n- **九部诗歌短片。** 《将进酒》《早发白帝城》《春望》……有朗诵，有配乐，可以重看，也可以导出成视频。\n\n| | |\n|---|---|\n| ![斗诗](docs/img/duel.webp) 和李白同席斗诗 | ![盯住一滴水，直到银河落下来](docs/img/milkyway.webp) 盯住一滴水，直到银河落下来 |\n| ![辋川，王维](docs/img/wangchuan.webp) 辋川，王维 | ![顺水下江陵](docs/img/rapids.webp) 顺水下江陵 |\n| ![写一首自己的诗](docs/img/compose.webp) 写一首自己的诗 | ![这一趟编成的书](docs/img/book.webp) 这一趟编成的书 |\n\n以上都是游戏实录画面。\n\n**一点数字：** 主线十一章，外传十一篇，四十八首诗，一百一十六个意象，三百三十八条典故与史料。\n\n**史与白。** 每条史料都标明「史」（有文献依据）、「疑」（有争议）或「演」（此处为虚构）。史已经落墨，改不了；白是史书没写的地方，由你来写。\n\n## 怎么玩\n\n浏览器直接玩，手机和电脑都行，自动存档，不用注册。需要支持 WebGL2 的浏览器，建议戴耳机。目前只有中文。\n\n| | 电脑 | 手机 |\n|---|---|---|\n| 走 / 跑 | WASD / 按住 Shift | 左半屏拖动 / 推远 |\n| 看 | 拖拽，滚轮远近 | 右半屏拖动，双指远近 |\n| 交谈、查看 | E 或 空格 | 点按钮 |\n| 入神（凝视风景，收意象） | Q 或 右键 | 眼形按钮 |\n| 揭（看另一个年代） | 按住 F | 「揭」字按钮 |\n| 行卷（诗、人物、史料、小说、设置） | B 或 Tab | 右上卷轴 |\n\n## 怎么做出来的\n\n这个游戏由 [Claude Code](https://claude.com/claude-code) 写成：引擎、剧本、场景、玩法、界面、配乐、短片、成书、测试，以及出图、配音、处理模型用的全部工具脚本。人负责提需求、试玩、挑毛病、拿主意。人物的脸和头发另有帮手，见下。\n\n| | |\n|---|---|\n| 第一版 | **一条需求，约两个半小时**，从序章到四个结局就能玩通 |\n| 到现在这一版 | 人一共发了约 40 条消息 |\n| 时间 | 前后五天半（2026-12-26 至 2027-01-01），其中 AI 实际在工作约 79 小时 |\n| 代理 | 1 个主代理，先后派出 59 个子代理，分头做场景、人物、声音、玩法、审稿和测试 |\n| token | 写出约 1,960 万；连同反复读取的上下文，共处理约 36 亿，其中约 34 亿来自缓存 |\n| 工具调用 | 约 2.4 万次 |\n| 成果 | 游戏代码约 3.2 万行，剧本约 20 万字 |\n\n<sub>由本机运行日志统计，截至 2027-01-01。“实际在工作”指相邻两条日志间隔不到 15 分钟的时间之和。</sub>\n\n### 三维模型，一共多少，谁做的\n\n| | 数量 | 怎么来的 |\n|---|---|---|\n| 人物 | 109 个，每个另有一份手机用的轻模型 | 身体和衣料的底子来自 Silk 3.2 模型包；Claude Code 照立绘重做脸、头发、衣色和表情并装进游戏；**Codex Astra 6.3** 再把 109 个逐一精修；Claude Code 验收、修口型、做手机版 |\n| 动物 | 11 个：马四匹，猫、驴、鹿、鹤、鸦、猴、虎 | Claude Code 写代码雕出来。老虎弹瑟的样子由 Astra 改 |\n| 人物动作 | 109 段 | Claude Code 写代码做；其中 8 段走路由 Astra 做 |\n| 道具 | 模型文件 21 个，另有 215 种直接用代码拼 | Claude Code |\n| 场景 | 17 处，多数有两三个年代的样子 | Claude Code 写代码搭，没有用现成的场景包 |\n\n生成素材时用到的模型，都由 Claude Code 写脚本在本机跑：插画用 FLUX.2 klein 4B，朗诵与旁白用 VoxCPM2（不模仿任何真人）。有三条音效由 Astra 提供。游戏切片也请 Astra 审过几轮。\n\n游戏运行时不调用任何模型，也没有后端。\n\n## 在本机运行\n\n```bash\nnpm install\nnpm run dev        # http://localhost:5173\nnpm run build      # 产物在 dist/，任何静态服务器都能放；上线见 docs/DEPLOY.md\n```\n\n直接双击 `dist/index.html` 不行（浏览器禁止 file:// 加载模块），用 `npx vite preview`。\n\n## 加一位你想见的诗人\n\n一个文件夹就是一篇外传，不会编程也能用 Claude Code 写出来：\n\n```bash\nnode tools/new_encounter.mjs liangzhou 王翰 凉州词 --scene gorge --place youzhou \\\n     --lines \"葡萄美酒夜光杯/欲饮琵琶马上催/醉卧沙场君莫笑/古来征战几人回\"\nnpm run dev      # 在舆图上点开，已经能从头走到尾\n```\n\n生成的是骨架，故事要你来写。提示词、剧本写法、史实核对单都在 **[docs/EXTEND.md](docs/EXTEND.md)**。\n\n## 做你自己的历史穿越游戏\n\n做这个游戏的整套流程，写成了给 Claude 用的 skill，[中文版](.claude/skills/history-time-travel-game/SKILL.md)和[英文版](.claude/skills/history-time-travel-game-en/SKILL.md)各一份。它教的是**怎么做**，不是拿《梦回大唐》换皮：\n\n- **精髓**：现代人带着自己的本事过去，认识几个放不下的人，做过的事隔了年月会回来，史书写了的改不了。\n- **流程**：从立意、史料、样章到上线分九步，每一步写明怎样才算过关。\n- **分工**：几个 agent 设计、几个开发、谁来挑刺、分几波。《梦回大唐》用过的 59 个帮手、九波分工[都记在里面](.claude/skills/history-time-travel-game/references/team.md)，[走错过的几步](.claude/skills/history-time-travel-game/references/process.md)也是。\n\n引擎、画风、界面和玩法都由 agent 按题材自己定；这个仓库的引擎可以借，也可以不借。年代、主角和去见的人由你定：刑警穿过去是破案，医生是救人；见的可以是名人、一条街上的普通人、虚构人物，或者你自己的曾祖母。\n\n在 Claude Code 里打开这个仓库，直接说想去哪儿：\n\n> 用 history-time-travel-game，帮我做一个穿越到 1504 年佛罗伦萨的游戏，先做一段十分钟能玩的。\n\n想在别的项目里也能用，把 `.claude/skills/history-time-travel-game` （英文版是 `history-time-travel-game-en`）整个文件夹复制到 `~/.claude/skills/`。\n\n不用 Claude 也能开始。一条命令生成一本三章、两个结局、能走通的小书，再把占位的文字换成你的：\n\n```bash\nnode tools/new_book.mjs florence --title 未完成的人 --en \"The Unfinished\" --craft 湿壁画修复师 \\\n     --relic 一页素描 --era \"1504 年 · 春\" --place 佛罗伦萨 --host 列奥纳多 --now \"2026 · 佛罗伦萨\"\nnode tools/check_book.mjs florence\nEOT_BOOK=florence npm run dev\n```\n\n文件怎么分、哪些地方还带着唐朝的样子，见 [docs/NEW_BOOK.md](docs/NEW_BOOK.md)。新游戏请放进自己的仓库，并换掉三维人物：它们不在授权里。\n\n## 目录\n\n```\nsrc/engine/       与题材无关的引擎：绘画材质、世界、角色、剧本、演出、诗影舞台、音频\nsrc/ui src/duel src/novel   界面、斗诗、成书\nsrc/books/tang/   这一本书的全部内容：剧本 .story、场景、玩法、诗影、人物、史料、舆图\n  encounters/     外传，一个文件夹一篇\n.claude/skills/   做历史穿越游戏的 skill\ntools/            检查、自动试玩、影片渲染、建模、立绘、配乐脚本\ndocs/             说明和制作记录，目录在 docs/README.md\n.github/          报错表单、PR 模板、自动测试\n```\n\n## 测试\n\n```bash\nnpx playwright install chromium # 只需一次，npm test 里有一项要开浏览器\nnpm test                        # 剧本、资源、走法等全部检查\nnpm run release:check           # 发行前的完整检查（要打包、开浏览器）\nnode tools/play_pack.cjs jiangxue --fast   # 自动把一篇外传从头玩到尾（需 npm run dev 开着）\n```\n\n推到 `main` 和每个 PR，GitHub 会自动跑打包、体检和 `npm test`。每条命令管什么，见 [docs/V2/TESTING.md](docs/V2/TESTING.md)。\n\n## 素材与许可\n\n诗文为公版，英译为本项目自撰。字体为 OFL，three.js 为 MIT，环境声和乐器采样为 CC0。每一类素材的来源和许可见 [docs/V2/LICENSES.md](docs/V2/LICENSES.md)，史料出处见 [docs/V2/SOURCES.md](docs/V2/SOURCES.md)。\n\n- **代码**：[MIT](LICENSE)。\n- **剧本、美术、音乐、短片**：[CC BY 4.0](LICENSE-CONTENT.md)，可以商用，必须署名 Pango。\n- **三维人物模型**：转授权条款还在确认，暂时只能随本游戏使用。\n\n想报错或者一起做，看 [CONTRIBUTING.md](CONTRIBUTING.md)。其余文档都列在 [docs/README.md](docs/README.md)。\n\n## In English\n\n**Fall into a blank Tang dynasty scroll and meet the poets before the poems are written.**\n\nYou restore old manuscripts in present-day Xi'an. The scroll on your table is empty, until you lift its backing and find one line in modern Chinese: *Don't trust what the poems tell you. Go and meet them.*\n\n- **Nineteen poets.** Li Bai, Du Fu, Wang Wei, He Zhizhang and Pei Di in the main story, fourteen more in eleven side stories.\n- **Four endings**, decided by what you said, kept and remembered.\n- **A time-travel book of your own.** ",
+      "files": [
+        ".claude",
+        ".github",
+        ".gitignore",
+        ".node-version",
+        "CLAUDE.md",
+        "CONTRIBUTING.md",
+        "LICENSE",
+        "LICENSE-CONTENT.md",
+        "README.md",
+        "assets-hi",
+        "deploy",
+        "docs",
+        "index.html",
+        "package-lock.json",
+        "package.json",
+        "public",
+        "src",
+        "tools",
+        "vite.config.js",
+        "wrangler.jsonc"
+      ],
+      "aiFiles": [
+        ".claude",
+        "CLAUDE.md"
+      ],
+      "aiCommitAuthors": [
+        "Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>",
+        "Co-authored-by: Claude Opus 5.6 <noreply@anthropic.com>"
+      ],
+      "check": "pass",
+      "license": "MIT",
+      "embed": false,
+      "page": {
+        "slug": "gozhiyuan-playful-echoes-of-tang",
+        "drew": true,
+        "bytes": 62076,
+        "canvases": 4,
+        "text": 132,
+        "elements": 128,
+        "errors": 0
+      },
+      "pictures": [
+        "gozhiyuan-playful-echoes-of-tang.webp",
+        "gozhiyuan-playful-echoes-of-tang-play.webp"
+      ]
+    },
+    {
+      "slug": "ayushnawghane-rage-click",
+      "repo": "ayushnawghane/rage-click",
+      "playUrl": "https://ayushnawghane.github.io/rage-click/",
+      "about": "Ctrl + Alt + Destroy any website. A Claude skill that turns any URL into an arcade game where you are the mouse cursor.",
+      "topics": [
+        "agent-skills",
+        "arcade-game",
+        "canvas",
+        "claude-code",
+        "claude-skills",
+        "game",
+        "portfolio"
+      ],
+      "stars": 0,
+      "created": "2027-01-01",
+      "readme": "# Rage Click\n\n[![Listed on Claude Code Marketplace](https://www.claudemarketplace.net/badge/listed.svg)](https://www.claudemarketplace.net/skills/rage-click)\n\n**Ctrl + Alt + Destroy any website.**\n\nA skill for Claude Code and other AI coding tools that turns any website into an arcade game. You are the mouse cursor. The page is the level. Fall through it, smash the headlines, fight the buttons, and beat the final boss: the site's own headline.\n\n![The cursor clicks a portfolio until the headline explodes, then falls through the page](docs/example/play.gif)\n\nThe words, buttons and pictures are the real ones from the page, in their real places and fonts. You get one HTML file that works offline, on phones and desktops.\n\n**Try it live:** [Play Rage Click on my portfolio](https://ayushnawghane.github.io/rage-click/) (or download [docs/example/game.html](docs/example/game.html) and open it offline). Be rude to it.\n\n## Quick start\n\nYou need Node 22+ or Bun, and Chrome or Edge. There is nothing else to install.\n\n```\nnpx skills add ayushnawghane/rage-click\n```\n\nOr directly inside Claude Code (2.1.275+):\n\n```\n/plugin install rage-click --marketplace ayushnawghane/rage-click\n```\n\nWith Bun, use `bunx` instead of `npx`. Then start a new session and type:\n\n```\n/rage-click https://your-site.com\n```\n\n## What happens to the page\n\n| On the page | In the game |\n|---|---|\n| Headlines | Platforms that take three hits |\n| Body text | Collapses under you, faster and faster. Nobody reads the fine print |\n| Pictures | Shatter, and show the source code underneath |\n| Buttons | Grow legs and come for you |\n| Icons | Grow wings |\n| Popups, cookies, loading spinners | Exactly as annoying as in real life, but now you can shoot them |\n| The end of the page | Cracks. Something is down there |\n\nPower-ups are things you already know: **Dark mode**, **Ctrl + Z** (rewinds your death), **Ad blocker**, **New tab**, **Inspect element** and **Zoom 300%**.\n\nEvery site also gets its own theme song, made from its address. Win, and the website repairs itself and hands you a card to share:\n\n<img src=\"docs/example/card.png\" width=\"320\" alt=\"A share card that says how much of the site you destroyed\">\n\n## Why it's useful, not only silly\n\nClaude writes the jokes and the **unlocks** from what the page says. Smash \"Selected work\" and a notification tells you what is in it. Send a recruiter your portfolio and they skim it. Send them this and they read it on the way down.\n\n## Controls\n\n| | Keyboard | Phone |\n|---|---|---|\n| Move | Arrow keys or A and D | Slide the left thumb |\n| Jump, then hold to shoot down | Space | Right thumb |\n| Pause, sound | P, M | Button in the corner for sound |\n\n## Without an AI tool\n\n```\ncd skills/rage-click/scripts\nnode capture.mjs https://your-site.com --out my-site\nnode build.mjs my-site\nnode play.mjs my-site/game.html --runs 4 --clumsy\nnode record.mjs my-site/game.html clip.mp4 --seconds 25\n```\n\n`play.mjs` sends in a bot with human reactions to prove the game can be finished. `record.mjs` makes a vertical video with sound, and needs ffmpeg. To write your own boss and jokes, see [game.json](skills/rage-click/references/game-json.md).\n\n## Good to know\n\n- It opens the page in an empty browser profile, so it never uses your logins. Pages behind a login won't work; save the page as HTML and use the file.\n- Long pages make the best levels. Pages are captured at phone width, up to 8,200 pixels tall.\n- The game file contains the page's text and pictures. Playing it yourself is one thing. Before you put a game of someone else's site online, ask them. Games of other people's sites are labelled as fan-made.\n- Your device's \"reduce motion\" setting turns off shaking, tilting and glitches.\n\n## Licence\n\n[MIT](LICENSE). The title font is Dela Gothic One, under the [SIL Open Font License](skills/rage-click/assets/OFL.txt).\n",
+      "files": [
+        ".claude-plugin",
+        ".gitignore",
+        "LICENSE",
+        "README.md",
+        "docs",
+        "skills"
+      ],
+      "aiFiles": [],
+      "aiCommitAuthors": [],
+      "check": "pass",
+      "license": "MIT",
+      "embed": true,
+      "page": {
+        "slug": "ayushnawghane-rage-click",
+        "drew": true,
+        "bytes": 37642,
+        "canvases": 2,
+        "text": 243,
+        "elements": 54,
+        "errors": 0
+      },
+      "pictures": [
+        "ayushnawghane-rage-click.webp",
+        "ayushnawghane-rage-click-play.webp"
+      ]
+    },
+    {
+      "slug": "pikoxvii-eko",
+      "repo": "PikoXVII/eko",
+      "playUrl": "https://pikoxvii.github.io/eko/",
+      "about": "3D action-combat prototype for the browser, built with Three.js and TypeScript. Is it fun to hit one enemy for five minutes? Code by Claude Code, requirements and play-testing by a human.",
+      "topics": [
+        "action-game",
+        "browser-game",
+        "claude-code",
+        "combat",
+        "game",
+        "gamepad",
+        "hack-and-slash",
+        "procedural-animation",
+        "threejs",
+        "typescript",
+        "vite",
+        "webgl"
+      ],
+      "stars": 0,
+      "created": "2027-01-01",
+      "readme": "# Eko\n\nA 3D action-combat prototype that runs in the browser. It exists to answer one question: is it fun to hit a single enemy for five minutes? Combat feel comes first, graphics and content second.\n\n![A launcher and an air combo against three enemies, then a fight with the boss Klockan. The purple figure is Eko, your shadow](docs/media/eko.gif)\n\n**[Play it in your browser](https://pikoxvii.github.io/eko/)**. It is made for a PS5 controller, but keyboard and mouse work too. Click once in the window, otherwise the browser keeps the game silent.\n\nThe game's text, the code comments and the documents in `docs` are in Swedish. Names in the code are in English.\n\n## Who made it\n\n**Claude Code, Anthropic's coding agent, wrote the code**, along with the tests, the figures (as Blender scripts), the generated music and sounds, and this README. **I wrote the requirements, play-tested the builds and made the decisions**: what to build, what felt wrong and what was good enough to keep. The recorded sounds and some of the movements come from free libraries, listed under [Licences](#licences).\n\n## What is in it\n\n- **Two modes.** Training against an opponent of your choice, and five waves of enemies followed by two bosses.\n- **Three fighting styles**, each with two weapons or grips to switch between in the middle of a combo.\n- **Two difficulties**, *Lätt* (easy) and *Normal*, chosen before each fight. On *Lätt* you take less damage, the enemies' warnings last longer and *Motklang* is easier to time.\n- **Three worlds.** One is plain, one has bells that damage nearby enemies when struck, and one has spotlights where both you and your enemies become stronger.\n- **Eko**, a shadow that fights beside you for eight seconds when its meter is full.\n- **Two abilities:** *Motklang* sends a blow back if you time it right, and *Samklang* pulls everyone in and knocks them away.\n- **A grade for style**, from D to SSS, that rewards variety over repetition.\n- **A short introduction** the first time you play. It takes at most a minute and can be skipped.\n\n## Controls\n\n| Action | PS5 | Keyboard and mouse |\n|---|---|---|\n| Move / look | Left stick / right stick | WASD / mouse |\n| Jump, double jump | ✕ | Space |\n| Light combo | □ | Left mouse button |\n| Heavy combo. After one, two or three light attacks: different finishers | △ | Right mouse button or E |\n| Launcher (hold to follow) | Lock on, left stick away from the target + △ | S + heavy attack |\n| In the air: combo / slam to the ground | □ / △ | Light / heavy attack |\n| Pistols | ○ | F |\n| Dodge | R1 | Left Shift |\n| Lock on or release | R3 | Tab or middle mouse button |\n| Change target | Flick the right stick sideways | Mouse wheel |\n| Switch weapon, also in the middle of a combo | L1 | Q |\n| Eko, when the meter is full | L2 | X |\n| Motklang (parry) / Samklang (pull in) | Hold L1 + △ / ○ | 1 / 2 |\n| Resonance: hold, release when the blade flashes | R2 | C |\n| Reset the enemies, play again, skip the introduction | Create | R |\n| Menu and pause | Options | Esc |\n| Debug panel | – | P |\n\n## Running it yourself\n\nYou need Node.js 22.12 or later and a browser with WebGL 2.\n\n```\nnpm install\nnpm run dev        # then open http://localhost:5173\n```\n\nThe finished game, as it is published:\n\n```\nnpm run build\nnpm run preview\n```\n\nOn Linux, `./spela.sh` does both and opens the browser. Every push to `master` builds the game and publishes it on GitHub Pages (`.github/workflows/pages.yml`).\n\n## Architecture\n\nTypeScript, [Three.js](https://threejs.org), Vite and Vitest. Three.js is the only runtime dependency.\n\n| Folder | Contents |\n|---|---|\n| `src/data` | Every number that shapes the game: attacks, timings, damage, enemies, worlds, colours |\n| `src/sim` | The game rules: player, enemies, hits, waves, abilities |\n| `src/core` | The loop, the state machine and maths |\n| `src/camera`, `src/input` | Camera, controller, keyboard and mouse |\n| `src/render`, `src/audio` | The Three.js scene, poses, effects and sound |\n| `src/hud`, `src/menu`, `src/debug` | Meters, menus and the debug panel |\n| `src/Game.ts` | Connects the parts |\n| `tests` | The Vitest tests, about 6,600 of them |\n| `tools` | Blender scripts for the figures, sound processing, browser tests with screenshots, and balance simulations |\n\n- **The simulation is separate from the picture.** The rules run in fixed steps, 60 per second, and use neither the DOM nor Three.js. The type check enforces this, so whole fights can run in Node.\n- **The simulation reports events.** `World.step()` returns what happened. Graphics, sound, screen shake and controller vibration react to that and never affect the outcome.\n- **Attacks are data.** Each has a startup, active and recovery phase and windows where it can be cancelled.\n- **Hits follow the drawn weapon.** The weapon's path is measured from the animation and compared with the enemy's body, so what you see is what hits.\n- **Balance is measured.** Scripted players of different skill fight hundreds of battles after a change that affects the difficulty.\n\n`docs/interfaces.md` (Swedish) describes the contracts between the parts.\n\n```\nnpm run check      # type check and all tests, takes several minutes\n```\n\n## How the agents worked\n\nI gave written assignments of one or a few stages each. A main agent owned the architecture, the integration and everything about how the player moves and attacks. It could hand separate parts to at most three other agents at a time, each in its own Git worktree with a fixed list of files it was allowed to change.\n\nEvery stage ended with the full test suite and a review by agents that had not written the code. In the later stages they also played through scripted input, studied series of screenshots from the game's own camera, and broke the code on purpose to see whether the tests noticed. The main agent fixed what mattered and wrote down the rest. I played the builds, sometimes after several stages, and sent back what felt wrong.\n\n**What that method did not catch:** ",
+      "files": [
+        ".github",
+        ".gitignore",
+        "LICENSE",
+        "README.md",
+        "docs",
+        "index.html",
+        "package-lock.json",
+        "package.json",
+        "public",
+        "spela.sh",
+        "src",
+        "tests",
+        "tools",
+        "tsconfig.json",
+        "tsconfig.sim.json",
+        "vite.config.ts"
+      ],
+      "aiFiles": [],
+      "aiCommitAuthors": [
+        "Co-Authored-By: Claude Code <noreply@anthropic.com>"
+      ],
+      "check": "pass",
+      "license": "MIT",
+      "embed": true,
+      "page": {
+        "slug": "pikoxvii-eko",
+        "drew": true,
+        "bytes": 21536,
+        "canvases": 1,
+        "text": 226,
+        "elements": 2258,
+        "errors": 0
+      },
+      "pictures": [
+        "pikoxvii-eko.webp",
+        "pikoxvii-eko-play.webp"
+      ]
+    },
+    {
+      "slug": "shakib-elahe-chotobela",
+      "repo": "Shakib-Elahe/chotobela",
+      "playUrl": "https://shakib-elahe.github.io/chotobela/",
+      "about": "Free browser game: a Bangladeshi village childhood — 8 kids, 17 village games, room multiplayer. Built with Claude.",
+      "topics": [],
+      "stars": 0,
+      "created": "2027-01-01",
+      "readme": "# Chotobela\n\nA free browser game about a Bangladeshi village childhood — eight kids, one small para, and the games they grew up playing together.\n\n## Play\n\nOpen `index.html` in a browser, or serve this folder with any static host. It works on phone and PC; no app install needed. Multiplayer rooms need the game served over HTTPS.\n\n## What's inside\n\n- A small, dense village map: pond and ghat, banyan tree, tin/mud/thatch houses, mudi shop, field, bamboo grove and an old house\n- 8 kids who play together as a group, with pets — dog, cat, goat, chickens and ducks\n- 17 village games with real rules, including marbles, gollachut, lukochuri, kumir danga, kanamachi, latim, ekka-dokka, dori laf, bouchi, tyre rolling and muddy football\n- 17 village-life activities: tree climbing, fishing, boat and banana-leaf raft, ranna-bati, kulfi/jhalmuri sellers, fireflies and more\n- Room-code multiplayer with free in-game chat — friends join from their phone browser, bots fill the empty places\n- Character customise and nameplates, marble collection with score and save, secret hiding places, photo mode and a friends leaderboard\n- Natural village sound only, no music\n- Phone joystick controls and PC WASD controls, FPS counter toggle, Medium/Ultra graphics and an FPS limit setting\n\n## Built with\n\nThree.js in a single self-contained HTML file. Built with Claude and IRIS.\n\n## License\n\nMIT — see [LICENSE](LICENSE).\n",
+      "files": [
+        "LICENSE",
+        "README.md",
+        "index.html"
+      ],
+      "aiFiles": [],
+      "aiCommitAuthors": [],
+      "check": "pass",
+      "license": "MIT",
+      "embed": true,
+      "page": {
+        "slug": "shakib-elahe-chotobela",
+        "drew": true,
+        "bytes": 146856,
+        "canvases": 1,
+        "text": 107,
+        "elements": 175,
+        "errors": 0
+      },
+      "pictures": [
+        "shakib-elahe-chotobela.webp"
+      ]
+    },
+    {
+      "slug": "mariosumd-wayfarer-s-plot",
+      "repo": "mariosumd/Wayfarer-s-Plot",
+      "playUrl": "https://mariosumd.github.io/Wayfarer-s-Plot/",
+      "about": "Vibe-coded GPS farming game",
+      "topics": [],
+      "stars": 0,
+      "created": "2027-01-01",
+      "readme": "# Wayfarer's Plot\n\nA cozy, GPS-enabled farming game that keeps its save on the player's device.\n\n## Play and install\n\nOpen `wayfarer_s_plot.html` directly for local offline play. For installation and one-tap upgrades, serve the project from `localhost` on this computer or from an HTTPS host. The PWA caches its game files and can then be played offline.\n\nNo local server runs during gameplay. After the first install, the game loads its cached files offline; the selected host is used for initial installation and when the player taps **Upgrade**.\n\nThe local server is optional; it is only needed to install or update from a local copy. You can stop it after installation—the cached game keeps working offline. To receive a local-server update later, start it again and tap **Upgrade**.\n\nFor that optional local source on the same computer, run this in the project folder:\n\n```powershell\npython -m http.server 8000\n```\n\nThen open `http://localhost:8000/wayfarer_s_plot.html`. A server used from another device on a local network must use HTTPS for browser installation and service-worker support.\n\nThe installed copy checks for and downloads updates only after the player taps **Upgrade** in the Pouch settings. It updates from the same local server and URL/port it was installed from. To move between origins, export the save backup from Pouch and import it in the other copy.\n\nUse **Dark Mode** in Pouch → Settings & Updates to switch appearance; the preference is saved separately from the farm.\n\nExploration is GPS-only in this build. Walk Mode and manual spot refresh remain marked as test tools but are disabled; their code is gated by `TEST_TOOLS_ENABLED` in `wayfarer_s_plot.html`.\n\n## Publishing an update\n\n1. Update the release number and notes in `update/version.json` using `major.minor.patch` format.\n2. Add every runtime file needed by the release to the `assets` list in `update/version.json`.\n3. If styles changed, rebuild `game/wayfarer_s_plot.css` with the Tailwind CSS 3.4.17 standalone CLI (download the matching Windows binary from Tailwind's release page):\n\n   ```powershell\n   .\\tailwindcss-windows-x64.exe -c .\\game\\tailwind.config.js -i .\\game\\tailwind.input.css -o .\\game\\wayfarer_s_plot.css --minify\n   ```\n\n   The CLI is a build-time tool and is not needed to play the game.\n4. Put the changed files in the project folder served by the same local server and URL/port used when the game was installed.\n5. Start the local server, then tap **Upgrade** in the installed game when ready. The new files are staged in a separate cache and activated together, then the game reloads with the existing save. Stop the server afterward; the cached game remains playable offline.\n\nOpening the HTML directly as a local file supports offline gameplay but not self-updates. To use **Upgrade**, first open and install the game from `http://localhost:8000/wayfarer_s_plot.html` as described above. Pushing to GitHub does not publish or deploy the game.\n\nUpdater metadata and logic are in `update/`; the small root `service-worker.js` shim is required so the service worker can control the root-level game page. Ordinary game releases do not need to change the worker files; keeping them stable prevents the browser from applying a release before the player taps Upgrade.\n\nThe Tailwind CSS browser runtime is not used. The generated stylesheet is local, and font fallbacks use fonts already available on the device, so gameplay has no CDN dependency.\n\n## Game systems\n\nProgression unlocks crops, tools, and compost through Level 6. Levels beyond 6 continue with the Level 6 XP and coin rewards, but have no additional unlocks configured yet.\n\nTool durability and Tool Shed drops are handled in `game/wayfarer_s_plot_tools.js`. Planting costs 1, 3, 5, or 7 durability by crop tier. The Wood Hoe has 20 durability, the Iron Trowel 30, and the separate Copper Scythe 30 (with a 30% harvest bonus). The Iron Trowel replaces the Wood Hoe; Tool Shed finds do not bypass level unlocks, and duplicates become spares.\n\nTailwind CSS 3.4.17 is compiled into a local stylesheet so the interface does not depend on a CDN while offline. System fonts are used as local fallbacks.\nThird-party license details are in `game/THIRD-PARTY-NOTICES.txt`.\n",
+      "files": [
+        "LICENSE",
+        "README.md",
+        "game",
+        "service-worker.js",
+        "update",
+        "wayfarer_s_plot.html"
+      ],
+      "aiFiles": [],
+      "aiCommitAuthors": [
+        "Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>"
+      ],
+      "check": "pass",
+      "license": "GPL-3.0",
+      "embed": true,
+      "page": {
+        "slug": "mariosumd-wayfarer-s-plot",
+        "drew": true,
+        "bytes": 45424,
+        "canvases": 0,
+        "text": 5694,
+        "elements": 121,
+        "errors": 0
+      },
+      "pictures": [
+        "mariosumd-wayfarer-s-plot.webp",
+        "mariosumd-wayfarer-s-plot-play.webp"
+      ]
+    },
+    {
+      "slug": "wedge1020-tibit",
+      "repo": "wedge1020/TIBIT",
+      "playUrl": "https://wedge1020.github.io/TIBIT/",
+      "about": "The Adventures of Mr. Tibit",
+      "topics": [
+        "ai-slop",
+        "c-sharp",
+        "game",
+        "vibe-coded",
+        "vircon32"
+      ],
+      "stars": 0,
+      "created": "2026-12-31",
+      "readme": "# The Adventures of Mr. Tibit\n\nA side-scroller for the Vircon32 console, in C# (v32csharp). Mr. Tibit, a fine and rather round British gentleman, has asked his\nfriends to a garden party this afternoon at four. The invitations are out; the larder is bare. So he runs, rolls, somersaults,\nswings and pedals through a land made of cake to fetch what a proper tea needs.\n\n```sh\nmake                # bin/MrTibit.v32\nmake check          # a test player finishes every level\nsudo make sysinstall\nmake archive\n```\n\nThe Makefile's first lines list every rule.\n\n## Playing\n\n| | |\n|---|---|\n| Left, Right | walk; hold B, X, Y or R to run |\n| A | jump, higher while held. Again in the air: a somersault |\n| Down, moving or on a slope | roll. Downhill he gets fast, and snails fly |\n| Down, standing | crouch; with A on a biscuit, drop through |\n| at a pole | he catches it by himself and spins. Up and Down climb, Left and Right choose the way, A lets go |\n| a penny-farthing | walk into it and he is on. Right pedals harder, Left slows down, A hops, B rings the bell. He gets off at the cycle stand |\n| a pudding | how high is up to him: hold A to go higher, press A just as he lands (or a moment after) for the highest, and a run-up adds to all of them. Down lands softly |\n| an umbrella | walk into it and he has it, until he comes to the next stand. Hold A in the air and he floats; a draught takes him up. In the rain it keeps him dry: soaked, he is slow |\n| a loop | roll into it fast enough, from a slope or off a mallet, and he goes round |\n| a croquet mallet | step up to it, and he is the ball. Through every hoop to the peg in one go is a clean round |\n| Start | a tea break |\n\nThere are no powers and no lives. His hat is his one protection: whatever pricks him knocks it off, and he can catch it again\nbefore it is gone. Without it, he goes back to the last hat stand, where a new one waits.\n\nLeave him standing for a while, and he has a spot of tea.\n\nThere are twenty-four levels in six worlds: Buttercream Meadow and round about, Lantern Wood, the Manor Gardens, Teapot Heights, Puddlewick in\nthe rain, and the pier at Marmalade Sands, where a brass band plays. Each\nhas its crumbs, a time to beat, and three things that are harder to reach, which make one dish: cucumber, bread and butter are\ncucumber sandwiches. In the levels with croquet, the second of them is the prize for a clean round (the loops on the way count as hoops). The memory card keeps the best of\neach. On the title, Left and Right choose a level, Up and Down a world.\n\nAfter the last level comes the party; once the first world is done the title lets you look in on it. The dishes he has everything for are on the table, the others are pale pictures on their plates,\nand the more there are, the more friends come: Lady Shellby, Colonel Burr, Miss Flutterby and little Whorl.\n\n## The look\n\nCut paper and icing. Everything is drawn by programs in `art/`, so that it can be changed in one place:\n\n- **Mr. Tibit** is a rig, not a set of drawings. `art/tibit.py` turns a ball in space with his face on it, and lights it from\n  a lamp that stays where it is while he rolls. His hat is a picture of its own, and follows him with a weight of its own (`Animate` in `src/Hero.cs`). `LOOK` has his colours; a motion is a short function that gives a pose for each\n  frame. `make sheet` writes all of them to `obj/motions.png`. `pose(tash=False)` takes off his moustache.\n- **The ground** is painted from the text maps in `levels/` ([docs/LEVELS.md](docs/LEVELS.md)): cake under icing, and a Battenberg at the manor.\n- **The distance** is a sky, a sun or moon, clouds and three layers, and leaves pass in front of everything. Each moves at a\n  speed of its own (`art/backdrop.py`, `src/Backdrop.cs`).\n\n`make art` draws again over what is in `gfx/`. If you have worked on a picture by hand it stops and says which one.\n\n## Where things are\n\n| | |\n|---|---|\n| `src/Hero.cs` | how he moves; the numbers that make him feel as he does are at the top |\n| `src/Play.cs` | a level being played, the panel, the pause, the results |\n| `src/Party.cs` | the invitation and the garden party; `art/party.py` paints them |\n| `src/Rain.cs` | rain and draughts |\n| `src/Critters.cs`, `src/Fx.cs` | snails, burrs and moths; sparks, dust and what drifts in the air |\n| `src/Level.cs`, `src/Backdrop.cs`, `src/Gfx.cs` | the ground, the distance, sprites and lettering |\n| `src/Title.cs`, `src/Save.cs`, `src/Pad.cs`, `src/Main.cs` | the title, the memory card, the pad, the start |\n| `src/Bot.cs` | the test player, only with `-DBOT` |\n| `src/*Index.cs`, `maps/` | written by the programs in `art/`: not to be edited |\n| `music/compose.py` | the songs, as melodies and chords; it writes `music/tibit.tone` |\n| `shared/` | the cartridge packer, the v32opt wrapper and the song previewer, from Qasira |\n\n## What it costs\n\nMeasured in v32sim with `-O3` (the default), while the test player goes through all twenty-four levels. A frame has 250000 cycles and\n9 screens of pixels.\n\n| | |\n|---|---|\n| CPU | about 30% of a frame, 47% in the worst frame of play. A level is unpacked behind the closed curtain in slices of a frame, so no WAIT is missed |\n| GPU | about 50%, 78% at most; nothing is ever dropped |\n| memory | nothing is allocated while playing |\n| program | 1.7 MB, the music's notes and the maps included |\n| textures | 91 MB, 33 of them: 6 MB for each world's distance, 4 to 8 MB for each world's ground |\n| the cartridge | 92 MB; compressed (`.v32z`) 14 MB |\n\nWhat keeps it small: the ground is stored in pieces of 32 x 32, each different one once for a whole world, and the painted pictures have their\ncolours in steps of 4, which the grain of the paper hides and which packs a third smaller.\n\n## On the web\n\n`.github/workflows/pages.yml` puts the game on GitHub Pages: `web/index.html` with the player of v32emu (`/v32emu/embed.js`, from v32emu's own\nPages), and the committed `bin/MrTibit.v32z`. So after a change: `make`, and commit that file too.",
+      "files": [
+        ".github",
+        ".gitignore",
+        "LICENSE",
+        "Makefile",
+        "README.md",
+        "art",
+        "bin",
+        "docs",
+        "gfx",
+        "levels",
+        "maps",
+        "music",
+        "shared",
+        "src",
+        "tests",
+        "web"
+      ],
+      "aiFiles": [],
+      "aiCommitAuthors": [],
+      "check": "pass",
+      "license": "BSD-3-Clause",
+      "embed": true,
+      "page": {
+        "slug": "wedge1020-tibit",
+        "drew": true,
+        "bytes": 27774,
+        "canvases": 1,
+        "text": 430,
+        "elements": 137,
+        "errors": 0
+      },
+      "pictures": [
+        "wedge1020-tibit.webp",
+        "wedge1020-tibit-play.webp"
+      ]
+    },
+    {
+      "slug": "blaz3xl-game-forge",
+      "repo": "blaz3xl/game-forge",
+      "playUrl": "https://www.bellumonline.com",
+      "about": "3D skill for Claude Code: a whole game's art in one style. Design sheets, 3D models, real bones, animations, effects and sounds.",
+      "topics": [
+        "3d",
+        "character-animation",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-skill",
+        "game-art",
+        "gamedev",
+        "gltf",
+        "threejs"
+      ],
+      "stars": 0,
+      "created": "2027-01-01",
+      "readme": "# Game Forge, a 2D and 3D skill for Claude Code\n\n**Describe your game. See every step and say yes. Get its art: design sheets, 3D models or 2D sprites, bones, movements, effects and sounds, all in one style.**\n\nMost of what makes a game look amateur is not one bad model. It is twenty good ones that do not belong together. Game Forge writes the style down first, makes every order from it, judges every piece against it, and remembers what you refused.\n\n[En español](README.es.md)\n\n> **The official art plugin of [Bellum Online](https://www.bellumonline.com)**, a dark fantasy MMORPG that is played in the browser. It was made to make that game, and everybody may use it for theirs. Nothing of the game's own art is inside.\n\n**Made with it, free for your game:** [Bellum Models](https://github.com/blaz3xl/bellum-models), the beasts of Bellum Online, painted, with bones and movements (CC BY 4.0).\n\n## Install\n\nIn Claude Code:\n\n```\n/plugin marketplace add blaz3xl/game-forge\n/plugin install game-forge@game-forge\n```\n\nThen, in the folder of your game (or in an empty one):\n\n```\n/game-forge:start a blacksmith who lost an arm\n```\n\n**A game that exists already**: `/game-forge:improve`, or say *\"improve my game with its own style, the people and the world\"*. It looks at it, tells you what stays and what it would change first, and shows one person and one corner of your world, before and after, before touching anything else. Your file names, bones, movements and collisions stay, and there is a way back.\n\n**Is your game in 2D?** The same words serve. Its heroes come as sheets of frames, drawn over real movements, and its backgrounds in planes that move at their own speed; in pixel art only if your game is pixel art. Phaser and PixiJS atlases are written for you (loading them there has not been tried yet); on a plain canvas it has.\n\nOne thing, quickly: `/game-forge:make a war hammer with a raven on it`. Its pictures, its model, its movement, and you turn it in 3D and say what you do not like.\n\nOr just ask: *\"make me a boss for level 3\"*, *\"put bones on this\"*, *\"the chin is too sharp\"*. It needs Python 3.9 or newer with [Pillow](https://pypi.org/project/pillow/) and [numpy](https://numpy.org): `python3 -m pip install pillow numpy`. Nothing else: no other 3D program.\n\nOnly the skill, without the plugin: copy `skills/game-forge` into `.claude/skills/` of your project.\n\n## How it goes\n\n1. **It looks before it asks.** Engine, scale, camera, colours, models and notes are read from your project. You get one message with the few questions that are left, each with an answer already proposed.\n2. **First you see its sheets**: the drawings, from every side. Nothing is modelled before your yes.\n3. **Then the model in grey, already moving** on real bones, to be turned in 3D with the mouse. What is wrong is found here, while it costs little to mend.\n4. **Then the same, painted**, in your game's light and at the size it will be played.\n\nEach of the three comes in one window with three buttons: **Accept**, **Again** (you write what you would change) and **Talk in the chat**.\n\n**A whole game from nothing** begins with two pages more: the general idea (palette, one sheet of each kind, the list of everything that will be made, the bones, the weight and the work) and a trial with one or two pieces finished for real. With your yes to both it goes on alone, in batches, criticising its own work. It stops only if something would cost money or a piece does not reach its sheet.\n\n*Again* is never lost: your words become a rule in `forge/memory.md`, and that rule goes inside every later order. Come back another day and it goes on from there: `/game-forge:resume`.\n\n## In the style you say\n\nSay it in your own words, when you begin or whenever you like:\n\n```\n/game-forge:start a one-armed blacksmith, realistic, dark and worn\n/game-forge:start the same blacksmith in anime: fine line, flat colours, two tones of shadow\n```\n\nIt knows realistic, dark fantasy, hand-painted, anime, toon, low-poly and pixel art, and it can take the style out of pictures of yours or out of the game you already have. If you have no idea yet, ask it to show you the same thing in three styles and choose with your eyes. From then on everything obeys it: sheets, models, light, effects and sounds.\n\n## Who paints the sheets\n\nWhoever you have, in this order:\n\n| | |\n|---|---|\n| **Codex CLI** | signed in with your ChatGPT plan |\n| **An image tool connected to Claude Code** | Higgsfield or any other; if it spends credits, it asks first |\n| **ChatGPT or Gemini in your own Chrome or Brave** | only if you say yes. It opens a temporary chat in a tab of its own, sends the order, keeps the picture and closes the tab. ChatGPT does not paint in temporary chats: with it, only if you also say yes to one normal chat, always the same, deleted when it is full. Codex and the browser can relieve one another when a quota runs out. Or together: it writes, *you* press send and save |\n| **You** | a page with every order and a button to copy it; drop the pictures in a folder |\n\nIt never types a password, never touches a captcha, never buys anything, never gets round a limit.\n\n**Before you let it use your browser**, two things that it will also tell you, once for each game:\n\n- The [terms of OpenAI](https://openai.com/policies/row-terms-of-use/) and [of Google](https://policies.google.com/terms) speak against automatic use. The account that could be limited or closed is yours.\n- It works through your browser's remote debugging, which you switch on yourself (`chrome://inspect/#remote-debugging`, and the same in Brave and Edge). While it is on, a program that you allow to connect can reach that whole browser. This one keeps to the tabs it opens, at those two addresses, and [the code that says so](skills/game-forge/scripts/forge/browser.py) is short. Switch it off when you finish.\n\nTried for real on 1 January 2027, in Brave on Windows from WSL: Gemini painted a sheet of four views from a small drawing,",
+      "files": [
+        ".claude-plugin",
+        ".github",
+        ".gitignore",
+        "CHANGELOG.md",
+        "LICENSE",
+        "NOTICE",
+        "README.es.md",
+        "README.md",
+        "agents",
+        "commands",
+        "evals",
+        "skills",
+        "tests"
+      ],
+      "aiFiles": [],
+      "aiCommitAuthors": [],
+      "check": "pass",
+      "license": "Apache-2.0",
+      "embed": false,
+      "page": {
+        "slug": "blaz3xl-game-forge",
+        "drew": true,
+        "bytes": 75114,
+        "canvases": 0,
+        "text": 176,
+        "elements": 36,
+        "errors": 0
+      },
+      "pictures": [
+        "blaz3xl-game-forge.webp",
+        "blaz3xl-game-forge-play.webp"
+      ]
+    },
+    {
+      "slug": "deniiz23-eulenpost",
+      "repo": "Deniiz23/eulenpost",
+      "playUrl": "https://deniiz23.github.io/eulenpost/demo",
+      "about": "Unofficial Harry Potter fan project: a snowy owl brings a 3D invitation to your phone, then you play a guessing game for two while watching the series. Self-hosted, with Three.js, PHP and SQLite.",
+      "topics": [
+        "3d",
+        "ai-generated",
+        "animation",
+        "blender",
+        "browser-game",
+        "claude-code",
+        "couples",
+        "creative-coding",
+        "game",
+        "harry-potter",
+        "invitation",
+        "php",
+        "pwa",
+        "self-hosted",
+        "shaders",
+        "sqlite",
+        "threejs",
+        "typescript",
+        "web-audio",
+        "webgl"
+      ],
+      "stars": 0,
+      "created": "2026-12-28",
+      "readme": "<div align=\"center\">\n\n<img src=\"docs/logo.webp\" width=\"128\" alt=\"A snowy owl holding a letter with a red wax seal\">\n\n# Eulenpost\n\nAn owl flies to your phone with an invitation to watch the new Harry Potter series. After that, it's a guessing game for two.\n\n<p>\n  <a href=\"https://github.com/Deniiz23/eulenpost/actions/workflows/check.yml\"><img src=\"https://img.shields.io/github/actions/workflow/status/Deniiz23/eulenpost/check.yml?label=check&labelColor=0b1a33\" alt=\"Check\"></a>\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-MIT-f3cf8a?labelColor=0b1a33\" alt=\"MIT license\"></a>\n</p>\n\n**[Play the demo](https://deniiz23.github.io/eulenpost/demo)**\n\n[Run it](#run-it) · [Make it your own](#make-it-your-own) · [Host it](#host-it) · [Deutsch](README.de.md)\n\n<img src=\"docs/flight.webp\" width=\"300\" alt=\"Flying over a lake at night, between the towers of a castle and down to its gate\">\n\n</div>\n\nAn owl flies out of the night, lands in front of you and holds out a letter with your name on it. Break the seal and you are invited to watch the new Harry Potter series together, evening by evening.\n\nI made this web app as a present. \"Eulenpost\" is German for owl post, and the invitation runs in the browser of a phone. Once you accept, it turns into a small game for two: before each evening you both guess what is going to happen, and neither of you sees the other's answers until both are sealed. There is also a book where you keep a photo and a sentence from every evening.\n\n| The owl arrives | The letter writes itself | One candle per evening |\n|---|---|---|\n| ![A snowy owl with a letter in its beak in front of a castle at night](docs/owl.webp) | ![A handwritten letter on parchment](docs/letter.webp) | ![Overview with seven candles, two hourglasses and the date of the next episode](docs/overview.webp) |\n\nThe app speaks English and German. You choose the language when you set up the game.\n\n## Written by AI\n\nI am a full-stack PHP developer. All the code in this repo was written by [Claude Code](https://claude.com/claude-code), including the Blender scripts behind the castle. I had the idea, made the decisions, tested on an iPhone and sent things back when they weren't good enough. The owl alone took several rounds.\n\nI have not read every line. There are unit tests for frontend and server, and browser tests that click through the app in WebKit. If you find something odd, please open an issue.\n\n## Run it\n\nThe [demo](https://deniiz23.github.io/eulenpost/demo) runs in your browser, best on a phone and with sound. A bar at the bottom takes you through a made-up game, from the invitation to the finale. Nothing you enter there leaves your device. Don't show it to your guest, it gives the finale away.\n\nTo run it yourself you need Node 22.12 or newer:\n\n```sh\ngit clone https://github.com/Deniiz23/eulenpost.git\ncd eulenpost\nnpm install\nnpm run dev\n```\n\nOpen `/demo` at the address it prints.\n\nA game of your own also needs PHP 8.4 or newer with SQLite and mbstring, and Composer. Run this in a second terminal:\n\n```sh\ncomposer --working-dir=api install\nnpm run api\n```\n\nThen open `/setup`. Enter two names, pick a house for each, and you get a personal link for each of you. At the top you can switch between English and German, for the page and for the invitation. Everything else is filled in already: the letter, seven evenings, and four questions for each. The evenings start on one of the next Mondays, one a week.\n\nWhoever opens that page first sets up the game, and anyone who knows a personal link can play as that person. So keep the app in your home network or put a login in front of it.\n\n| Command | What it does |\n|---|---|\n| `npm run check` | unit tests and build |\n| `npm run e2e` | browser tests, about four minutes. Run `npx playwright install webkit` once first |\n\n## Make it your own\n\nYou don't need to touch any code for this. On the page `/setup`, whoever set up the game can change\n\n- names and houses. The hourglasses, candles, banners and fireworks follow\n- the language\n- the letter, with a preview next to it\n- the number of evenings (two to eight), their dates and episodes\n- the questions of the guessing game and their answers\n\n<p align=\"center\"><img src=\"docs/setup.webp\" width=\"600\" alt=\"The setup page: two names, four hourglasses to choose from for each, and the letter with a preview on parchment\"></p>\n\nYou can move a date at any time, and evenings that have passed are crossed out in the letter. Once one of you has sealed a guess for an evening, its questions stay as they are. The number of evenings is fixed from the first guess, or from the first text or photo for an evening in the book.\n\nFor anything beyond that, fork it. The defaults and all texts are in files. Run `npm run build` again after a change.\n\n| File | Contents |\n|---|---|\n| `config/en.json`, `config/de.json` | every text of the app, with the default letter and questions |\n| `config/evenings.json` | the release dates and which questions belong to which evening |\n| `config/demo.json` | the made-up game of the demo |\n| `public/audio/title.mp3` | your own music instead of the waltz (ignored by Git) |\n\nTo add a language, copy `config/en.json`, translate it and list the new file in [`src/text.ts`](src/text.ts), where `possessive` also needs to know how the language says \"Clara's\". The build and the tests tell you if a text is missing.\n\nTo rebuild models, pictures or sounds, see [`tools/README.md`](tools/README.md) (in German). [`CLAUDE.md`](CLAUDE.md) describes how the code is organised, also in German.\n\n## Host it\n\nYou need Docker and everything from [Run it](#run-it).\n\n```sh\nnpm run build\ncomposer --working-dir=api install --no-dev\ndocker compose -f deploy/compose.yaml up -d\n```\n\nThis serves the app at `http://localhost:8082`. Open `/setup` there to set up your game. Your phones only reach it if you put the address of the computer in front of the last command, for example `LISTEN=192.168.1.10:8082`. Then open `/setup` at that address too,",
+      "files": [
+        ".github",
+        ".gitignore",
+        "CLAUDE.md",
+        "CREDITS.md",
+        "LICENSE",
+        "README.de.md",
+        "README.md",
+        "api",
+        "config",
+        "demo.html",
+        "deploy",
+        "docs",
+        "e2e",
+        "index.html",
+        "package-lock.json",
+        "package.json",
+        "playwright.config.ts",
+        "public",
+        "setup.html",
+        "src",
+        "tools",
+        "tsconfig.json",
+        "vite.config.ts"
+      ],
+      "aiFiles": [
+        "CLAUDE.md"
+      ],
+      "aiCommitAuthors": [
+        "Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>"
+      ],
+      "check": "pass",
+      "license": "MIT",
+      "embed": true,
+      "page": {
+        "slug": "deniiz23-eulenpost",
+        "drew": true,
+        "bytes": 25282,
+        "canvases": 0,
+        "text": 46,
+        "elements": 9,
+        "errors": 0
+      },
+      "pictures": [
+        "deniiz23-eulenpost.webp",
+        "deniiz23-eulenpost-play.webp"
+      ]
+    },
+    {
+      "slug": "qweasdzxc5434-html",
+      "repo": "qweasdzxc5434/HTML",
+      "playUrl": "https://qweasdzxc5434.github.io/HTML/",
+      "about": "觉得HTML单文件很屌，所以经常用各种AI来写一些HTML，我会把我所有的有趣，有实用性HTML的分享上来",
+      "topics": [
+        "ai-generated",
+        "claude",
+        "game",
+        "github-pages",
+        "html",
+        "math",
+        "single-file-html",
+        "threejs"
+      ],
+      "stars": 0,
+      "created": "2026-12-12",
+      "readme": "# HTML\n\n> 分享一些有趣、实用的单文件 HTML\n\n觉得 HTML 单文件很屌，所以经常用各种 AI 来写一些 HTML，我会把我所有有趣、实用的 HTML 分享上来。\n\n**🌐 在线预览**：<https://qweasdzxc5434.github.io/HTML/>（导航页 `index.html`，不用下载，点开就能直接玩）\n\n> ⚠️ **娱乐项目声明**\n>\n> 本仓库作品均为**娱乐项目**，仅供学习与消遣，请勿用于正式用途。\n>\n> 仓库作者**并不会写代码**，但对 HTML 这种使用方便的语言有很大兴趣，因此让 AI 帮忙开发了一些完整作品。\n>\n> 所有作品均由 **AI 独立完成**，作者只提出想法并做测试。代码可能有 bug，欢迎提 Issue，但不保证修复。\n\n## 作品列表\n\n| 文件 | 简介 | 作者 | 大小 | 手机端 |\n| --- | --- | --- | --- | --- |\n| [方程求解器V6.html](方程求解器V6.html) | 纯离线的数学方程计算器：支持一元一至一百次方程（含复根）、分式 / 指数 / 对数 / 三角 / 根式 / 绝对值方程、30 元以内线性方程组、8 元以内非线性方程组、二元一次不定方程和 1–4 阶常微分方程初值问题，可看分步过程与图像，并复制或下载 TXT。 | Claude Sonnet 5.5（AI 独立完成） | 约 109 KB | 支持 |\n| [碎星录v2.html](碎星录v2.html) | 低多边形 3D 动作冒险小游戏：扮演守灯人学徒「岚」穿越森林、沙漠、雪山、深渊四个章节，迎战首领并在结局间做出选择，带剧情对话、成长与本地自动存档，支持手机触控与键盘。 | Claude Sonnet 5.5（AI 独立完成） | 约 200 KB | 支持（建议横屏） |\n| [鹈鹕骑自行车.html](鹈鹕骑自行车.html) | 可交互的 3D 小场景：戴黄色头盔、系红围巾的卡通鹈鹕骑着青色自行车行在海边公路上，可拖拽旋转、滚轮缩放、切换昼夜与配色、按 B 响铃、调整速度并自动骑行。 | Claude Sonnet 5.5（AI 独立完成） | 约 56 KB | 支持 |\n\n## 预览与上手\n\n下面截图都是在本仓库的在线预览页里，用手机尺寸（390 × 844）实际打开运行后截的，未做修图。\n\n### 方程求解器V6.html\n\n<img src=\"screenshots/equation-solver-1.png\" width=\"300\" alt=\"方程求解器V6 初始界面\"> <img src=\"screenshots/equation-solver-2.png\" width=\"300\" alt=\"方程求解器V6 解一元四次方程得到四个复根\">\n\n- **文件大小**：约 109 KB\n- **手机端**：支持。界面自带数学键盘，不用调系统输入法；想用输入法打字可以点「⌨ 输入法」切换。\n- **联网**：不需要，纯离线。\n- **推荐先试**：点「题型」→「四次」，它会自动填入并解 `x^4+2x^3-x+5=0`，答案是两对共轭复根；再在下方「图像」里切到「复平面上的根」，能直接看到四个根的位置。也可以自己输入 `x^2+1=0` 按「求解」看复根。\n- **电脑键盘**：`Enter` 求解，`Shift+Enter` 换行。\n- **小提示**：数值结果有舍入误差，「未发现漏根」是程序检查的结论，不是数学证明，重要结果请代回原方程核对。偏微分方程、积分方程和含字母参数的方程不在它的能力范围内（详见「设置与说明」）。\n- **作者**：Claude Sonnet 5.5（AI 独立完成）\n\n### 碎星录v2.html\n\n<img src=\"screenshots/suixinglu-1.png\" width=\"300\" alt=\"碎星录v2 开始界面\"> <img src=\"screenshots/suixinglu-2.png\" width=\"300\" alt=\"碎星录v2 序章游戏画面\">\n\n- **文件大小**：约 200 KB\n- **手机端**：支持，建议横屏游玩。左半屏按住拖动出现摇杆；右半屏空白处拖动转视角；右下角按钮「斩 / 闪 / 星 / 愈 / 锁」分别对应攻击 / 翻滚 / 星陨斩 / 星灵药 / 锁定；靠近可互动物体时会出现「互动」按钮。设置里可以调触屏按键大小、视角灵敏度、音乐音效、震动等。\n- **联网**：需要联网。Three.js 从 CDN 加载，内置 cdnjs、jsdelivr、unpkg、bootcdn、staticfile 五个备选线路；全部加载失败时页面会提示「无法加载 3D 引擎，请检查网络后刷新页面重试。」\n- **电脑操作**：`WASD` 移动；鼠标或右键拖动转视角（点击画面可锁定鼠标）；`J` / 鼠标左键攻击（可三连击）；`空格` / `Shift` 翻滚；`K` / `F` / 鼠标右键 星陨斩（消耗 50 星能）；`R` 饮用星灵药；`Q` 锁定目标 / 重置视角；`E` 互动（交谈、星灯、星印、宝箱）；`Esc` / `P` 暂停。\n- **推荐先试**：点「开始旅程」进入序章「星陨之夜」，跟着左上角提示在村里找到老格伦，靠近后按 `E`（手机点「互动」）交谈。跟着引导打木桩还能学会连击、翻滚和星陨斩。星灯是存档点，章节结束也会自动存档。\n- **作者**：Claude Sonnet 5.5（AI 独立完成）\n\n### 鹈鹕骑自行车.html\n\n<img src=\"screenshots/pelican-1.png\" width=\"300\" alt=\"鹈鹕骑自行车 白天场景与控制面板\"> <img src=\"screenshots/pelican-2.png\" width=\"300\" alt=\"鹈鹕骑自行车 黄昏场景\">\n\n- **文件大小**：约 56 KB\n- **手机端**：支持。单指拖动旋转，双指缩放，底部面板按钮都能点。\n- **联网**：需要联网。Three.js 从 cdnjs 加载；字体从 Google Fonts 加载，加载失败时会换回系统字体显示。\n- **操作**：拖动画面旋转，滚轮或双指缩放；方向键也能转动视角，`+` / `-` 缩放；按 `B` 键按车铃。\n- **推荐先试 / 彩蛋**：\n  - 按 `B`（或点底部的「车铃」）听两声清脆的车铃；\n  - 点「夜晚」看星空下的海边公路，点「黄昏」看落日色调；\n  - 「车架 / 头盔 / 围巾」各有五种颜色可以随便搭；\n  - 点「线框」能看到模型的网格结构；「自动旋转」「蹬车」是开关，速度滑块可以从 0 拖到 2；\n  - 右上角「隐藏面板」可以收起所有按钮，只留下标题和「显示面板」按钮。\n- **作者**：Claude Sonnet 5.5（AI 独立完成）\n\n## 声明全文在文件内\n\n每个 HTML 文件的最顶部也都写有同样的声明注释（在 `<!DOCTYPE html>` 之前），打开文件即可看到：\n\n```\n<!-- 娱乐项目声明：本作品为娱乐项目，仅供学习与消遣，请勿用于正式用途。作者并不会写代码，但对 HTML 这种使用方便的语言有很大兴趣，因此让 AI 帮忙开发了这个作品。本作品由 AI 独立完成：Claude Sonnet 5.5（克劳德），作者仅提出想法并测试。 -->\n```\n\n## 使用方法\n\n**在线玩**：直接打开 <https://qweasdzxc5434.github.io/HTML/>，在导航页里点作品名字就行。\n\n**下载到本地**：下载后直接用浏览器打开即可，无需安装。\n\n- **方程求解器V6.html**：纯离线，不联网也能用。\n- **碎星录v2.html**：需要联网，首次打开时会从 CDN 加载 Three.js（内置 cdnjs、jsdelivr、unpkg、bootcdn、staticfile 等多个备选源）。\n- **鹈鹕骑自行车.html**：需要联网，会从 cdnjs 加载 Three.js，并从 Google Fonts 加载字体（字体加载失败时用系统字体显示）。\n\n遇到问题欢迎提 Issue。\n\n## 更新日志 / 迭代思路\n\n### 版本记录（按文件里能查到的痕迹如实写）\n\n- **v1.0.0（2027-01-01）**：仓库首次发布，收录上面 3 个作品，并创建 Release `v1.0.0`。\n- **方程求解器V6.html**：文件名和页面标题都标着「V6 离线可用」。文件里内置了 14 种题型的示例（一次、二次、三次、四次、五次及以上、分式、指数与对数、三角、三元一次、非线性组、不定方程、微分方程、超越方程组、刚性微分方程），「设置与说明」里写明了能解什么、不能解什么。更早的 V1–V5 没有留档，改动细节暂缺。\n- **碎星录v2.html**：文件名标着 v2，本地存档的键名是 `suixing_save_v1`（存档结构第一版）。v1 的历史没有留档。\n- **鹈鹕骑自行车.html**：单文件初版，没有版本号，暂无更早记录。\n\n### 迭代提示词要点（小结）\n\n- 先写清楚「要什么 + 不要什么」：比如方程求解器把「不能解：偏微分方程、积分方程、含字母参数的方程」直接写进界面，边界清楚，用起来不容易误会。\n- 一开始就要求「单文件、手机能用、界面自解释」，后面返工少。\n- 改版时在文件里留一句版本号或改了什么，以后翻记录会轻松很多。\n\n### 接下来可做（还没做）\n\n- 方程求解器 V7：给数值求解加上残差校验 / 收敛状态提示，防止高次方程或非线性方程组出现误差时用户不知道。\n- 给三个作品补一套简单的回归自测清单，每次改版后过一遍。\n\n## 协议\n\n本仓库所有作品采用 [MIT 协议](LICENSE)，可以自由使用、修改、再发布，保留版权声明即可。\n\n作品同时声明为 **AI 生成、娱乐项目**，仅供学习与消遣，请勿用于正式用途；两者并不冲突。\n",
+      "files": [
+        "LICENSE",
+        "README.md",
+        "index.html",
+        "screenshots",
+        "方程求解器V6.html",
+        "碎星录v2.html",
+        "鹈鹕骑自行车.html"
+      ],
+      "aiFiles": [],
+      "aiCommitAuthors": [],
+      "check": "pass",
+      "license": "MIT",
+      "embed": true,
+      "page": {
+        "slug": "qweasdzxc5434-html",
+        "drew": true,
+        "bytes": 16586,
+        "canvases": 0,
+        "text": 485,
+        "elements": 35,
+        "errors": 0
+      },
+      "pictures": [
+        "qweasdzxc5434-html.webp",
+        "qweasdzxc5434-html-play.webp"
+      ]
+    },
+    {
+      "slug": "mauriciogc-sling-rush",
+      "repo": "mauriciogc/sling-rush",
+      "playUrl": "https://sling-rush.mauriciogc.workers.dev/",
+      "about": "Crazy downhill races in the browser: a soft little ball, purple rings to sling from, 43 track sections and private rooms with friends. Built with Three.js and Rapier.",
+      "topics": [
+        "3d-game",
+        "browser-game",
+        "cel-shading",
+        "claude",
+        "claude-code",
+        "cloudflare-workers",
+        "game",
+        "gamedev",
+        "multiplayer-game",
+        "physics",
+        "procedural-generation",
+        "rapier",
+        "threejs",
+        "threejs-game",
+        "typescript",
+        "vite"
+      ],
+      "stars": 0,
+      "created": "2026-12-31",
+      "readme": "<p align=\"center\"><img src=\"docs/img/logo.svg\" alt=\"\" width=\"460\"></p>\n\n<h1 align=\"center\">Sling Rush</h1>\n\n<p align=\"center\">Español · <a href=\"docs/en/README.md\">English</a></p>\n\n<p align=\"center\"><b>Carreras locas cuesta abajo.</b></p>\n\n<p align=\"center\">Eres una bolita suave, con cara y manitas, y vas en bajada a toda velocidad contra siete rivales.<br>\nRuedas, saltas, te cuelgas de aros y te avientas con la liga por pistas que flotan en el cielo.<br>\nCada carrera arma una pista distinta: castillos, ríos, praderas, tubos y hasta una estampida de borregos.<br>\nSe juega solo o con amigos, en salas privadas con código.</p>\n\n<p align=\"center\">\n  <img src=\"https://cdn.jsdelivr.net/gh/mauriciogc/made-with-claude@main/img/compu.svg\" alt=\"Compu\" height=\"28\">\n  <img src=\"https://cdn.jsdelivr.net/gh/mauriciogc/made-with-claude@main/img/celular.svg\" alt=\"Celular\" height=\"28\">\n  <img src=\"https://cdn.jsdelivr.net/gh/mauriciogc/made-with-claude@main/img/control.svg\" alt=\"Control\" height=\"28\">\n  <img src=\"https://cdn.jsdelivr.net/gh/mauriciogc/made-with-claude@main/img/app.svg\" alt=\"Se instala\" height=\"28\">\n  <img src=\"https://cdn.jsdelivr.net/gh/mauriciogc/made-with-claude@main/img/offline.svg\" alt=\"Sin internet\" height=\"28\">\n</p>\n\n<p align=\"center\"><a href=\"https://sling-rush.mauriciogc.workers.dev\"><img src=\"https://cdn.jsdelivr.net/gh/mauriciogc/made-with-claude@main/juegos/sling-rush/animacion.webp\" alt=\"Una carrera de Sling Rush\" width=\"760\"></a></p>\n\n<p align=\"center\">\n  <a href=\"https://sling-rush.mauriciogc.workers.dev\"><img src=\"https://cdn.jsdelivr.net/gh/mauriciogc/made-with-claude@main/img/jugar.svg\" alt=\"Jugar\" height=\"46\"></a>\n  <a href=\"https://cdn.jsdelivr.net/gh/mauriciogc/made-with-claude@main/juegos/sling-rush/partida.mp4\"><img src=\"https://cdn.jsdelivr.net/gh/mauriciogc/made-with-claude@main/img/ver-video.svg\" alt=\"Ver video\" height=\"46\"></a>\n</p>\n\n## Cómo se juega\n\nLlega antes que los demás. Un golpe solo te atrasa, nunca te saca de la carrera. Agárrate de los aros morados con la manita y suéltate a tiempo para salir disparado; las cápsulas amarillas dan un poder.\n\n| | Teclado | Control | Celular |\n|---|---|---|---|\n| Rodar | W A S D | Palanca | Pulgar izquierdo |\n| Saltar | Espacio | A | Toque a la derecha |\n| Manita | E | X | Botón |\n| Poder | Q | B | Botón |\n| Mirar atrás | C | R3 | – |\n| Último punto | T | Select | – |\n| Reiniciar | R | Y | Desde la pausa |\n| Pausa | Esc | Start | Botón |\n\n## Tecnologías\n\n| | Para qué |\n|---|---|\n| [TypeScript](https://www.typescriptlang.org) | Todo el código |\n| [Three.js](https://threejs.org) | El dibujo en 3D, con sombreadores propios |\n| [Rapier](https://rapier.rs) | La física |\n| [Vite](https://vite.dev) | Armar y probar el juego |\n| [Cloudflare Workers](https://developers.cloudflare.com/workers/) y [Durable Objects](https://developers.cloudflare.com/durable-objects/) | Publicarlo, y las salas con amigos |\n\n## Quiénes lo hicimos\n\n<table align=\"center\">\n  <tr>\n    <td align=\"center\" valign=\"top\" width=\"320\"><img src=\"docs/img/mau.webp\" alt=\"Mauricio hecho bolita\" width=\"220\"><br><b><a href=\"https://github.com/mauriciogc\">Mauricio García</a></b><br>La idea, el diseño y jugarlo todo hasta que se sintiera bien</td>\n    <td align=\"center\" valign=\"top\" width=\"320\"><img src=\"docs/img/claude.webp\" alt=\"Claude hecho bolita\" width=\"220\"><br><b><a href=\"https://claude.com/claude-code\">Claude</a></b><br>El código, los dibujos y las pruebas</td>\n  </tr>\n</table>\n\n## Índice\n\n| | |\n|---|---|\n| [**Mecánicas**](docs/es/MECANICAS.md) | Los tramos, aros, poderes y conectores, con foto y el porqué de cada uno |\n| [**Tu propio servidor**](docs/es/SERVIDOR.md) | Para jugar con amigos desde tu compu o desde tu cuenta de Cloudflare |\n| [**Desarrollo**](docs/es/DESARROLLO.md) | Cómo correrlo, cómo está hecho y qué hace cada archivo |\n\n## Licencia\n\n[MIT](LICENSE): úsalo, cámbialo y compártelo, dando crédito. La letra [Kanit](https://fonts.google.com/specimen/Kanit) tiene la suya, la SIL Open Font License.\n\n---\n\n<p align=\"center\">Sling Rush es parte de <a href=\"https://github.com/mauriciogc/made-with-claude\"><b>Made with Claude</b></a>, donde están todos los juegos y herramientas que hemos hecho juntos.</p>\n",
+      "files": [
+        ".dev.vars.example",
+        ".gitignore",
+        ".node-version",
+        "LICENSE",
+        "README.md",
+        "docs",
+        "index.html",
+        "package-lock.json",
+        "package.json",
+        "public",
+        "scripts",
+        "src",
+        "tsconfig.json",
+        "vite.config.ts",
+        "wrangler.jsonc"
+      ],
+      "aiFiles": [],
+      "aiCommitAuthors": [],
+      "check": "pass",
+      "license": "MIT",
+      "embed": true,
+      "page": {
+        "slug": "mauriciogc-sling-rush",
+        "drew": true,
+        "bytes": 39932,
+        "canvases": 1,
+        "text": 86,
+        "elements": 141,
+        "errors": 0
+      },
+      "pictures": [
+        "mauriciogc-sling-rush.webp",
+        "mauriciogc-sling-rush-play.webp"
+      ]
+    },
+    {
+      "slug": "shaikmoha-tetris-on-steroids",
+      "repo": "shaikmoha/tetris_on_steroids",
+      "playUrl": "https://tetris-on-steroids.vercel.app/",
+      "about": "Classic Tetris, weaponized. Mouse-driven neon arcade with a learning auto-spin, rarity-weighted physics power-ups, and 100% synthesized Web Audio — zero assets, zero keys.",
+      "topics": [
+        "claude-code",
+        "game",
+        "game-development",
+        "muse",
+        "spark",
+        "tetris",
+        "tetris-clone",
+        "tetris-game"
+      ],
+      "stars": 0,
+      "created": "2026-09-13",
+      "readme": "<div align=\"center\">\n\n# ▮▮ TETRIS ON STEROIDS\n\n**Classic Tetris, weaponized.** Mouse-driven neon arcade with a learning auto-spin,\nrarity-weighted physics power-ups, and 100% synthesized Web Audio — zero assets, zero keys.\n\n[![Vite](https://img.shields.io/badge/vite-%5E8-646CFF?logo=vite&logoColor=white)](https://vite.dev)\n[![Vanilla JS](https://img.shields.io/badge/vanilla-js-F7DF1E?logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)\n[![Deploys to Vercel](https://img.shields.io/badge/vercel-ready-black?logo=vercel)](https://vercel.com)\n[![CI](https://github.com/shaikmoha/tetris-on-steroids/actions/workflows/ci.yml/badge.svg)](https://github.com/shaikmoha/tetris-on-steroids/actions/workflows/ci.yml)\n[![License: MIT](https://img.shields.io/badge/license-MIT-d7ff3e)](./LICENSE)\n\n[🎮 Play live](https://tetris-on-steroids.vercel.app) · [Deploy your own](#-deploy)\n\n<!-- Screenshots: drop captures at docs/shot-gameplay.png + docs/shot-menu.png, then uncomment:\n<p>\n  <img src=\"docs/shot-gameplay.png\" width=\"420\" alt=\"Gameplay — neon well, charged piece, ghost beam\" />\n  <img src=\"docs/shot-menu.png\" width=\"420\" alt=\"Mission wizard start screen\" />\n</p>\n-->\n\n</div>\n\n---\n\n## ✨ What makes it different\n\n- **🖱️ Mouse-only controls** — glide to steer (tracked on the board box), right-click to rotate, left-click to hard-drop onto a glowing ghost beam. No keyboard. Ever.\n- **🌀 Learning auto-spin** — the assist evaluates every rotation × wall-kick at your hover column, decides once on arrival (never twitches mid-fall), and *remembers* which spins earned line clears — persisted across sessions. Your right-click always wins.\n- **⚛️ Physics power-up lab** — charged pieces (volt badge, ★ gold if rare) detonate on lock: black holes (`F=Gm₁m₂/r²`), Newton's cradle momentum, polarity magnets (`F=kq₁q₂/r²`), pendulum sine sweeps (`x=A·cos ωt`), ice-shift friction events (`μ≈0`). Weighted rarity keeps the gold drops exciting.\n- **🏆 Tetris-earned slow-mo** — Time Warp is never rolled; only a full 4-line Tetris banks 5s of slow-mo.\n- **🧱 Honest Tetris core** — 7-bag randomizer, guideline scoring (10/20/30/50), visible gravity (collapses animate), corner-perfect wall kicks, levels that always progress.\n- **🔊 100% synthesized audio** — thuds, chimes, detonations, and a generative soundtrack that quickens with level. No `.mp3`s (drop your own in `public/` — see [`AudioEngine.js`](./src/game/AudioEngine.js)).\n- **📱 Responsive by construction** — container-measured well, zero page scroll on desktop at any zoom, touch support, phone → 4K.\n- **⚡ Native-Hz engine** — fixed-step simulation + render every vsync (60/120/144/240Hz), baked glow sprites, additive particles, live FPS meter.\n\n## 🎮 Controls\n\n| Input | Action |\n|---|---|\n| Glide mouse (over the board) | Steer piece to column |\n| Right-click | Rotate 90° (overrules auto-spin) |\n| Left-click / tap | Hard drop onto the ghost |\n| `P` / `Esc` | Pause menu |\n| `M` | Mute |\n\n## ⚛️ Power codex\n\n| Power | Tier | Effect |\n|---|---|---|\n| ◧ Patch Kit | Basic · Lv 1+ | Seals 3 misdrop holes |\n| ▾ Chisel | Basic · Lv 1+ | Shaves 4 tallest peaks |\n| ⋮ Newton's Cradle | Basic · Lv 1+ | Slam shockwave shatters 3 down-column |\n| ∩ Polarity Magnet | Basic · Lv 1+ | Pulls one color together |\n| ● Color Bomb | Basic · Lv 1+ | Melts one color board-wide |\n| ↧ Jackhammer | Crazy · Lv 3+ | Digs the landing column into a well |\n| ◉ Black Hole ★ | Crazy · Lv 3+ | Devours a disc, stack rains in |\n| ∿ Pendulum ★ | Crazy · Lv 3+ | Sine-band sweep shatters the arc |\n| ═ Clean Slate ★ | Godly · Lv 5+ | Sweeps the 2 most-packed rows |\n| ◇ Cryo-Freeze ★ | Godly · Lv 5+ | Gravity off 6s — aim freely |\n| ◈ Ice Shift ★ | Godly · Lv 5+ | 20s slide event, 40% faster falls |\n| ◐ Time Warp | 🏆 Full-Tetris reward | 5s slow-mo |\n\n★ = rare drop · scoring: lines pay **10 / 20 / 30 / 50**, destroyed blocks **+5**, repairs earn bonuses.\n\n## 🚀 Quickstart\n\n```bash\nnpm install\nnpm run dev      # → http://localhost:5173/\nnpm run build    # → dist/\nnpm run preview  # serve the production build\n```\n\n## 📦 Deploy\n\nOne click (imports this repo into Vercel):\n\n[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/shaikmoha/tetris-on-steroids)\n\nOr via CLI: `npx vercel` → accept the Vite defaults → `npx vercel --prod`. No env vars needed.\n\n## 🗂️ Project structure\n\n```\n├── index.html              # HUD, panels, start wizard, pause + game-over sheets\n├── public/                 # favicon + your optional music/sfx drop-ins\n├── src/\n│   ├── main.js             # shell: overlays, wizard, HUD sync, persistence\n│   ├── style.css           # neon-noir UI system (volt-locked palette)\n│   └── game/\n│       ├── GameEngine.js   # loop, input, assist brain, rendering, FX\n│       ├── Board.js        # grid + collapse/settle + physics primitives\n│       ├── PowerUp.js      # roster, weighted rolls, trigger choreography\n│       ├── AudioEngine.js  # synthesized SFX + generative music\n│       ├── Piece.js        # tetrominoes + bounds + decision flags\n│       ├── Particle.js     # additive glow particles\n│       └── constants.js    # shapes, pools, rarity, scoring, fit math\n├── vercel.json             # static deploy config\n└── .github/workflows/ci.yml # build check on every push\n```\n\n## 🧪 Quality bar\n\nEvery mechanic ships with a headless Node suite (no browser needed): board physics,\ntrigger-every-power loop-death regression, assist legality + timing, corner reach,\nresponsive fit math across six device profiles, pause/quit behavior. Run the full\ngauntlet before pushing — `npm run build` must stay green alongside CI.\n\n## 🗺️ Roadmap\n\n- [ ] Ghost preview of power blast zones before slamming\n- [ ] Combo / back-to-back multiplier\n- [ ] Hold piece (middle-click)\n- [ ] Run-stats breakdown + daily seed challenge\n\nIdeas and bug reports welcome in [Issues](https://github.com/shaikmoha/tetris-on-steroids/issues).\n\n## 📄 License\n\n[MIT](./L",
+      "files": [
+        ".agents",
+        ".claude",
+        ".github",
+        ".gitignore",
+        "LICENSE",
+        "README.md",
+        "index.html",
+        "package-lock.json",
+        "package.json",
+        "public",
+        "skills-lock.json",
+        "src",
+        "vercel.json",
+        "vite.config.js"
+      ],
+      "aiFiles": [
+        ".claude"
+      ],
+      "aiCommitAuthors": [],
+      "check": "pass",
+      "license": "MIT",
+      "embed": true,
+      "page": {
+        "slug": "shaikmoha-tetris-on-steroids",
+        "drew": true,
+        "bytes": 24220,
+        "canvases": 2,
+        "text": 1576,
+        "elements": 250,
+        "errors": 0
+      },
+      "pictures": [
+        "shaikmoha-tetris-on-steroids.webp",
+        "shaikmoha-tetris-on-steroids-play.webp"
+      ]
+    },
+    {
+      "slug": "earthen-r4x-neon-extraction",
+      "repo": "earthen-r4x/neon-extraction",
+      "playUrl": "https://earthen-r4x.github.io/neon-extraction/",
+      "about": "A vibe-coded extraction game",
+      "topics": [],
+      "stars": 0,
+      "created": "2026-12-31",
+      "readme": "# Click the link below to play\n\n[Click here](https://earthen-r4x.github.io/neon-extraction/)",
+      "files": [
+        ".agents",
+        ".cursor",
+        ".github",
+        ".gitignore",
+        ".mcp.json",
+        "AGENTS.md",
+        "CLAUDE.md",
+        "LICENSE",
+        "README.md",
+        "credits.txt",
+        "dist",
+        "docs",
+        "index.html",
+        "package-lock.json",
+        "package.json",
+        "playwright.config.ts",
+        "progress.md",
+        "public",
+        "scripts",
+        "src",
+        "templates",
+        "tests",
+        "tsconfig.json",
+        "vite.config.ts",
+        "vitest.config.ts"
+      ],
+      "aiFiles": [
+        ".cursor",
+        "AGENTS.md",
+        "CLAUDE.md"
+      ],
+      "aiCommitAuthors": [],
+      "check": "pass",
+      "license": "MIT",
+      "embed": true,
+      "page": {
+        "slug": "earthen-r4x-neon-extraction",
+        "drew": true,
+        "bytes": 59324,
+        "canvases": 4,
+        "text": 490,
+        "elements": 447,
+        "errors": 0
+      },
+      "pictures": [
+        "earthen-r4x-neon-extraction.webp",
+        "earthen-r4x-neon-extraction-play.webp"
+      ]
+    },
+    {
+      "slug": "nadie12-claude-surf",
+      "repo": "nadie12/claude-surf",
+      "playUrl": "https://surfd.net/",
+      "about": "🏄 Play surfd.net while Claude Code is thinking — get pinged when it's done.",
+      "topics": [
+        "claude-code",
+        "claude-code-plugin",
+        "game",
+        "hooks",
+        "surf"
+      ],
+      "stars": 0,
+      "created": "2026-10-04",
+      "readme": "# 🏄 claude-surf\n\n**Surf while Claude thinks.** A [Claude Code](https://claude.com/claude-code) plugin that opens [surfd.net](https://surfd.net/) (classic CS-style surf in your browser) whenever Claude is working on a prompt, and pings you the second it's done.\n\n```\nyou: \"refactor the auth module\"\nclaude: *thinking*            → browser tab opens, you hit surf_boreas\nclaude: *still thinking*      → status bar: \"Claude is working — keep surfing · 2:14 · my-app\"\nclaude: done                  → 🔔 ding + green banner \"Claude is done — go check it\"\n```\n\n## Install\n\nIn Claude Code:\n\n```\n/plugin marketplace add nadie12/claude-surf\n/plugin install claude-surf@claude-surf\n```\n\nRestart Claude Code (or run `/hooks` to reload), then send any prompt. Requires Node.js 18+ on your `PATH` (you already have it if you installed Claude Code with npm).\n\n### In the Claude desktop app\n\nIn the desktop app's Code tab, the game opens **inside Claude**, in its built-in browser pane, instead of in your external browser. Claude's status line shows \"🏄 Claude is working, go surf\", and you get a toast when the turn finishes.\n\n## What it does\n\n| Claude Code event | What happens |\n| --- | --- |\n| You submit a prompt | Local server starts (if needed). If Claude is still busy after 3s and no surf tab is open, one opens (in the desktop app: Claude's browser pane, after 2.5s). |\n| Claude uses tools | Heartbeat keeps the \"working\" timer alive. |\n| Claude needs permission | Banner turns amber: **Claude needs you**, with a chime and desktop notification. |\n| Claude finishes | Banner turns green: **Claude is done**, chime, flashing tab title, desktop notification. |\n\nThe page is just surfd.net in a full-screen iframe with a small status pill on top. Click the pill to dismiss the banner, or ⚙ for settings:\n\n- **Sound** on/off\n- **Open this tab automatically** on/off (saved to `~/.claude-surf.json`)\n- **Desktop notifications** (click once to grant permission; recommended, since you'll be in pointer-lock)\n- List of active Claude sessions (works across multiple terminals at once)\n\nQuick prompts that finish within 3 seconds never open the tab.\n\n## Commands\n\n- `/claude-surf:surf` opens the surf tab right now.\n\n## Config (environment variables)\n\n| Variable | Default | |\n| --- | --- | --- |\n| `CLAUDE_SURF_PORT` | `7357` | Local port for the status server |\n| `CLAUDE_SURF_DELAY_MS` | `3000` | How long Claude must be busy before the tab opens |\n| `CLAUDE_SURF_DISABLE` | unset | Set to `1` to turn everything off |\n\n## How it works\n\n```\nClaude Code hooks ──► scripts/hook.js ──HTTP──► scripts/server.js (127.0.0.1:7357)\n                                                      │  Server-Sent Events\n                                                      ▼\n                                          public/index.html  (surfd.net iframe + status pill)\n```\n\n- `hooks/pane.ts` is a Claude Code hooks module. In the desktop app it opens the page in Claude's browser pane (through the `Claude_Browser` MCP server) and reuses the tab if it's already there.\n- `hook.js` runs on `UserPromptSubmit`, `PostToolUse`, `Stop`, `Notification` and `SessionEnd`. It starts the server if it isn't running, posts the session state, prints nothing, and always exits 0, so it can never block or change what Claude does.\n- `server.js` has no dependencies. It listens on localhost only, tracks each session's state, opens your default browser when needed, and shuts itself down after an hour of inactivity.\n- If you interrupt Claude with Esc (which fires no `Stop` hook), the session reads as idle on your next prompt, or after 30 minutes.\n\n## Uninstall\n\n```\n/plugin uninstall claude-surf@claude-surf\n```\n\n## Credits\n\nAll the surfing is [surfd.net](https://surfd.net/). This plugin only embeds it and isn't affiliated with it. Go set a PB.\n\nMIT licensed.\n",
+      "files": [
+        ".claude-plugin",
+        ".gitattributes",
+        ".gitignore",
+        "LICENSE",
+        "README.md",
+        "commands",
+        "hooks",
+        "public",
+        "scripts"
+      ],
+      "aiFiles": [],
+      "aiCommitAuthors": [
+        "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
+      ],
+      "check": "pass",
+      "license": "MIT",
+      "embed": true,
+      "page": {
+        "slug": "nadie12-claude-surf",
+        "drew": true,
+        "bytes": 95252,
+        "canvases": 15,
+        "text": 451,
+        "elements": 1632,
+        "errors": 0
+      },
+      "pictures": [
+        "nadie12-claude-surf.webp",
+        "nadie12-claude-surf-play.webp"
+      ]
+    },
+    {
+      "slug": "iulaijedi-vibe-arcade",
+      "repo": "IulaiJedi/vibe-arcade",
+      "playUrl": "https://jedicoder.store",
+      "about": "Три игры в панели Claude Code, пока Claude работает: Блоки, Tokensurfers и Змейка",
+      "topics": [
+        "claude-code",
+        "claude-code-plugin",
+        "game",
+        "terminal"
+      ],
+      "stars": 0,
+      "created": "2026-10-05",
+      "readme": "# vibe-arcade\n\nEnglish · [Русский](README.ru.md)\n\nA Claude Code plugin that opens a game beside the transcript while Claude\nworks, and closes it by itself when Claude is done or needs your answer.\n\n![Blocks in a Claude Code pane](docs/blocks.png)\n\nThree games:\n\n- **Blocks** — falling pieces, clear the rows. The game pauses while the pane\n  is closed and carries on from where you left it.\n- **Tokensurfers** — a run down three tracks after tokens: jump the crate,\n  slide under the beam, go around the wall. Tokens add up in a wallet.\n- **Snake** — a walled field, apples, and a snake that speeds up as it grows.\n\nThe games are drawn with colored characters, so they run in any terminal on\nany system: nothing is downloaded, there is no server, and nothing is sent\nanywhere.\n\nThe text inside the games is in Russian; the keys are the same on any layout.\n\n## Install\n\nIn Claude Code:\n\n```\n/plugin marketplace add IulaiJedi/vibe-arcade\n/plugin install vibe-arcade@vibe-arcade\n```\n\nRequires Claude Code 2.1.287 or later.\n\n## Usage\n\n| Command | What it does |\n| :- | :- |\n| `/blocks` | turns the plugin on and opens Blocks |\n| `/tokensurfers` | turns the plugin on and opens Tokensurfers |\n| `/snake` | turns the plugin on and opens Snake |\n| any of them with `off` | turns the plugin off |\n\nOnce on, it opens the pane by itself when Claude has been working for more\nthan 10 seconds, with the game you asked for last. When Claude finishes there\nis a 3-2-1 countdown and the pane closes. If Claude needs you, say for a\npermission prompt or a question, the pane closes at once and comes back after\nyou answer.\n\nIn a narrow terminal the pane does not open by itself: a line above the prompt\noffers it instead — press `1`.\n\n## Controls\n\nLetters work as soon as the pane opens, on a Latin or a Russian layout.\n\n| | Blocks | Tokensurfers | Snake |\n| :- | :- | :- | :- |\n| `a`, `d` | left, right | change track | left, right |\n| `w` | rotate | jump | up |\n| `s` | down | slide | down |\n| space, Enter | drop | jump | new game |\n| `r` | new game | — | new game |\n\nArrow keys work after you click the picture itself. A click anywhere else in\nthe pane gives the keys back to the letters. `Esc` returns to the prompt.\n\n## Author\n\n[jedicoder.store](https://jedicoder.store) ·\n[Telegram](https://t.me/vibecodejedi) ·\n[GitHub](https://github.com/IulaiJedi) ·\n[Instagram](https://www.instagram.com/iulaijedi/)\n\n## License\n\nMIT. The open, count down and hand back flow is adapted from\n[intermission](https://github.com/jarrodwatts/intermission) (MIT, Jarrod Watts).\n",
+      "files": [
+        ".claude-plugin",
+        ".gitignore",
+        "CLAUDE.md",
+        "LICENSE",
+        "README.md",
+        "README.ru.md",
+        "docs",
+        "hooks",
+        "tests",
+        "tsconfig.json"
+      ],
+      "aiFiles": [
+        "CLAUDE.md"
+      ],
+      "aiCommitAuthors": [
+        "Co-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>"
+      ],
+      "check": "pass",
+      "license": "MIT",
+      "embed": true,
+      "page": {
+        "slug": "iulaijedi-vibe-arcade",
+        "drew": true,
+        "bytes": 32192,
+        "canvases": 0,
+        "text": 1034,
+        "elements": 362,
+        "errors": 0
+      },
+      "pictures": [
+        "iulaijedi-vibe-arcade.webp",
+        "iulaijedi-vibe-arcade-play.webp"
+      ]
+    },
+    {
+      "slug": "tanuu5-tanuki-rush",
+      "repo": "tanuu5/tanuki-rush",
+      "playUrl": "https://tanuu5.github.io/tanuki-rush/",
+      "about": "坂の街を駆け下りる、ブラウザで遊べる3Dハイスピードアクション（Three.js / すべてコード生成）",
+      "topics": [
+        "action-game",
+        "browser-game",
+        "claude-code",
+        "game",
+        "procedural-generation",
+        "threejs",
+        "vite",
+        "web-audio",
+        "webgl"
+      ],
+      "stars": 0,
+      "created": "2026-09-27",
+      "readme": "# TANUKI RUSH 🍃\n\n坂の街を駆け下りる、ブラウザで遊べる 3D ハイスピードアクション。\n\n[![PLAY](https://img.shields.io/badge/%E2%96%B6%20PLAY-tanuu5.github.io%2Ftanuki--rush-ff8a1f?style=for-the-badge)](https://tanuu5.github.io/tanuki-rush/)\n[![Made with Claude Opus 5.5 (MAX)](https://img.shields.io/badge/Made%20with-Claude%20Opus%205.5%20%28MAX%29-D97757?style=for-the-badge)](https://www.anthropic.com/claude)\n[![License: MIT](https://img.shields.io/badge/License-MIT-1f6fff?style=for-the-badge)](./LICENSE)\n\n<p align=\"center\">\n  <img src=\"docs/images/gameplay.webp\" width=\"800\" alt=\"プレイ映像：ビルの壁面を時速230kmで駆け下り、通りに出たところで暴走トラックが現れる\">\n</p>\n\n<p align=\"center\"><b><a href=\"https://tanuu5.github.io/tanuki-rush/\">▶ ブラウザで今すぐ遊ぶ</a></b>（PC・スマホ対応、インストール不要）</p>\n\n2000 年代初頭の 3D ハイスピードアクションへのオマージュとして作った、完全オリジナルの小さなゲームです。\n\n主人公は、魔法の葉っぱをボードにして坂道を滑り降り、ハチマキをなびかせて街を走り抜けるタヌキ。\nループ、ビル壁面の駆け上がり・駆け下り、電線グラインド、ホーミングアタックの連鎖、そして背後から迫る暴走トラック――\n丘の上から湾岸のゴールまで、約 5.7 km・2 分弱のコースを一気に駆け抜けます。\n\n## スクリーンショット\n\n<table>\n  <tr>\n    <td width=\"50%\"><img src=\"docs/images/hero.jpg\" alt=\"主人公のタヌキ\"><br><sub>主人公は、赤いハチマキに頭の葉っぱがトレードマークのタヌキ。</sub></td>\n    <td width=\"50%\"><img src=\"docs/images/board.jpg\" alt=\"葉っぱボードでジャンプ台からトリック\"><br><sub>序盤は葉っぱボードで急坂を滑降。ジャンプ台ではトリック！</sub></td>\n  </tr>\n  <tr>\n    <td><img src=\"docs/images/boost.jpg\" alt=\"ブーストで街を駆け抜ける\"><br><sub>ブーストで時速 260 km 超え。集中線と放射ブラーで一気に加速。</sub></td>\n    <td><img src=\"docs/images/loop.jpg\" alt=\"ループを駆け上がる\"><br><sub>ダッシュパネルで勢いをつけて、ループを駆け抜ける。</sub></td>\n  </tr>\n  <tr>\n    <td><img src=\"docs/images/homing.jpg\" alt=\"ホーミングアタックの連鎖\"><br><sub>空中で敵をロックオン。ホーミングの連鎖で谷を越える。</sub></td>\n    <td><img src=\"docs/images/wallrun.jpg\" alt=\"ビルの壁面を駆け下りる\"><br><sub>屋上を跳び移ったら、ビルの壁面を垂直に駆け下りる。</sub></td>\n  </tr>\n  <tr>\n    <td><img src=\"docs/images/truck.jpg\" alt=\"暴走トラックの登場\"><br><sub>背後から暴走トラック！　登場の瞬間はスローモーションで振り返る。</sub></td>\n    <td><img src=\"docs/images/bay.jpg\" alt=\"運河を飛び越えて湾岸へ\"><br><sub>運河を飛び越えて、つり橋の見える湾岸ハイウェイへ。</sub></td>\n  </tr>\n</table>\n\n画像と動画は、すべて実際のゲーム画面です。\n\n## 遊び方\n\n走りは自動です。左右の移動・ジャンプ・ブーストで、リーフを集めながらゴールを目指します。\n\n| 操作 | キーボード | ゲームパッド | タッチ |\n| --- | --- | --- | --- |\n| 左右に移動 | ← → / A D | 左スティック / 十字キー | 画面左側をドラッグ |\n| ジャンプ | Space / J / Z | A | JUMP |\n| ホーミングアタック | 空中でもう一度ジャンプ | 空中で A | 空中で JUMP |\n| ブースト | Shift / K / X | X / B / RT | BOOST |\n| ブレーキ | ↓ / S | LT | BRAKE |\n| トリック | ジャンプ台で飛んだ後に ↑↓←→ | 十字キー | — |\n| ポーズ | Esc / P | Start | II |\n\n- **リーフ**：集めるとブーストゲージが溜まります。ダメージを受けると散らばり、0 枚で当たるとミス。\n- **ブースト**：ゲージを使って一気に加速。ブースト中は敵や駐車中の車を吹き飛ばせます。\n- **ホーミングアタック**：空中で敵をロックオン（赤いマーク）したらもう一度ジャンプ。連続で決めると CHAIN ボーナス。\n- ゴールでタイム・スコアから S〜D のランクが付きます（ベスト記録はブラウザに保存）。\n- タイトル画面で画質（低／中／高）、音の ON/OFF、「演出ひかえめ」（ブラー・集中線・画面揺れを弱める）を切り替えられます。\n\n## 制作について\n\nこのゲームは、Anthropic の **Claude Opus 5.5**（推論エフォート：**MAX**）で作りました。\n\nClaude Code 上で、プログラムはもちろん、コースのレイアウト、3D モデル（タヌキ・街並み・トラック）、テクスチャ、BGM・効果音まで、すべて Claude がコードとして生成しています。画像や音声の素材ファイルは一切使っていません。\n\n- 企画・テストプレイ：たぬ\n- 制作：Claude Opus 5.5（MAX）\n\n## 開発\n\n```bash\nnpm install\nnpm run dev      # http://127.0.0.1:5173\nnpm run build    # dist/ に出力\nnpm run preview  # ビルド結果の確認\n```\n\nスマホで試すときは `npm run dev -- --host 0.0.0.0` で同じ LAN から開けます（横向きがおすすめ）。\n\nデバッグ用の URL パラメータ：\n\n| パラメータ | 内容 |\n| --- | --- |\n| `?q=low` / `mid` / `high` | 画質（タイトル画面でも変更可） |\n| `?s=2300` | コース上の距離 2300 m から開始 |\n| `?bot` | 自動操縦でプレイ（動作確認用） |\n\n## GitHub Pages で公開する\n\n1. このフォルダを GitHub リポジトリとして push します（ブランチ `main`）。\n2. リポジトリの **Settings → Pages → Build and deployment → Source** を **GitHub Actions** にします。\n3. `main` に push するたびに `.github/workflows/deploy.yml` がビルドして公開します。\n\n`vite.config.js` の `base: './'` により、`https://<ユーザー名>.github.io/<リポジトリ名>/` のようなサブパスでもそのまま動きます。\n\n## 構成\n\n```\nsrc/\n  Game.js            ゲーム全体（状態遷移・イベント・演出）\n  track/             コースのスプライン生成（タートル方式）とメッシュ化\n  level/             コース定義・地形・街並み・空・海・遠景\n  player/            タヌキの物理挙動とモデル\n  camera/            コースに沿って走るチェイスカメラ\n  objects/           リーフ・敵・ジャンプ台・車・トラックなど\n  fx/                パーティクル、ポストエフェクト（放射ブラー・集中線・色収差）\n  audio/             Web Audio による BGM・効果音の生成\n  ui/                HUD・タイトル・リザルト・タッチ操作\ndocs/images/         README 用のスクリーンショットとプレイ映像\n```\n\n## ライセンス\n\n[MIT License](./LICENSE) © 2026 たぬ\n\n- [three.js](https://threejs.org/)（MIT License）を使用しています。\n- UI フォント（Exo 2 / M PLUS Rounded 1c）は Google Fonts から読み込んでいます（SIL Open Font License）。\n",
+      "files": [
+        ".github",
+        ".gitignore",
+        "LICENSE",
+        "README.md",
+        "dev",
+        "docs",
+        "index.html",
+        "package-lock.json",
+        "package.json",
+        "public",
+        "src",
+        "vite.config.js"
+      ],
+      "aiFiles": [],
+      "aiCommitAuthors": [
+        "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
+      ],
+      "check": "pass",
+      "license": "MIT",
+      "embed": true,
+      "page": {
+        "slug": "tanuu5-tanuki-rush",
+        "drew": true,
+        "bytes": 67182,
+        "canvases": 1,
+        "text": 298,
+        "elements": 72,
+        "errors": 0
+      },
+      "pictures": [
+        "tanuu5-tanuki-rush.webp",
+        "tanuu5-tanuki-rush-play.webp"
+      ]
+    },
+    {
+      "slug": "mauriciogc-si-cabe",
+      "repo": "mauriciogc/si-cabe",
+      "playUrl": "https://mauriciogc.github.io/si-cabe/",
+      "about": "Arcade deliveries in a little red pickup: giant bears, pianos and wedding cakes wobble in the back while the customer won't stop talking. Built with Three.js and Rapier.",
+      "topics": [
+        "3d-game",
+        "arcade-game",
+        "browser-game",
+        "cel-shading",
+        "claude",
+        "claude-code",
+        "delivery-game",
+        "driving-game",
+        "game",
+        "gamedev",
+        "low-poly",
+        "open-world",
+        "physics",
+        "pwa",
+        "rapier",
+        "threejs",
+        "typescript",
+        "vite",
+        "web-audio",
+        "webgl"
+      ],
+      "stars": 0,
+      "created": "2026-12-24",
+      "readme": "<p align=\"center\"><img src=\"docs/img/logo.svg\" alt=\"\" width=\"460\"></p>\n\n<h1 align=\"center\">¡Sí Cabe!</h1>\n\n<p align=\"center\">Español · <a href=\"docs/en/README.md\">English</a></p>\n\n<p align=\"center\"><b>Fletes, mudanzas y jalones.</b></p>\n\n<p align=\"center\">Manejas La Chiquita, una camionetita roja de fletes, por San Apretón, un pueblo de la costa.<br>\nRecoges al cliente con su cosa: un oso gigante, un piano, un pastel de bodas. ¿Sí cabe? Sí cabe.<br>\nLa carga se bambolea en cada curva y nunca se cae, y el cliente no deja de platicar.<br>\nLlega antes, derrapa y vuela en las lomas para ganar más.</p>\n\n<p align=\"center\">\n  <img src=\"https://cdn.jsdelivr.net/gh/mauriciogc/made-with-claude@main/img/compu.svg\" alt=\"Compu\" height=\"28\">\n  <img src=\"https://cdn.jsdelivr.net/gh/mauriciogc/made-with-claude@main/img/control.svg\" alt=\"Control\" height=\"28\">\n  <img src=\"https://cdn.jsdelivr.net/gh/mauriciogc/made-with-claude@main/img/app.svg\" alt=\"Se instala\" height=\"28\">\n  <img src=\"https://cdn.jsdelivr.net/gh/mauriciogc/made-with-claude@main/img/offline.svg\" alt=\"Sin internet\" height=\"28\">\n</p>\n\n<p align=\"center\"><a href=\"https://mauriciogc.github.io/si-cabe/\"><img src=\"https://cdn.jsdelivr.net/gh/mauriciogc/made-with-claude@main/juegos/si-cabe/animacion.webp\" alt=\"Una entrega en ¡Sí Cabe!\" width=\"760\"></a></p>\n\n<p align=\"center\">\n  <a href=\"https://mauriciogc.github.io/si-cabe/\"><img src=\"https://cdn.jsdelivr.net/gh/mauriciogc/made-with-claude@main/img/jugar.svg\" alt=\"Jugar\" height=\"46\"></a>\n  <a href=\"https://cdn.jsdelivr.net/gh/mauriciogc/made-with-claude@main/juegos/si-cabe/partida.mp4\"><img src=\"https://cdn.jsdelivr.net/gh/mauriciogc/made-with-claude@main/img/ver-video.svg\" alt=\"Ver video\" height=\"46\"></a>\n</p>\n\n## Cómo se juega\n\nTe llega un jalón: una tarjeta con el destino. Si lo tomas, ve por el cliente y frena dentro del aro; luego llévalo y frena dentro de la zona. Si llegas antes paga más, si llegas tarde paga la mitad, y si tardas demasiado se baja sin pagar. Los saltos, los derrapes y pasar rozando dan propina.\n\n| | Teclado | Control |\n|---|---|---|\n| Manejar | W A S D | Palanca, RT y LT |\n| Freno de mano | Espacio | A o RB |\n| Tomar el jalón | E o Enter | Y |\n| Pedir otro | Q | B |\n| Volver al camino | T | View |\n| Reiniciar | R | View, mantenido |\n| Cambiar la radio | N | Cruceta, izquierda o derecha |\n| Callar la música | M | – |\n| Pausa | Esc | Menu |\n\n## Tecnologías\n\n| | Para qué |\n|---|---|\n| [TypeScript](https://www.typescriptlang.org) | Todo el código |\n| [Three.js](https://threejs.org) | El dibujo en 3D, con sombreado de caricatura propio |\n| [Rapier](https://rapier.rs) | La física |\n| [Vite](https://vite.dev) | Armar y probar el juego |\n| [Web Audio](https://developer.mozilla.org/es/docs/Web/API/Web_Audio_API) | Todos los sonidos y la música, hechos al momento |\n| [Sound Machine](https://neobenjax.github.io/sound-machine-generator/) de [neobenjax](https://github.com/neobenjax) | Los efectos de sonido: choques, monedas, voces y los de cada objeto |\n| [GitHub Pages](https://pages.github.com) | Publicarlo |\n\n## Quiénes lo hicimos\n\n<table align=\"center\">\n  <tr>\n    <td align=\"center\" valign=\"bottom\" width=\"340\"><img src=\"docs/img/mau.webp\" alt=\"Mauricio con La Chiquita\" width=\"300\"><br><b><a href=\"https://github.com/mauriciogc\">Mauricio García</a></b><br>La idea, el mapa dibujado a mano, las decisiones y todas las vueltas de prueba</td>\n    <td align=\"center\" valign=\"bottom\" width=\"340\"><img src=\"docs/img/claude.webp\" alt=\"Claude hecho camioneta\" width=\"260\"><br><b><a href=\"https://claude.com/claude-code\">Claude</a></b><br>El código, los modelos, los sonidos y las pruebas</td>\n  </tr>\n</table>\n\n<p align=\"center\"><b>Gracias a <a href=\"https://github.com/neobenjax\">neobenjax</a></b>: los efectos de sonido del juego están hechos con su <a href=\"https://neobenjax.github.io/sound-machine-generator/\">Sound Machine</a>.</p>\n\n## Índice\n\n| | |\n|---|---|\n| [**Mecánicas**](docs/es/MECANICAS.md) | Los modos, las propinas, las camionetas, los objetos, los clientes y el pueblo, con foto y el porqué de cada cosa |\n| [**Desarrollo**](docs/es/DESARROLLO.md) | Cómo correrlo y publicarlo, cómo está hecho y qué hace cada archivo |\n\n## Licencia\n\n[MIT](LICENSE): úsalo, cámbialo y compártelo, dando crédito. Las letras [Shrikhand](https://fonts.google.com/specimen/Shrikhand) y [Barlow Condensed](https://fonts.google.com/specimen/Barlow+Condensed) tienen la suya, la SIL Open Font License.\n\n---\n\n<p align=\"center\">¡Sí Cabe! es parte de <a href=\"https://github.com/mauriciogc/made-with-claude\"><b>Made with Claude</b></a>, donde están todos los juegos y herramientas que hemos hecho juntos.</p>\n",
+      "files": [
+        ".github",
+        ".gitignore",
+        "LICENSE",
+        "README.md",
+        "dev.html",
+        "docs",
+        "index.html",
+        "lab.html",
+        "looks.html",
+        "models.html",
+        "music.html",
+        "package-lock.json",
+        "package.json",
+        "public",
+        "scripts",
+        "src",
+        "tsconfig.json",
+        "vite.config.ts"
+      ],
+      "aiFiles": [],
+      "aiCommitAuthors": [],
+      "check": "pass",
+      "license": "MIT",
+      "embed": true,
+      "page": {
+        "slug": "mauriciogc-si-cabe",
+        "drew": true,
+        "bytes": 39326,
+        "canvases": 2,
+        "text": 569,
+        "elements": 332,
+        "errors": 0
+      },
+      "pictures": [
+        "mauriciogc-si-cabe.webp",
+        "mauriciogc-si-cabe-play.webp"
+      ]
+    },
+    {
+      "slug": "jggomez-gta-cali-learn-claude",
+      "repo": "jggomez/gta-cali-learn-claude",
+      "playUrl": "https://devhack.co",
+      "about": "🌴 Open-world 3D browser game set in Cali, Colombia where every power is a real Claude Code command. Learn Claude while you play — by DevHack (devhack.co)",
+      "topics": [
+        "ai",
+        "anthropic",
+        "browser-game",
+        "cali",
+        "claude",
+        "claude-code",
+        "colombia",
+        "education",
+        "game",
+        "learn-ai",
+        "open-world",
+        "spanish",
+        "threejs",
+        "typescript",
+        "vite",
+        "webgl"
+      ],
+      "stars": 0,
+      "created": "2026-11-23",
+      "readme": "<div align=\"center\">\n\n<img src=\"docs/readme/demo.gif\" alt=\"GTA I - Cali - Colombia gameplay: night run, police hack terminal and turbo rings\" width=\"720\" />\n\n# 🌴 GTA I - Cali - Colombia\n\n### Learn Claude while you play\n\n**An open-world 3D browser game set in Cali, Colombia, where every power is a real Claude Code command.**<br/>\nOutrun the cops, hack your way out of a pursuit and pull off *The Prompt Heist*. By the time you finish, you already know how to work with AI.\n\n[![License: MIT](https://img.shields.io/badge/License-MIT-ff2e93.svg)](LICENSE)\n[![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6?logo=typescript&logoColor=white)](tsconfig.json)\n[![Three.js](https://img.shields.io/badge/Three.js-WebGL-000000?logo=threedotjs&logoColor=white)](https://threejs.org)\n[![Vite](https://img.shields.io/badge/Vite-6-646cff?logo=vite&logoColor=white)](https://vite.dev)\n[![Tests](https://img.shields.io/badge/tests-442%20passing-00e699)](#-quality)\n[![Offline](https://img.shields.io/badge/runs-100%25%20offline-00f0ff)](#-quick-start)\n[![PRs welcome](https://img.shields.io/badge/PRs-welcome-ffb800.svg)](CONTRIBUTING.md)\n[![GitHub stars](https://img.shields.io/github/stars/jggomez/gta-cali-learn-claude?style=social)](https://github.com/jggomez/gta-cali-learn-claude/stargazers)\n\n[**▶ Play now**](https://devhack.co/gta-cali-claude?utm_source=github&utm_medium=readme) · [**Quick start**](#-quick-start) · [**What you learn**](#-learn-claude-while-you-play) · [**Missions**](#-missions) · [**Architecture**](#-architecture) · [**Free courses**](https://devhack.co/academy-ai/claude-code-desde-cero/) · [**Español**](README.es.md)\n\nMade in Cali 🇨🇴 by **[DevHack](https://devhack.co)**, the applied-AI school behind **AcaDevHack**.\n\n</div>\n\n---\n\n## Table of contents\n\n- [Why this game?](#-why-this-game)\n- [Learn Claude while you play](#-learn-claude-while-you-play)\n- [Features](#-features)\n- [Missions](#-missions)\n- [Reto AcaDevHack (challenge + leaderboard)](#-reto-acadevhack)\n- [Quick start](#-quick-start)\n- [Controls](#%EF%B8%8F-controls)\n- [Architecture](#-architecture)\n- [Quality](#-quality)\n- [Contributing](#-contributing)\n- [Credits & license](#-credits--license)\n\n## 💡 Why this game?\n\nMost people leave an AI course in the first lesson because it *feels like a class*. This game flips that around: every mechanic **is** a Claude Code concept with its real name.\n- `/rewind` really rewinds time.\n- Plan Mode really asks you to approve a plan before the mission starts.\n- To hack the police you answer questions taken from real course exams.\n\nYou play first and understand afterwards. Each tip links to a **free lesson** at [AcaDevHack](https://devhack.co) (in Spanish).\n\n## 🧠 Learn Claude while you play\n\n![Learn Claude while you play](docs/readme/02-aprende-claude.png)\n\n| In the game | What it does | What you actually learn |\n|---|---|---|\n| **Plan Mode** | Before a mission you review the plan and pick **Turbo** (full nitro) or **Stealth** (one less star) | Claude Code's **Plan mode**: propose before touching code |\n| **`/rewind` [Z]** | Crashed? Go back 5 seconds, once per mission | **`/rewind`** undoes Claude's edits |\n| **Hack the cops** | Cornered? Answer in 8 s with [1] [2] [3] and lose a wanted star | 24 questions adapted from the course exams |\n| **Claude Cards ✦** | 10 cards hidden around Cali unlock the **Claude Orange** paint | Agentic loop, CLAUDE.md, hooks, MCP, subagents, skills, artifacts… |\n| **Mission 5 · The Prompt Heist** | Steal **Role, Context, Task and Format** and fool a bank's AI | The 4-part prompt (*Claude for everyone*) |\n| **Radio IA 99.1** + phone | Spanish radio ads and tips from *Profe JG* after each mission | Everyday Claude tricks |\n\nNone of this can be used to cheat the leaderboard: the mission clock keeps running through rewinds and hacks.\n\n<table>\n  <tr>\n    <td width=\"50%\"><img src=\"docs/readme/03-modo-plan.png\" alt=\"Plan Mode before a mission\"/><br/><sub><b>Plan Mode</b>: approve the route before you start</sub></td>\n    <td width=\"50%\"><img src=\"docs/readme/05-hackeo.png\" alt=\"Police hack terminal\"/><br/><sub><b>Hack the cops</b>: answer right and lose a star</sub></td>\n  </tr>\n  <tr>\n    <td><img src=\"docs/readme/04-rewind.png\" alt=\"/rewind toast\"/><br/><sub><b>/rewind [Z]</b>: and a tip about the real command</sub></td>\n    <td><img src=\"docs/readme/06-mision-5-golpe-del-prompt.png\" alt=\"Mission 5 The Prompt Heist\"/><br/><sub><b>Mission 5</b>: Role, Context, Task, Format</sub></td>\n  </tr>\n  <tr>\n    <td><img src=\"docs/readme/07-album-claude.png\" alt=\"Claude Album\"/><br/><sub><b>Claude Album</b>: one card per lesson</sub></td>\n    <td><img src=\"docs/readme/08-garaje-claude-naranja.png\" alt=\"Garage with Claude Orange paint\"/><br/><sub><b>Garage</b>: unlock Claude Orange with the full album</sub></td>\n  </tr>\n</table>\n\n## ✨ Features\n\n- **Open-world Cali in 3D**: Torre de Cali, Bulevar del Río, La Ermita, Estadio Pascual Guerrero, Cristo Rey and San Antonio. Sunset and night skies, bloom and cinematic grading.\n- **GTA-style gameplay**:\n  - wanted stars, police pursuits, roadblocks and Busted screens;\n  - carjacking, a Pay 'n' Spray, drifting, nitro and stunt jumps;\n  - a GPS minimap.\n- **Colombian fleet**: Renault 4, Mazda 323, Chevrolet Sprint, Yamaha RX 115, the *chiva* party bus, MIO buses and more, all with authentic license plates.\n- **Sound of Cali**:\n  - procedural Salsa Brava and Synthwave radio;\n  - V8 and turbo sounds, sirens;\n  - characters speaking with Caleño voices (Web Speech `es-CO`).\n- **🇺🇸 English or 🇨🇴 Spanish UI**: the `ES | EN` toggle is auto-detected. The city keeps its soul: billboards, news, radio and street shouts stay in Caleño Spanish, and characters speak Spanish with English subtitles.\n- **Runs 100% offline**: models, textures, audio and voices are all local. The only network feature is the optional leaderboard.\n- **Desktop and mobile**: responsive HUD with 44 px touch targets.\n\n![English title screen](docs/idiomas-voces/eviden",
+      "files": [
+        ".firebaserc",
+        ".gitignore",
+        "AGENTS.md",
+        "CONTRIBUTING.md",
+        "DESIGN.md",
+        "LICENSE",
+        "README.es.md",
+        "README.md",
+        "context",
+        "docs",
+        "eslint.config.js",
+        "firebase.json",
+        "firestore.rules",
+        "index.html",
+        "package-lock.json",
+        "package.json",
+        "public",
+        "scripts",
+        "src",
+        "tests",
+        "tsconfig.json",
+        "vite.config.ts",
+        "vitest.config.ts",
+        "vitest.rules.config.ts"
+      ],
+      "aiFiles": [
+        "AGENTS.md"
+      ],
+      "aiCommitAuthors": [
+        "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
+      ],
+      "check": "pass",
+      "license": "MIT",
+      "embed": false,
+      "page": {
+        "slug": "jggomez-gta-cali-learn-claude",
+        "drew": true,
+        "bytes": 45108,
+        "canvases": 1,
+        "text": 9205,
+        "elements": 843,
+        "errors": 0
+      },
+      "pictures": [
+        "jggomez-gta-cali-learn-claude.webp",
+        "jggomez-gta-cali-learn-claude-play.webp"
+      ]
+    },
+    {
+      "slug": "playablestories-quantum-crew",
+      "repo": "PlayableStories/quantum-crew",
+      "playUrl": "https://quantum-crew-iota.vercel.app",
+      "about": "Co-op quantum party game (CHSH) — an example game built with an AI coding agent",
+      "topics": [
+        "ai-agent",
+        "claude-code",
+        "game",
+        "quantum",
+        "react",
+        "vite"
+      ],
+      "stars": 0,
+      "created": "2026-10-16",
+      "readme": "# Quantum Crew\n\n> A co-op party game where two tables of crew keep a space station alive, hit a wall no plan can beat, and then\n> break through it with entanglement.\n\nAn example game from [Playable Stories](https://github.com/PlayableStories), built with an AI coding agent\n(Claude Code). Originally made for Moth Hack 2026 (11 FQxI Challenge).\n\n![Quantum Crew poster](showcase/poster.png)\n\n**Play the solo demo (the hackathon build, older than this README):** https://quantum-crew-iota.vercel.app/solo\n\nQuantum Crew is inspired by *Spaceteam*. Players never sit through a physics lecture. They feel a limit first, and\nonly then learn what it is.\n\n**Learning arc:** collaborate → keep the station stable → hit a wall at 75% → experiment → get a quantum tool →\nbeat the wall.\n\n## Story and player flow\n*Station log · Kestrel Station.* **Kestrel Station** drifts on the edge of a young, restless star: a research platform\npowered by a reactor core, cooled by a coolant **ring** that runs through its two sections. You keep the night shift\nat **Table A**. **Table B** is run by **CORA**, the station's Coolant Ring Assistant: an AI, not a person (her name\nalways carries a small **AI** badge), who has kept the ring running for years and trusts procedure above everything.\nEngineering works from the supply deck at the far end of the station. Each table runs the **pump** in its own section,\n**CLOCKWISE** or **ANTICLOCKWISE**. When the star flares, one section or the other heats up without warning, so each\nround each section's sensor reads **COOL** (blue, snowflake) or **HOT** (orange, flame). A **relief vent** between\nthe sections unlocks automatically only when **both** sections are HOT, and nobody can see whether it's unlocked.\n\nThe game's three numbers tell the story:\n- **Act I, comms open (100%):** on a quiet night you call your readings over the radio, so every round can hold.\n- **Act II, comms lost (75%):** a solar storm knocks the radio out in waves, and no plan agreed in advance beats 75%.\n- **Act III, the crystals (≈ 85%):** two linked crystals beat every plan without carrying a single message.\n\nAct I was milestone M6 in the hackathon plan, never built then; it's built now, in solo and event mode. In solo the storm frames\neverything after it: each **batch is a storm wave** (counted across Acts II and III), the huddle is **the lull**\nbetween waves, the tool arrives in a **supply pod** from engineering, and after the last wave **the storm passes**:\nthe radio comes back and the debrief becomes **Kestrel Station's incident report**.\n\nThe rule follows from the plumbing, and it's always on screen next to a diagram of the ring:\n*keep the coolant flowing one way round the ring; if BOTH sections run HOT, pump against each other to purge*\n(quick rule: pumps MATCH, unless both sensors are HOT, then they must DIFFER). The station needs **80%**:\nthe core can take one bad round in five, and no more.\n\n| Sensors | Pumps agree | Pumps fight |\n|---|---|---|\n| Both COOL | ✓ **Circulating**: coolant flows round the ring | ✗ **Pressure spike**: the vent is locked |\n| One HOT | ✓ **Heat carried off** to the cool side | ✗ **Pressure spike**: the vent is still locked |\n| Both HOT | ✗ **Overheat**: hot coolant goes round in circles | ✓ **Purge**: the vent is unlocked and the hot coolant goes out |\n\n**The storm on the art.** From the storm screen until the resolution, the station art shows the solar storm: the star\nflaring across one edge and static over the picture, one degradation level lower. At the resolution it clears, to a\ncalm station if you saved it or a damaged one if you didn't. The intro and Act I stay calm. With reduced motion the\nstorm is a still glow and texture.\n\n**Comms.** In Act I the radio works; from the storm on, talking is only possible between waves. Solo mode shows that\nwith three states:\n- **Comms open** (Act I's night shift, the huddle, the readout, the engineering report, the tool reveal, the crystal\n  plan):\n  CORA talks on the radio. In Act I she calls her reading every round; the huddle is the last chance to talk before\n  a batch.\n- **Comms dark** (during a storm wave): the radio is down, shown as static, and CORA says nothing.\n- **The why line** (after each round): under the cause, one plain line on why the round held or failed, e.g. *\"The\n  pumps fought, and the vent stays locked unless both sections are HOT.\"* It gives only the reason: the ring is the\n  one place for both sensors, both pumps and the vent (and screen readers get them as the ring's label).\n\n```mermaid\nflowchart TD\n  intro[\"Intro, 2 steps: Kestrel Station;<br/>tonight's routine, the rule, 80% to survive\"] --> act1\n  subgraph actI [\"Act I: the night shift, radio working\"]\n    act1[\"6 rounds: CORA calls her reading<br/>and which way she's turning; the rule wins every round\"]\n  end\n  act1 --> storm[\"The storm: CORA's voice breaks into static;<br/>station log: a solar storm, in waves\"]\n  storm -- \"Use the lull\" --> plan\n  subgraph act2 [\"Act II: plans\"]\n    plan[\"Huddle: last chance to talk<br/>pick both plans, Lock in the plan\"] --> batch2[\"Batch: 12 live rounds<br/>comms dark, a why line per result\"]\n    batch2 --> read2[\"Readout: CORA reacts<br/>+ the plan's four cases (exact)\"]\n    read2 -- \"Back to the huddle\" --> plan\n  end\n  read2 -- \"Call engineering<br/>(after 1 batch)\" --> ceiling[\"Engineering report: 75%<br/>fills the rest of the board\"]\n  ceiling --> tool[\"The crystals arrive\"]\n  tool --> tune\n  subgraph act3 [\"Act III: the tool\"]\n    tune[\"Crystal plan: your settings, CORA's fixed plan, a live hint<br/>(engineering's answer after a wave under 80%)\"] --> batch3[\"Wave: 12 rounds; the crystal is measured<br/>at round start, you set the pump\"]\n    batch3 --> read3[\"Readout: followed N of 12<br/>+ each case's gap and chance (exact)\"]\n    read3 -- \"Change your crystal plan\" --> tune\n  end\n  read3 -- \"The storm passes: the crystal plan played is ≥ 80% exactly<br/>or after 2 Act III waves\" --> resolution[\"Resolution: the radio comes",
+      "files": [
+        ".dockerignore",
+        ".env.example",
+        ".github",
+        ".gitignore",
+        ".nvmrc",
+        "CLAUDE.md",
+        "Dockerfile",
+        "LICENSE",
+        "README.md",
+        "atlas-src",
+        "docs",
+        "index.html",
+        "package.json",
+        "packages",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "public",
+        "scripts",
+        "server",
+        "showcase",
+        "src",
+        "tsconfig.app.json",
+        "tsconfig.base.json",
+        "tsconfig.json",
+        "vercel.json",
+        "vite.config.ts"
+      ],
+      "aiFiles": [
+        "CLAUDE.md"
+      ],
+      "aiCommitAuthors": [
+        "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
+      ],
+      "check": "pass",
+      "license": "MIT",
+      "embed": true,
+      "page": {
+        "slug": "playablestories-quantum-crew",
+        "drew": true,
+        "bytes": 21180,
+        "canvases": 0,
+        "text": 333,
+        "elements": 16,
+        "errors": 0
+      },
+      "pictures": [
+        "playablestories-quantum-crew.webp",
+        "playablestories-quantum-crew-play.webp"
+      ]
+    },
+    {
+      "slug": "tmott13-game-day-glance",
+      "repo": "tmott13/game-day-glance",
+      "playUrl": "https://game-day-glance.onrender.com",
+      "about": "A quick, at-a-glance look at when my Atlanta teams play next, plus their latest scores. Built with Cursor for MLH Global Hack Week.",
+      "topics": [
+        "ai-assisted",
+        "atlanta",
+        "cursor",
+        "espn-api",
+        "global-hack-week",
+        "hacktoberfest",
+        "mlh",
+        "render",
+        "schedule",
+        "scoreboard",
+        "sports",
+        "vanilla-javascript"
+      ],
+      "stars": 0,
+      "created": "2026-10-10",
+      "readme": "# Game Day Glance\n\nPhone-first page for the next game of each Atlanta team: the Braves, Falcons, Georgia Bulldogs, Hawks, Dream, and Atlanta United. One screen, dark background, team colors from ESPN. Hide a team and it stays hidden. The last good slate is saved in the browser so a refresh paints immediately.\n\nSchedules come from ESPN's public site API through a tiny Node proxy. There is no build step and no npm dependency. The page calls `/api/schedule/braves`, `/api/schedule/falcons`, `/api/schedule/bulldogs`, `/api/schedule/hawks`, `/api/schedule/dream`, and `/api/schedule/united`. `server.js` fetches ESPN and returns one schedule payload per team.\n\n## Run it\n\n```bash\nnode server.js\n```\n\nThen open `http://127.0.0.1:8741` or `http://localhost:8741`. The server listens on port `8741` (IPv4 and IPv6) unless `PORT` is set.\n\nOpening `index.html` directly, or using `npx serve`, does not run the proxy, so every card says \"Couldn't load\".\n\n## GitHub Pages\n\n`.github/workflows/pages.yml` publishes the static files on every push to `main`. The artifact is only `index.html`, `styles.css`, and `app.js`. It does not upload `.git`, `node_modules`, `server.js`, or workflow files.\n\nIn the repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions** if it is not already. \"Deploy from a branch\" will not run this workflow.\n\nGitHub Pages cannot run `server.js`, so the published site has no `/api/schedule` route. Use `node server.js` when you want live games.\n",
+      "files": [
+        ".github",
+        "LICENSE",
+        "README.md",
+        "app.js",
+        "index.html",
+        "server.js",
+        "styles.css"
+      ],
+      "aiFiles": [],
+      "aiCommitAuthors": [],
+      "check": "pass",
+      "license": "MIT",
+      "embed": true,
+      "page": {
+        "slug": "tmott13-game-day-glance",
+        "drew": true,
+        "bytes": 33650,
+        "canvases": 0,
+        "text": 992,
+        "elements": 129,
+        "errors": 0
+      },
+      "pictures": [
+        "tmott13-game-day-glance.webp",
+        "tmott13-game-day-glance-play.webp"
+      ]
+    }
+  ]
+}
